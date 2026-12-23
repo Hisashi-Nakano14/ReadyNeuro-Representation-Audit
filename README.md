@@ -1,6 +1,6 @@
 # ReadyNeuro-Representation-Audit
 
-Version 1.0.1. Archived on Zenodo: https://doi.org/10.5281/zenodo.25555119
+Version 1.0.2. Archived on Zenodo: https://doi.org/10.5281/zenodo.25555119
 
 Code, fixed plans, time stamps, aggregate results and the record of deviations for the article
 
@@ -120,6 +120,7 @@ The licences do not change the terms of the model weights, the MRI data or other
 
 ## Versions
 
+- 1.0.2 (23 December 2026). The year of the suggested citation below was changed from 2027 to 2026, because the archive is published in December 2026 and not, as first planned, in January 2027. Apart from this file, only `CITATION.cff` (version number), `PROVENANCE.tsv` and `MANIFEST.sha256` differ from version 1.0.1 (tag `v1.0.1`).
 - 1.0.1 (23 December 2026). `deviations/DEVIATIONS_EN.md` was revised in four passages so that it agrees with Online Resource 2 of the article: the path of the Japanese index; the statement that the translation of Tables B to D was checked by the author; item A10 (the first two versions of the rigid-level analysis code have git tags only); and item A13 (the recorded value of the excluded participant could not be mapped to female or male). No row of Tables B to D was changed. The SHA-256 of the previous file is `3e787ed6942a06b74d5a167cfe81ba2ebacb6da2c3a905f23b78892530b340b9`. Apart from that file, only this README, `CITATION.cff`, `PROVENANCE.tsv` and `MANIFEST.sha256` differ from version 1.0.0. The Japanese index, the original records, the time-stamped archives, the plans, the code and the results are unchanged.
 - 1.0.0 (23 December 2026). First assembled version (tag `v1.0.0`). It was replaced by version 1.0.1 before the archive was published.
 
@@ -127,7 +128,7 @@ The licences do not change the terms of the model weights, the MRI data or other
 
 Please cite the article named above and this archive:
 
-> Nakano, H. (2027). *ReadyNeuro-Representation-Audit: code, fixed plans, time stamps and aggregate results* (Version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25555119
+> Nakano, H. (2026). *ReadyNeuro-Representation-Audit: code, fixed plans, time stamps and aggregate results* (Version 1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25555119
 
 ## References
 
