@@ -7,7 +7,7 @@ authors:
     given-names: Hisashi
     orcid: "https://orcid.org/0000-0002-9023-880X"
     affiliation: "Department of Health Data Science, Faculty of Healthcare Management, Niigata University of Health and Welfare"
-version: "1.0.0"
+version: "1.0.1"
 doi: 10.5281/zenodo.25555119
 repository-code: "https://github.com/Hisashi-Nakano14/ReadyNeuro-Representation-Audit"
 license:
