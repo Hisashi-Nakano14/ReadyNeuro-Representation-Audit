@@ -1,0 +1,6 @@
+=== 2026-12-12T14:48:09+09:00 /data1/test/venvs/b31-probe/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_analysis_v1.py analyze --config /data1/test/readyneuro/ext2/chain_v1/analysis_config.json
+[ext2-analyze] 3.10 check ok (14 values)
+[ext2-analyze] point estimates done (48s)
+[ext2-analyze] bootstrap done (2160s)
+[ext2-analyze] study identification done (3839s)
+[ext2-analyze] DONE -> /data1/test/readyneuro/ext2/chain_v1/analysis/ext2_results_v1.json (3861s)

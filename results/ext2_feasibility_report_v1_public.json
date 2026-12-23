@@ -1,0 +1,503 @@
+{
+ "instruction": "artifacts/CC_instruction_ext2_feasibility_v1.md",
+ "criteria": {
+  "file": "artifacts/ext2_feasibility_criteria_v1.md",
+  "commit": "2bfc0411f42344e7afb3e5802e5e47fa1b2a0602",
+  "tag": "ext2-feasibility-criteria-v1",
+  "timestamp": {
+   "tsa": "DigiCert",
+   "time_gmt": "2026-12-08T01:12:57Z",
+   "verification": "OK",
+   "bundle_sha256": "38ab9a9a12fb8ff9bda4d715992631e8200e8fede29267c2fce84544116e9553"
+  }
+ },
+ "decision_label": "GO_TO_PILOT",
+ "decision_route": "A",
+ "conditions": {
+  "A": {
+   "C1": "成立",
+   "C2": "成立",
+   "C3": "成立",
+   "C4": "成立"
+  },
+  "B": {
+   "C1": "不成立",
+   "C2": null,
+   "C3": "不成立",
+   "C4": null
+  },
+  "C": {
+   "C1": "不成立",
+   "C2": "読解だけでは判断できない",
+   "C3": "成立",
+   "C4": "成立"
+  }
+ },
+ "C1_switch": {
+  "file": "preprocess/openneuro.py",
+  "function": "rigid_register (lines 131-135)",
+  "line": 133,
+  "call_to_change": "line 251 (_anat, T1 -> template)",
+  "call_kept_rigid": "line 315 (_one_run, mean EPI -> T1)",
+  "parameter": "mri_synthmorph register -m rigid -> -m affine",
+  "readyneuro_commit": "23ddb7754cbd902ff382baeac67f09e6c8b9d4e8"
+ },
+ "C3_raw": {
+  "n_included_subjects": 648,
+  "files_checked": 9314,
+  "files_by_role": {
+   "dataset_metadata": 26,
+   "bold_sidecar": 4322,
+   "t1w": 648,
+   "rest_bold": 1370,
+   "bold": 2948
+  },
+  "bytes_recorded": 597698100493,
+  "bytes_on_disk": 597698100493,
+  "hash_recomputed": false,
+  "shards_tar_and_done_present": 648,
+  "shard_bytes_648": 390901391360,
+  "n_missing": 0,
+  "n_size_mismatch": 0,
+  "builder_scratch_nonempty_subjects": 0
+ },
+ "C4_capacity": {
+  "data1_free_bytes": 1131092328448,
+  "limit_80pct_bytes": 904873862758,
+  "affine_one_level_estimate_bytes": [
+   400000000000,
+   520000000000
+  ]
+ },
+ "assumptions_P": {
+  "P1": "前半は正しい（6 自由度の剛体）。後半は誤り（config では切り替えられない。コードの 1 か所）",
+  "P2": "正しい",
+  "P3": "正しい",
+  "P4": "正しい",
+  "P5": "正しい",
+  "P6": "候補 1 study（298 人）、区分 R-C"
+ },
+ "interpolation_bold_spatial": {
+  "A": 1,
+  "B": 1,
+  "C": 2
+ },
+ "hcpya_weights": {
+  "created": "2026-12-08T10:19:10+0900",
+  "torch": "2.11.0+cu128",
+  "device": "cpu",
+  "torch_threads": 4,
+  "results": [
+   {
+    "folder": "hcpya-native/seed42",
+    "revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+    "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/model.safetensors",
+    "bytes": 1211731968,
+    "weights_sha256": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+    "sha256_matches_manifest": true,
+    "sha256_matches_tree_lfs_oid": true,
+    "config_blob_matches_tree": true,
+    "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+    "n_tensors": 196,
+    "safetensors_metadata": {
+     "format": "pt",
+     "artifact": "fmrifm-encoder",
+     "step": "200000"
+    },
+    "manifest_run": "hcp-native-s42",
+    "manifest_step": "200000",
+    "strict_load": "ok",
+    "load_seconds": 1.9,
+    "forward_seconds_cpu_4threads": 5.72,
+    "forward_within_limit": true,
+    "output_shape": [
+     4,
+     650,
+     1024
+    ],
+    "output_finite": true,
+    "synthetic_input": {
+     "x": [
+      1,
+      16,
+      650,
+      216
+     ],
+     "coord": [
+      1,
+      650,
+      3
+     ],
+     "seed": 20261208,
+     "n_patches": 650
+    }
+   },
+   {
+    "folder": "hcpya-mni/seed42",
+    "revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+    "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/model.safetensors",
+    "bytes": 1211731968,
+    "weights_sha256": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+    "sha256_matches_manifest": true,
+    "sha256_matches_tree_lfs_oid": true,
+    "config_blob_matches_tree": true,
+    "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+    "n_tensors": 196,
+    "safetensors_metadata": {
+     "artifact": "fmrifm-encoder",
+     "step": "200000",
+     "format": "pt"
+    },
+    "manifest_run": "hcp-mni-s42",
+    "manifest_step": "200000",
+    "strict_load": "ok",
+    "load_seconds": 1.36,
+    "forward_seconds_cpu_4threads": 5.55,
+    "forward_within_limit": true,
+    "output_shape": [
+     4,
+     650,
+     1024
+    ],
+    "output_finite": true,
+    "synthetic_input": {
+     "x": [
+      1,
+      16,
+      650,
+      216
+     ],
+     "coord": [
+      1,
+      650,
+      3
+     ],
+     "seed": 20261208,
+     "n_patches": 650
+    }
+   },
+   {
+    "folder": "readyneuro-747h/seed42",
+    "revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+    "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+    "bytes": 1211731968,
+    "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+    "sha256_matches_manifest": true,
+    "sha256_matches_tree_lfs_oid": true,
+    "config_blob_matches_tree": true,
+    "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+    "n_tensors": 196,
+    "safetensors_metadata": {
+     "format": "pt",
+     "artifact": "fmrifm-encoder",
+     "step": "200000"
+    },
+    "manifest_run": "on-native-b1-s42",
+    "manifest_step": "200000",
+    "strict_load": "ok",
+    "load_seconds": 1.39,
+    "forward_seconds_cpu_4threads": 5.57,
+    "forward_within_limit": true,
+    "output_shape": [
+     4,
+     650,
+     1024
+    ],
+    "output_finite": true,
+    "synthetic_input": {
+     "x": [
+      1,
+      16,
+      650,
+      216
+     ],
+     "coord": [
+      1,
+      650,
+      3
+     ],
+     "seed": 20261208,
+     "n_patches": 650
+    }
+   }
+  ]
+ },
+ "dense_baseline_timing": {
+  "created": "2026-12-08T10:20:01+0900",
+  "rule": "studies sorted by ID; first, middle (5th of 9), last; first included subject by ID",
+  "studies_sorted": [
+   "ds004665",
+   "ds008507",
+   "ds008557",
+   "ds008579",
+   "ds008765",
+   "ds008844",
+   "ds008919",
+   "ds008985",
+   "ds009062"
+  ],
+  "subjects": [
+   {
+    "study": "ds004665",
+    "subject": "sub-003",
+    "shard": "ds004665__003",
+    "frozen_run_in_shard": true,
+    "n_runs_in_shard": 1,
+    "bold_shape": [
+     97,
+     115,
+     97
+    ],
+    "shard_bytes": 61911040,
+    "bytes_read": 1244593,
+    "seconds_tar_index": 0.001,
+    "seconds_read": 0.047,
+    "seconds_reconstruct": 0.007,
+    "seconds_coarse_3grids_2variants_2images": 0.068,
+    "seconds_total": 0.122,
+    "output_npz_bytes": 507818,
+    "features_per_grid_per_image": {
+     "6": 432,
+     "12": 3456,
+     "24": 27648
+    }
+   },
+   {
+    "study": "ds008765",
+    "subject": "sub-OA001",
+    "shard": "ds008765__OA001",
+    "frozen_run_in_shard": true,
+    "n_runs_in_shard": 8,
+    "bold_shape": [
+     97,
+     115,
+     97
+    ],
+    "shard_bytes": 1511393280,
+    "bytes_read": 7817051,
+    "seconds_tar_index": 0.013,
+    "seconds_read": 0.035,
+    "seconds_reconstruct": 0.012,
+    "seconds_coarse_3grids_2variants_2images": 0.068,
+    "seconds_total": 0.115,
+    "output_npz_bytes": 507818,
+    "features_per_grid_per_image": {
+     "6": 432,
+     "12": 3456,
+     "24": 27648
+    }
+   },
+   {
+    "study": "ds009062",
+    "subject": "sub-002",
+    "shard": "ds009062__002",
+    "frozen_run_in_shard": true,
+    "n_runs_in_shard": 7,
+    "bold_shape": [
+     97,
+     115,
+     97
+    ],
+    "shard_bytes": 506644480,
+    "bytes_read": 5391412,
+    "seconds_tar_index": 0.011,
+    "seconds_read": 0.027,
+    "seconds_reconstruct": 0.008,
+    "seconds_coarse_3grids_2variants_2images": 0.062,
+    "seconds_total": 0.098,
+    "output_npz_bytes": 507818,
+    "features_per_grid_per_image": {
+     "6": 432,
+     "12": 3456,
+     "24": 27648
+    }
+   }
+  ],
+  "wall_seconds_3_subjects": 0.336,
+  "peak_rss_gib": 0.076,
+  "threads": 4,
+  "labels_read": false,
+  "scratch_outputs_deleted": [
+   "ds004665__003.npz",
+   "ds008765__OA001.npz",
+   "ds009062__002.npz"
+  ],
+  "scratch_dir_exists_after": false,
+  "note": "grid/feature definition is a timing stand-in, not the preregistered definition"
+ },
+ "unused_studies": {
+  "catalog_rerun": {
+   "catalog_public_datasets": 1965,
+   "used_studies": 838,
+   "condition_counts": {
+    "catalog_public_dsNNNNNN": 1965,
+    "c1_not_used": 1149,
+    "c2_human_fmri_catalog": 256,
+    "c2_after_listing_recheck": 198,
+    "c3_rest_plain": 58,
+    "c4_binary_sex": 38,
+    "c5_not_withdrawn_licence": 38,
+    "c6_no_described_overlap": 38
+   },
+   "new": {
+    "A_plus": 10,
+    "A_plus_subjects": 703,
+    "A": 11,
+    "A_subjects": 722,
+    "ge10_eligible_any_sex": 13,
+    "studies": 15
+   },
+   "older": {
+    "A_plus": 2,
+    "A_plus_subjects": 321,
+    "A": 3,
+    "A_subjects": 336,
+    "ge10_eligible_any_sex": 4,
+    "studies": 23
+   },
+   "new_plus_older": {
+    "A_plus": 12,
+    "A_plus_subjects": 1024,
+    "A": 14,
+    "A_subjects": 1058,
+    "ge10_eligible_any_sex": 17,
+    "studies": 38
+   },
+   "decision": "EXT1 FEASIBILITY = GO (A)"
+  },
+  "byte_ledger": {
+   "total_bytes": 126179847,
+   "by_kind": {
+    "graphql": 2054604,
+    "s3_list": 123360934,
+    "participants": 331859,
+    "description": 62418,
+    "sidecar": 370032
+   }
+  },
+  "b31_studies": [
+   "ds000030",
+   "ds000201",
+   "ds000221",
+   "ds002785",
+   "ds002790",
+   "ds002843",
+   "ds003346",
+   "ds003592",
+   "ds004169",
+   "ds004718",
+   "ds004856",
+   "ds004884",
+   "ds005237",
+   "ds005270",
+   "ds005613",
+   "ds005713",
+   "ds006148",
+   "ds006303",
+   "ds007286",
+   "ds007522",
+   "ds008162"
+  ],
+  "ext1_prereg": [
+   "ds008579",
+   "ds008985",
+   "ds008765",
+   "ds004665",
+   "ds008919",
+   "ds009062",
+   "ds008557",
+   "ds008942",
+   "ds008844",
+   "ds008507"
+  ],
+  "inventory_rows": 14,
+  "by_category": {
+   "候補": 1,
+   "別枠": 2,
+   "除外": 11
+  },
+  "candidates": [
+   "ds007857"
+  ],
+  "candidates_F": 175,
+  "candidates_M": 123,
+  "candidates_total": 298,
+  "class_appendix_A": "R-C",
+  "reference_new_only": {
+   "studies": [],
+   "total": 0,
+   "class": "R-C"
+  }
+ },
+ "ext1_h3_min_p": {
+  "targets": {
+   "ds004665": "Siemens",
+   "ds008507": "Siemens",
+   "ds008557": "Siemens",
+   "ds008579": "Siemens",
+   "ds008765": "Siemens",
+   "ds008844": "Philips",
+   "ds008919": "Philips",
+   "ds009062": "Siemens"
+  },
+  "class_counts": {
+   "Philips": 2,
+   "Siemens": 6
+  },
+  "distinct_assignments": 28,
+  "distinct_assignments_formula": "8!/(2!*6!) = 28",
+  "exact_min_p": 0.03571428571428571,
+  "exact_second_p": 0.07142857142857142,
+  "realized_perms_identical_to_observed": 32,
+  "realized_min_p": 0.03296703296703297,
+  "rule": "one-sided: p = (1 + #{null >= observed - 1e-12}) / (1 + 1000) (b31_posthoc_set3_v1.perm_p)",
+  "observed_p_range_21_feature_sets": [
+   0.33966033966033965,
+   0.942057942057942
+  ]
+ },
+ "costs_ext1_measured": {
+  "preprocess": {
+   "wall_hours": 50.2,
+   "processes": 10,
+   "core_hours_648_ok": 562.8,
+   "median_min_per_subject": 45.2,
+   "mean_min_per_subject": 52.1,
+   "max_min_per_subject": 106.0,
+   "failed_33x2_core_hours": 30.3
+  },
+  "select_min": 50.1,
+  "extract": {
+   "wall_hours_2gpu": 9.6,
+   "seconds_per_model_648": [
+    3826,
+    3852
+   ],
+   "models": 18,
+   "seconds_per_subject_per_checkpoint": 5.9
+  },
+  "verify_s": 25,
+  "features_min": 49.9,
+  "analyze_s": 196
+ },
+ "capacity_bytes": {
+  "data1_free": 1131092328448,
+  "ext1_raw_648": 597698100493,
+  "ext1_shards": 390901391360,
+  "ext1_embeddings": 6342291035,
+  "ext1_embeddings_random_init": 2439309503,
+  "ext1_features": 6827338
+ },
+ "over_3h_stages": [
+  "preprocess (all configurations)",
+  "extract S1 (9.6 h)",
+  "extract S2 (~19 h)",
+  "extract S3 examples (6 models 3.2 h, 7 models 4.3 h)",
+  "route C transform+rewrite (estimate)"
+ ],
+ "first_time_paths": "artifacts/ext2_feasibility_report_v1.md section 9 (12 items)",
+ "deviations": [
+  "one 'refusing' line appended to /data1/test/readyneuro/ext1/logs/ext1_chain_v3.log by a --help call (10:13:58; nothing started; committed copy matches the prefix; line kept, deletion forbidden)",
+  "one subject's age and sex printed to the terminal while checking P4 (not saved, not joined)"
+ ]
+}

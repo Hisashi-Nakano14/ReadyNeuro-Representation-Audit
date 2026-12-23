@@ -1,0 +1,168 @@
+{
+ "wording": "comparison among public checkpoints (no scale claim)",
+ "mean1024_K18": {
+  "balanced_accuracy": {
+   "readyneuro-747h/seed42": 0.9428571428571428,
+   "readyneuro-22373h/seed42": 0.8952380952380953,
+   "readyneuro-747h/seed43": 0.9428571428571428,
+   "readyneuro-1520h/seed42": 0.9333333333333333,
+   "readyneuro-1520h/seed43": 0.9428571428571428,
+   "readyneuro-2984h/seed42": 0.9047619047619048,
+   "readyneuro-2984h/seed43": 0.9238095238095239,
+   "readyneuro-5919h/seed42": 0.9142857142857144,
+   "readyneuro-5919h/seed43": 0.9047619047619048,
+   "readyneuro-11837h/seed42": 0.8952380952380953,
+   "readyneuro-11837h/seed43": 0.9238095238095239,
+   "readyneuro-22373h/seed43": 0.8952380952380953,
+   "readyneuro-22373h/seed44": 0.9142857142857144
+  },
+  "m_s": {
+   "747": 0.9428571428571428,
+   "1520": 0.9380952380952381,
+   "2984": 0.9142857142857144,
+   "5919": 0.9095238095238096,
+   "11837": 0.9095238095238096,
+   "22373": 0.9015873015873016
+  },
+  "r_s": {
+   "747": 0.0,
+   "1520": 0.00952380952380949,
+   "2984": 0.01904761904761909,
+   "5919": 0.009523809523809601,
+   "11837": 0.02857142857142858,
+   "22373": 0.01904761904761909
+  },
+  "r": 0.02857142857142858,
+  "D": 0.041269841269841234,
+  "threshold": 0.09523809523809523,
+  "label": "checkpoint differences not resolved at this sample size",
+  "label_note": "do not emphasise checkpoint differences",
+  "spearman_scale_rank_vs_m_s_descriptive": -0.9856107606091623,
+  "spearman_note": "descriptive only; not used for inference about scale trends",
+  "n_checkpoints": 13
+ },
+ "mean1024_K16": {
+  "balanced_accuracy": {
+   "readyneuro-747h/seed42": 0.9333333333333333,
+   "readyneuro-22373h/seed42": 0.8952380952380954,
+   "readyneuro-747h/seed43": 0.9428571428571428,
+   "readyneuro-1520h/seed42": 0.9333333333333333,
+   "readyneuro-1520h/seed43": 0.9428571428571428,
+   "readyneuro-2984h/seed42": 0.9047619047619048,
+   "readyneuro-2984h/seed43": 0.9428571428571428,
+   "readyneuro-5919h/seed42": 0.9047619047619048,
+   "readyneuro-5919h/seed43": 0.9047619047619048,
+   "readyneuro-11837h/seed42": 0.9142857142857144,
+   "readyneuro-11837h/seed43": 0.9238095238095239,
+   "readyneuro-22373h/seed43": 0.9047619047619049,
+   "readyneuro-22373h/seed44": 0.9142857142857144
+  },
+  "m_s": {
+   "747": 0.9380952380952381,
+   "1520": 0.9380952380952381,
+   "2984": 0.9238095238095239,
+   "5919": 0.9047619047619048,
+   "11837": 0.9190476190476191,
+   "22373": 0.9047619047619048
+  },
+  "r_s": {
+   "747": 0.00952380952380949,
+   "1520": 0.00952380952380949,
+   "2984": 0.03809523809523807,
+   "5919": 0.0,
+   "11837": 0.00952380952380949,
+   "22373": 0.01904761904761898
+  },
+  "r": 0.03809523809523807,
+  "D": 0.033333333333333326,
+  "threshold": 0.09523809523809523,
+  "label": "checkpoint differences not resolved at this sample size",
+  "label_note": "do not emphasise checkpoint differences",
+  "spearman_scale_rank_vs_m_s_descriptive": -0.8827348295047495,
+  "spearman_note": "descriptive only; not used for inference about scale trends",
+  "n_checkpoints": 13
+ },
+ "temporal4096_K18": {
+  "balanced_accuracy": {
+   "readyneuro-747h/seed42": 0.9523809523809523,
+   "readyneuro-22373h/seed42": 0.9047619047619048,
+   "readyneuro-747h/seed43": 0.9523809523809523,
+   "readyneuro-1520h/seed42": 0.9428571428571428,
+   "readyneuro-1520h/seed43": 0.9428571428571428,
+   "readyneuro-2984h/seed42": 0.9142857142857144,
+   "readyneuro-2984h/seed43": 0.9238095238095239,
+   "readyneuro-5919h/seed42": 0.8952380952380953,
+   "readyneuro-5919h/seed43": 0.9047619047619048,
+   "readyneuro-11837h/seed42": 0.8857142857142858,
+   "readyneuro-11837h/seed43": 0.9238095238095239,
+   "readyneuro-22373h/seed43": 0.8952380952380953,
+   "readyneuro-22373h/seed44": 0.9238095238095239
+  },
+  "m_s": {
+   "747": 0.9523809523809523,
+   "1520": 0.9428571428571428,
+   "2984": 0.9190476190476191,
+   "5919": 0.9,
+   "11837": 0.9047619047619049,
+   "22373": 0.9079365079365079
+  },
+  "r_s": {
+   "747": 0.0,
+   "1520": 0.0,
+   "2984": 0.00952380952380949,
+   "5919": 0.00952380952380949,
+   "11837": 0.03809523809523807,
+   "22373": 0.02857142857142858
+  },
+  "r": 0.03809523809523807,
+  "D": 0.052380952380952306,
+  "threshold": 0.09523809523809523,
+  "label": "checkpoint differences not resolved at this sample size",
+  "label_note": "do not emphasise checkpoint differences",
+  "spearman_scale_rank_vs_m_s_descriptive": -0.7714285714285715,
+  "spearman_note": "descriptive only; not used for inference about scale trends",
+  "n_checkpoints": 13
+ },
+ "meansd2048_K18": {
+  "balanced_accuracy": {
+   "readyneuro-747h/seed42": 0.9142857142857144,
+   "readyneuro-22373h/seed42": 0.8952380952380954,
+   "readyneuro-747h/seed43": 0.9619047619047618,
+   "readyneuro-1520h/seed42": 0.9238095238095239,
+   "readyneuro-1520h/seed43": 0.9047619047619049,
+   "readyneuro-2984h/seed42": 0.8952380952380954,
+   "readyneuro-2984h/seed43": 0.9047619047619049,
+   "readyneuro-5919h/seed42": 0.8952380952380953,
+   "readyneuro-5919h/seed43": 0.9238095238095239,
+   "readyneuro-11837h/seed42": 0.9142857142857144,
+   "readyneuro-11837h/seed43": 0.9142857142857144,
+   "readyneuro-22373h/seed43": 0.9142857142857144,
+   "readyneuro-22373h/seed44": 0.9238095238095239
+  },
+  "m_s": {
+   "747": 0.9380952380952381,
+   "1520": 0.9142857142857144,
+   "2984": 0.9000000000000001,
+   "5919": 0.9095238095238096,
+   "11837": 0.9142857142857144,
+   "22373": 0.9111111111111111
+  },
+  "r_s": {
+   "747": 0.04761904761904745,
+   "1520": 0.01904761904761898,
+   "2984": 0.00952380952380949,
+   "5919": 0.02857142857142858,
+   "11837": 0.0,
+   "22373": 0.02857142857142847
+  },
+  "r": 0.04761904761904745,
+  "D": 0.03809523809523796,
+  "threshold": 0.09523809523809523,
+  "label": "checkpoint differences not resolved at this sample size",
+  "label_note": "do not emphasise checkpoint differences",
+  "spearman_scale_rank_vs_m_s_descriptive": -0.40583972495671394,
+  "spearman_note": "descriptive only; not used for inference about scale trends",
+  "n_checkpoints": 13
+ },
+ "exposure_table": "artifacts/b31_study_exposure_by_checkpoint_v1.csv (shown alongside; not modelled)"
+}

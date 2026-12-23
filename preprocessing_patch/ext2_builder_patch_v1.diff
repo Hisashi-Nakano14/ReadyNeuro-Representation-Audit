@@ -1,0 +1,215 @@
+diff --git a/preprocess/openneuro.py b/preprocess/openneuro.py
+index b2dbb22..5fb3639 100644
+--- a/preprocess/openneuro.py
++++ b/preprocess/openneuro.py
+@@ -51,6 +51,12 @@ from nibabel.orientations import axcodes2ornt, io_orientation, ornt_transform
+ from scipy.ndimage import map_coordinates
+ 
+ SPACE = "native"
++#: EXT2 (CortexMAE-ReadyNeuro audit, not upstream): the T1 -> template registration model is selectable
++#: through the cfg key ``t1_to_template_model`` ("rigid" when absent -- the unchanged method above). The
++#: affine output is NOT native space, so it gets its own space name (and so its own store directory).
++#: The mean EPI -> T1 registration stays rigid at every level.
++AFFINE_SPACE = "MNI152NLin2009cAsym_affine"
++T1_MODEL_SPACES = {"rigid": SPACE, "affine": AFFINE_SPACE}
+ #: The four geometry settings have exactly ONE production value each, so they are constants here
+ #: rather than knobs: the output grid is templateflow's MNI152NLin2009cAsym...
+ TEMPLATE = "MNI152NLin2009cAsym"
+@@ -128,9 +134,11 @@ def resample(transform, img, reference, order):
+     return nt.apply(xfm, img, reference=reference, order=order)
+ 
+ 
+-def rigid_register(moving: Path, fixed, out_lta: Path, out_mat: Path) -> None:
++def rigid_register(moving: Path, fixed, out_lta: Path, out_mat: Path, model: str = "rigid") -> None:
++    if model not in T1_MODEL_SPACES:
++        raise ValueError(f"unknown registration model {model!r}; known: {sorted(T1_MODEL_SPACES)}")
+     run(f"""
+-        mri_synthmorph register -m rigid -j 1 -t {out_lta} {moving} {fixed}
++        mri_synthmorph register -m {model} -j 1 -t {out_lta} {moving} {fixed}
+         lta_convert --inlta {out_lta} --outfsl {out_mat} --src {moving} --trg {fixed}
+     """)
+ 
+@@ -225,9 +233,26 @@ def set_tr(img, tr):
+     return img
+ 
+ 
+-def _anat(t1_raw, out_bids, work, key):
++def _save_transforms(transform_dir, key: str, files: dict, matrices: dict, info: dict) -> None:
++    """EXT2: keep a subject's registration outputs out of the scratch the driver evicts. Writes only
++    when ``transform_dir`` is set (cfg ``transform_dir``); without it nothing changes."""
++    if not transform_dir:
++        return
++    d = Path(transform_dir) / key
++    d.mkdir(parents=True, exist_ok=True)
++    for name, src in files.items():
++        shutil.copyfile(src, d / name)
++    for name, mat in matrices.items():
++        np.savetxt(d / name, np.asarray(mat, float), fmt="%.17g")
++    (d / f"{info.pop('record')}.json").write_text(json.dumps(info, indent=1))
++
++
++def _anat(t1_raw, out_bids, work, key, t1_model: str = "rigid", transform_dir=None):
+     """Steps 1-4: debias, segment, reslice + skull-strip, and rigidly register the T1 to the
+-    template. Writes the anat derivatives and caches the func-grid aseg for the run stage."""
++    template. Writes the anat derivatives and caches the func-grid aseg for the run stage.
++    (EXT2: ``t1_model="affine"`` registers T1 -> template with SynthMorph's affine model instead and
++    writes the outputs under the space ``AFFINE_SPACE``.)"""
++    space = T1_MODEL_SPACES[t1_model]
+     label = sanitize_label(key)
+     work.mkdir(parents=True, exist_ok=True)
+     sub = Path(out_bids) / f"sub-{label}"
+@@ -248,12 +273,17 @@ def _anat(t1_raw, out_bids, work, key):
+         mri_convert -rl {seg} -rt cubic -odt float {t1_debiased} {t1_1mm}
+         mri_mask {t1_1mm} {seg} {t1_brain}
+     """)
+-    rigid_register(t1_brain, mni_brain, t1_lta, t1_mat)
++    rigid_register(t1_brain, mni_brain, t1_lta, t1_mat, model=t1_model)
+ 
+     struct, segmentation, brain = nib.load(t1_1mm), nib.load(seg), nib.load(t1_brain)
+     reject_failed_segmentation(key, segmentation)
+ 
+     mni_to_t1 = fsl_to_ras(t1_mat, struct, mni_t1)
++    _save_transforms(transform_dir, key, {"t1_to_mni.lta": t1_lta, "t1_to_mni.mat": t1_mat},
++                     {"mni_to_t1_ras.txt": mni_to_t1},
++                     {"record": "t1_to_mni", "t1_to_template_model": t1_model, "space": space,
++                      "moving": "t1_brain (T1 1 mm, SynthSeg grid)", "fixed": f"{TEMPLATE} 1 mm brain",
++                      "mni_to_t1_ras": "template RAS -> T1 RAS (the matrix composed below); T1 -> template is its inverse"})
+     mni_t1 = to_las(mni_t1)
+     mni_bold = iso_grid(mni_t1, BOLD_MM)
+     seg_t1 = label_grid(mni_to_t1, segmentation, mni_t1)
+@@ -269,18 +299,18 @@ def _anat(t1_raw, out_bids, work, key):
+     nib.save(nib.Nifti1Image(seg_bold, mni_bold.affine), work / "seg_bold.nii.gz")
+ 
+     nib.save(resample(mni_to_t1, brain, mni_t1, 1),
+-             anat / f"sub-{label}_space-{SPACE}_desc-preproc_T1w.nii.gz")
+-    save_mask(seg_t1 != 0, mni_t1.affine, anat / f"sub-{label}_space-{SPACE}_desc-brain_mask.nii.gz")
+-    save_mask(np.isin(seg_t1, GM_LABELS), mni_t1.affine, anat / f"sub-{label}_space-{SPACE}_label-GM_mask.nii.gz")
++             anat / f"sub-{label}_space-{space}_desc-preproc_T1w.nii.gz")
++    save_mask(seg_t1 != 0, mni_t1.affine, anat / f"sub-{label}_space-{space}_desc-brain_mask.nii.gz")
++    save_mask(np.isin(seg_t1, GM_LABELS), mni_t1.affine, anat / f"sub-{label}_space-{space}_label-GM_mask.nii.gz")
+     save_mask(np.isin(seg_t1, CORTICAL_GM_LABELS), mni_t1.affine,
+-              anat / f"sub-{label}_space-{SPACE}_label-corticalGM_mask.nii.gz")
++              anat / f"sub-{label}_space-{space}_label-corticalGM_mask.nii.gz")
+     # The FULL aseg label volumes (int16) the three masks above are derived from, kept as a SEPARATE
+     # store field (finalizer -> `codec` seg row): the anat grid for the T1 layer, the func grid for the
+     # BOLD layer (subject-level -- labels are FOV-independent, one image serves every run).
+     nib.save(nib.Nifti1Image(seg_t1.astype(np.int16), mni_t1.affine),
+-             anat / f"sub-{label}_space-{SPACE}_desc-aseg_dseg.nii.gz")
++             anat / f"sub-{label}_space-{space}_desc-aseg_dseg.nii.gz")
+     nib.save(nib.Nifti1Image(seg_bold.astype(np.int16), mni_bold.affine),
+-             func / f"sub-{label}_space-{SPACE}_desc-aseg_dseg.nii.gz")
++             func / f"sub-{label}_space-{space}_desc-aseg_dseg.nii.gz")
+ 
+ 
+ def anat_refs(work):
+@@ -294,7 +324,7 @@ def anat_refs(work):
+     return struct, mni_bold, mni_to_t1, seg_bold
+ 
+ 
+-def _one_run(spec, out_bids, work, key):
++def _one_run(spec, out_bids, work, key, space: str = SPACE, transform_dir=None):
+     """Steps 5-8 for one BOLD run: motion-correct, register the mean EPI to the T1, compose, and
+     stream the single resample onto the func grid."""
+     label = sanitize_label(key)
+@@ -320,16 +350,21 @@ def _one_run(spec, out_bids, work, key):
+ 
+     # ONE composed transform per frame: func grid -> template -> T1 -> mean EPI -> this volume. The
+     # raw BOLD is interpolated exactly once, however many steps the composition has.
++    _save_transforms(transform_dir, key, {f"epi2t1_{i:02d}.lta": epi_lta, f"epi2t1_{i:02d}.mat": epi_mat},
++                     {f"mni_to_mean_run-{i:02d}_ras.txt": mni_to_mean},
++                     {"record": f"run-{i:02d}", "space": space, "epi_to_t1_model": "rigid",
++                      "mni_to_mean_ras": "template RAS -> mean-EPI RAS = epi2t1 @ mni_to_t1 (the composed matrix; the "
++                                         "per-volume motion matrices are applied on top)"})
+     per_volume = [fsl_to_ras(m, mean_img, mean_img) @ mni_to_mean for m in motion_mats]
+-    bold_path = func / f"sub-{label}_run-{i:02d}_space-{SPACE}_desc-preproc_bold.nii"
++    bold_path = func / f"sub-{label}_run-{i:02d}_space-{space}_desc-preproc_bold.nii"
+     in_fov = resample_bold_to_file(raw_bold, mni_bold, per_volume, brain_bold, bold_path, spec["tr_acq"])
+ 
+     save_mask(brain_bold & in_fov, mni_bold.affine,
+-              func / f"sub-{label}_run-{i:02d}_space-{SPACE}_desc-brain_mask.nii.gz")
++              func / f"sub-{label}_run-{i:02d}_space-{space}_desc-brain_mask.nii.gz")
+     save_mask(gm_bold & in_fov, mni_bold.affine,
+-              func / f"sub-{label}_run-{i:02d}_space-{SPACE}_label-GM_mask.nii.gz")
++              func / f"sub-{label}_run-{i:02d}_space-{space}_label-GM_mask.nii.gz")
+     save_mask(cortical_bold & in_fov, mni_bold.affine,
+-              func / f"sub-{label}_run-{i:02d}_space-{SPACE}_label-corticalGM_mask.nii.gz")
++              func / f"sub-{label}_run-{i:02d}_space-{space}_label-corticalGM_mask.nii.gz")
+ 
+     entry = {"idx": i, "run": spec["run"], "tr_acq": spec["tr_acq"],
+              "native_mm": float(max(raw_bold.header.get_zooms()[:3]))}
+@@ -337,7 +372,7 @@ def _one_run(spec, out_bids, work, key):
+     return entry
+ 
+ 
+-def _finish(t1_raw, out_bids, work, key, meta):
++def _finish(t1_raw, out_bids, work, key, meta, space: str = SPACE):
+     """Write the sidecar the finalizer reads: the runs that actually landed, plus the acquired voxel
+     size (which the resample erased from the geometry)."""
+     label = sanitize_label(key)
+@@ -348,23 +383,40 @@ def _finish(t1_raw, out_bids, work, key, meta):
+     meta = {**meta, "t1_native_mm": float(max(nib.load(t1_raw).header.get_zooms()[:3])),
+             "t1_mm": T1_MM, "bold_mm": BOLD_MM}
+     (sub / f"sub-{label}_desc-fmridata.json").write_text(json.dumps(
+-        {"key": key, "label": label, "spaces": [SPACE], "runs": written, "meta": meta}, indent=2))
++        {"key": key, "label": label, "spaces": [space], "runs": written, "meta": meta}, indent=2))
+ 
+ 
+-def _preproc(t1_raw, run_specs, out_bids, work, key, meta):
++def _preproc(t1_raw, run_specs, out_bids, work, key, meta, t1_model: str = "rigid", transform_dir=None):
+     """The whole subject in one process -- the unstaged path."""
+-    _anat(t1_raw, out_bids, work, key)
++    space = T1_MODEL_SPACES[t1_model]
++    _anat(t1_raw, out_bids, work, key, t1_model, transform_dir)
+     for spec in run_specs:
+         if not spec["path"].exists():
+             continue
+         try:
+-            _one_run(spec, out_bids, work, key)
++            _one_run(spec, out_bids, work, key, space, transform_dir)
+         except Exception as exc:
+             # Keep going on a bad RUN, but say so on stdout: the driver logs a zero-exit subject
+             # that printed anything at WARNING, because the sidecar records only the runs that
+             # SUCCEEDED and nothing else could reconstruct the loss.
+             print(f"WARN {key} run {spec['idx']} ({spec['path'].name}) failed ({exc}) -- skipping run")
+-    _finish(t1_raw, out_bids, work, key, meta)
++    _finish(t1_raw, out_bids, work, key, meta, space)
++
++
++def _registration_settings(item: dict, cfg: dict) -> tuple[str, str, str | None]:
++    """EXT2: (t1 model, output space, transform dir) from cfg. Absent keys -> ("rigid", SPACE, None), the
++    unchanged method. A non-rigid model must be asked for together with a deliverable in its own space,
++    so an affine build can never write into a native store."""
++    t1_model = cfg.get("t1_to_template_model", "rigid")
++    if t1_model not in T1_MODEL_SPACES:
++        raise ValueError(f"t1_to_template_model {t1_model!r}; known: {sorted(T1_MODEL_SPACES)}")
++    space = T1_MODEL_SPACES[t1_model]
++    if t1_model != "rigid":
++        asked = {d.get("space") for d in item.get("deliverables", [])}
++        if asked != {space}:
++            raise ValueError(f"t1_to_template_model {t1_model!r} writes space {space!r}, "
++                             f"but the item's deliverables ask for {sorted(map(str, asked))}")
++    return t1_model, space, cfg.get("transform_dir")
+ 
+ 
+ def process(item: dict, raw_dir: str, out_bids: str, cfg: dict, stage="all", run_idx=None) -> None:
+@@ -375,15 +427,16 @@ def process(item: dict, raw_dir: str, out_bids: str, cfg: dict, stage="all", run
+         for r in src["runs"]
+     ]
+     work, key, meta = Path(raw_dir) / "work", item["key"], src.get("meta", {})
++    t1_model, space, transform_dir = _registration_settings(item, cfg)
+     if stage == "anat":
+-        _anat(t1_raw, out_bids, work, key)
++        _anat(t1_raw, out_bids, work, key, t1_model, transform_dir)
+     elif stage == "run":
+         spec = next(s for s in run_specs if s["idx"] == int(run_idx))
+-        _one_run(spec, out_bids, work, key)
++        _one_run(spec, out_bids, work, key, space, transform_dir)
+     elif stage == "finish":
+-        _finish(t1_raw, out_bids, work, key, meta)
++        _finish(t1_raw, out_bids, work, key, meta, space)
+     else:
+-        _preproc(t1_raw, run_specs, out_bids, work, key, meta)
++        _preproc(t1_raw, run_specs, out_bids, work, key, meta, t1_model, transform_dir)
+ 
+ 
+ def bids_images(raw_dir: Path, suffix: str) -> list[Path]:

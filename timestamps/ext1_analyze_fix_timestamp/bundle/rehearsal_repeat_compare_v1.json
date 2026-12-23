@@ -1,0 +1,12 @@
+{
+ "first": "/data1/test/readyneuro/ext1/diag/analyze_rehearsal_v1/SYNTHETIC_results/ext1_results_v1.SYNTHETIC_REHEARSAL.json",
+ "repeat": "/data1/test/readyneuro/ext1/diag/analyze_rehearsal_v1/SYNTHETIC_results_repeat/ext1_results_v1.SYNTHETIC_REHEARSAL.json",
+ "ignored_fields": [
+  "/seconds",
+  "/created"
+ ],
+ "n_differences": 0,
+ "differences": [],
+ "identical_except_time_fields": true,
+ "first_json_chars": 768581
+}

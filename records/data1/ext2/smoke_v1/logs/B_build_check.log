@@ -1,0 +1,2 @@
+=== 2026-12-09T12:04:06+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage B_build_check --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[build_check] R {'E1': 0, 'E3': 0, 'E4': 0}; A {'E1': 0, 'E3': 0, 'E4': 0}; problems []

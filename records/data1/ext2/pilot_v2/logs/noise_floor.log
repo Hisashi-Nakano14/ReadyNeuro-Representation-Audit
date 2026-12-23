@@ -1,0 +1,11 @@
+=== 2026-12-08T15:25:45+09:00 /data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py noise-floor --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json
+[ext2-pilot-k1] ds004665__1031 bitwise=True
+[ext2-pilot-k1] ds008507__12 bitwise=True
+[ext2-pilot-k1] ds008557__21 bitwise=True
+[ext2-pilot-k1] ds008579__20461 bitwise=True
+[ext2-pilot-k1] ds008765__YA005 bitwise=True
+[ext2-pilot-k1] ds008844__9045 bitwise=True
+[ext2-pilot-k1] ds008919__037 bitwise=True
+[ext2-pilot-k1] ds008985__9059 bitwise=True
+[ext2-pilot-k1] ds009062__027 bitwise=True
+[ext2-pilot-k1] all bitwise; no rebuild with the unchanged builder

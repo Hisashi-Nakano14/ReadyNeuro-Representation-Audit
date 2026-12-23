@@ -1,0 +1,125 @@
+{
+ "created": "2026-12-09T11:28:26+09:00",
+ "checks": [
+  [
+   "every output root under smoke_v1/; no production root involved",
+   true,
+   ""
+  ],
+  [
+   "tag ext2-chain-v1",
+   true,
+   ""
+  ],
+  [
+   "tag ext2-ds007857-chain-v1",
+   true,
+   ""
+  ],
+  [
+   "tag ext2-smoke-criteria-v1",
+   true,
+   ""
+  ],
+  [
+   "tag ext2-smoke-prep-v1",
+   true,
+   ""
+  ],
+  [
+   "code identical to ext2-chain-v1 (23 files)",
+   true,
+   ""
+  ],
+  [
+   "code identical to ext2-ds007857-chain-v1 (3 files)",
+   true,
+   ""
+  ],
+  [
+   "code identical to ext2-smoke-prep-v1 (2 files)",
+   true,
+   ""
+  ],
+  [
+   "canary 9 done in the production build",
+   true,
+   ""
+  ],
+  [
+   "A shards of the 9 present (production, read only)",
+   true,
+   ""
+  ],
+  [
+   "pilot v2 references (canary embeddings, A features, geometry)",
+   true,
+   ""
+  ],
+  [
+   "weights main:readyneuro-22373h/seed42 present (sha256 checked by the extraction)",
+   true,
+   ""
+  ],
+  [
+   "weights main:readyneuro-747h/seed42 present (sha256 checked by the extraction)",
+   true,
+   ""
+  ],
+  [
+   "weights hcpya:hcpya-native/seed42 present (sha256 checked by the extraction)",
+   true,
+   ""
+  ],
+  [
+   "weights hcpya:hcpya-mni/seed42 present (sha256 checked by the extraction)",
+   true,
+   ""
+  ],
+  [
+   "2 GPUs visible",
+   true,
+   "2"
+  ],
+  [
+   "main chain not past wait_build (no GPU stage running)",
+   true,
+   "running wait_build"
+  ],
+  [
+   "production build: >= 24 subjects remaining (the main chain does not leave wait_build during the smoke)",
+   true,
+   "running remaining 561"
+  ],
+  [
+   "ds007857 chain not past wait_main",
+   true,
+   "None None"
+  ],
+  [
+   "no ext2-smoke scope running",
+   true,
+   ""
+  ],
+  [
+   "no SMOKE_COMPLETE.json yet (the smoke runs once)",
+   true,
+   ""
+  ],
+  [
+   "/data1 free >= 300 GB (the ds build stage itself needs 250 GB)",
+   true,
+   "819 GB"
+  ],
+  [
+   "python /home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+   true,
+   ""
+  ],
+  [
+   "python /data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python",
+   true,
+   ""
+  ]
+ ]
+}

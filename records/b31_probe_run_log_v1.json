@@ -1,0 +1,290 @@
+{
+ "started": "2026-11-27T12:33:06.465873+09:00",
+ "git_commit": "47d9420ac40ff96455f09e3ddada096b8a7fd74c",
+ "script_sha256": "12a44dce4845ff2ebcab2f89051c0d57ade6e2d5446a2038a4d8f5d1c8a565ba",
+ "sklearn": "1.9.1",
+ "numpy": "2.5.5",
+ "integrity_checks": [
+  [
+   "config sha256 == pre-registered",
+   true,
+   ""
+  ],
+  [
+   "sha256 probe_lib == config",
+   true,
+   ""
+  ],
+  [
+   "sha256 outer_folds == config",
+   true,
+   ""
+  ],
+  [
+   "sha256 inner_folds == config",
+   true,
+   ""
+  ],
+  [
+   "sha256 cohort_final_runs == config",
+   true,
+   ""
+  ],
+  [
+   "sha256 clips_k18 == config",
+   true,
+   ""
+  ],
+  [
+   "sha256 clips_k16 == config",
+   true,
+   ""
+  ],
+  [
+   "subject order identical across checkpoints",
+   true,
+   ""
+  ],
+  [
+   "105 subjects, 21 studies x 5",
+   true,
+   ""
+  ],
+  [
+   "outer fold file covers exactly these subjects",
+   true,
+   ""
+  ],
+  [
+   "outer fold file == deterministic rule",
+   true,
+   ""
+  ],
+  [
+   "inner fold file == rule",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-747h/seed42 mean1024_K18: sha256 == embedding manifest",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-747h/seed42 mean1024_K18: shape (105, 1024), finite",
+   true,
+   [
+    105,
+    1024
+   ]
+  ],
+  [
+   "readyneuro-747h/seed42 mean1024_K18: rows unique (row identity usable for leakage audit)",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-747h/seed42 mean1024_K16: sha256 == embedding manifest",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-747h/seed42 mean1024_K16: shape (105, 1024), finite",
+   true,
+   [
+    105,
+    1024
+   ]
+  ],
+  [
+   "readyneuro-747h/seed42 mean1024_K16: rows unique (row identity usable for leakage audit)",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-747h/seed42 temporal4096_K18: sha256 == embedding manifest",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-747h/seed42 temporal4096_K18: shape (105, 4096), finite",
+   true,
+   [
+    105,
+    4096
+   ]
+  ],
+  [
+   "readyneuro-747h/seed42 temporal4096_K18: rows unique (row identity usable for leakage audit)",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-747h/seed42 meansd2048_K18: sha256 == embedding manifest",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-747h/seed42 meansd2048_K18: shape (105, 2048), finite",
+   true,
+   [
+    105,
+    2048
+   ]
+  ],
+  [
+   "readyneuro-747h/seed42 meansd2048_K18: rows unique (row identity usable for leakage audit)",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-22373h/seed42 mean1024_K18: sha256 == embedding manifest",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-22373h/seed42 mean1024_K18: shape (105, 1024), finite",
+   true,
+   [
+    105,
+    1024
+   ]
+  ],
+  [
+   "readyneuro-22373h/seed42 mean1024_K18: rows unique (row identity usable for leakage audit)",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-22373h/seed42 mean1024_K16: sha256 == embedding manifest",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-22373h/seed42 mean1024_K16: shape (105, 1024), finite",
+   true,
+   [
+    105,
+    1024
+   ]
+  ],
+  [
+   "readyneuro-22373h/seed42 mean1024_K16: rows unique (row identity usable for leakage audit)",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-22373h/seed42 temporal4096_K18: sha256 == embedding manifest",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-22373h/seed42 temporal4096_K18: shape (105, 4096), finite",
+   true,
+   [
+    105,
+    4096
+   ]
+  ],
+  [
+   "readyneuro-22373h/seed42 temporal4096_K18: rows unique (row identity usable for leakage audit)",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-22373h/seed42 meansd2048_K18: sha256 == embedding manifest",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-22373h/seed42 meansd2048_K18: shape (105, 2048), finite",
+   true,
+   [
+    105,
+    2048
+   ]
+  ],
+  [
+   "readyneuro-22373h/seed42 meansd2048_K18: rows unique (row identity usable for leakage audit)",
+   true,
+   ""
+  ]
+ ],
+ "finished": "2026-11-27T13:02:01.872819+09:00",
+ "seconds": 1735.416588306427,
+ "leakage_audits": {
+  "readyneuro-747h/seed42|mean1024_K18": {
+   "n_fits": 205,
+   "expected_fits": 205,
+   "ok": true,
+   "convergence_warnings": 0
+  },
+  "readyneuro-22373h/seed42|mean1024_K18": {
+   "n_fits": 205,
+   "expected_fits": 205,
+   "ok": true,
+   "convergence_warnings": 0
+  },
+  "readyneuro-747h/seed42|mean1024_K16": {
+   "n_fits": 205,
+   "expected_fits": 205,
+   "ok": true,
+   "convergence_warnings": 0
+  },
+  "readyneuro-22373h/seed42|mean1024_K16": {
+   "n_fits": 205,
+   "expected_fits": 205,
+   "ok": true,
+   "convergence_warnings": 0
+  },
+  "readyneuro-747h/seed42|temporal4096_K18": {
+   "n_fits": 205,
+   "expected_fits": 205,
+   "ok": true,
+   "convergence_warnings": 0
+  },
+  "readyneuro-22373h/seed42|temporal4096_K18": {
+   "n_fits": 205,
+   "expected_fits": 205,
+   "ok": true,
+   "convergence_warnings": 0
+  },
+  "readyneuro-747h/seed42|meansd2048_K18": {
+   "n_fits": 205,
+   "expected_fits": 205,
+   "ok": true,
+   "convergence_warnings": 0
+  },
+  "readyneuro-22373h/seed42|meansd2048_K18": {
+   "n_fits": 205,
+   "expected_fits": 205,
+   "ok": true,
+   "convergence_warnings": 0
+  }
+ },
+ "verdict": "PASS",
+ "verdict_inputs": {
+  "null_centred": true,
+  "above_null_p95": {
+   "readyneuro-747h/seed42": true,
+   "readyneuro-22373h/seed42": true
+  },
+  "delta_signs": {
+   "mean1024_K18": -1,
+   "mean1024_K16": -1,
+   "temporal4096_K18": -1,
+   "meansd2048_K18": -1
+  },
+  "primary_ci95": [
+   -0.08571428571428574,
+   -0.01904761904761898
+  ]
+ },
+ "output_sha256": {
+  "primary": "13779cdbf65f316f15e67e906ddb4df8fda157546b8a5b2f8f2612501e08affd",
+  "oof": "d46c7d78881aba1132bad48a7793a61f869ec4392752b24955de9da3b720d8a4",
+  "sens": "f39747641bb48b609e6c331bbcaec528688d3a8eda30e5b87d0a4f9cd3067af3",
+  "perm": "b2666ae5cf3bd541b77f473e9cf98d31f26425afa32d0e733bfa9fcf689e82d4",
+  "boot": "038883564bee1c5b4e0b9fbe6c2df528c1957fe14488db429c1290697cfbf429"
+ }
+}

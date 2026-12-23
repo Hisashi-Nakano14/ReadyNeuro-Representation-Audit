@@ -1,0 +1,46 @@
+ds007857 fetch v2 (instruction artifacts/CC_instruction_ext2_ds007857_chain_v1.md, J6). THE USER RUNS IT.
+
+v1 (scripts/ext2_ds007857_fetch_v1.py: T1w + rest only) followed ext1's superseded fetch list v1 and is NOT used
+(artifacts/ext2_notes_20261209_v1.md 1). v2 applies ext1's fetch list v2 rule (scripts/ext1_acquisition_v1.py
+cmd_cohort_v2; artifacts/ext1_acquisition_decision_v1.md 3), i.e. the builder's own rule, to ds007857:
+  subjects  every sub-* with a T1w in anat/ and >= 1 plain-rest BOLD (ext1's cohort criteria without the participant
+            table, which is copied but never opened)
+  per subject  raw-BIDS *_bold.nii* sorted by key -> drop runs with < min_frames frames (the builder's bold_frames, an
+            8 KB ranged header read; an unreadable header drops the run) -> the first max_runs_per_subject;
+            the builder's T1w (first sorted raw-BIDS *_T1w.nii*); every *_bold.json that applies by BIDS inheritance
+  dataset   participants.tsv, participants.json, dataset_description.json
+  min_frames / max_runs_per_subject from the builder's dataset_configs/openneuro.yaml (50 / 20), the source ext1 used.
+Method as ext1 (functions imported unchanged): anonymous S3 HTTPS listing, 8 download threads, up to 5 rounds for
+failed files, then size + ETag verification of every file (scripts/ext1_acquisition_v1.verify_file: single-part ETag =
+MD5; multipart ETag reproduced with a standard part size). FETCH_VERIFIED.json is written only if every file passes.
+The builder functions run in the ReadyNeuro venv (this script calls itself there: `_select`); .venv runs the rest.
+Destination: /data1/test/readyneuro/ext2/ds007857/raw/openneuro.org/ds007857/ (ext1's mirror layout).
+Records: <root>/metadata_v2/{listing.json, snapshot.json, fetch_manifest_v2.csv, run_selection_v2.csv,
+manifest_summary.json}, <root>/raw/fetch_verification_v2.csv, <root>/raw/FETCH_VERIFIED.json; log on stdout.
+
+The user starts it (instruction 6.1):
+  tmux new-session -d -s ext2_ds007857_fetch_v2 "cd /home/test/CortexMAE-ReadyNeuro && /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_ds007857_fetch_v2.py --i-am-the-user-starting-a-long-job 2>&1 | tee -a /data1/test/readyneuro/ext2/logs/ext2_ds007857_fetch_v2.log"
+Without the flag: lists the bucket (metadata only), prints the list and the size before the frame filter (the header
+reads happen only in the real run) and exits; nothing is written.
+  ... ext2_ds007857_fetch_v2.py verify      re-checks size + ETag of the fetched files (no network; new report)
+
+listing: 12657 keys under s3://openneuro.org/ds007857/ (metadata only; no header was read)
+rule: min_frames 50, max_runs_per_subject 20 (from /data1/test/readyneuro/sources/ReadyNeuro/dataset_configs/openneuro.yaml)
+  subjects_listed: 302
+  subjects_fetched: 299
+  no_t1w_in_anat: 2
+  no_plain_rest: 1
+  bold_listed: 1192
+  bold_chosen: 1192
+  bold_beyond_cap: 0
+  files: 2686
+  bytes: 61.74 GB  dataset_metadata 0.00 GB, t1w 2.88 GB, bold 58.86 GB, bold_sidecar 0.00 GB
+  etag kinds: {'md5': 2686, 'multipart': 0, 'unknown': 0}
+  tasks of the BOLD files: {'auditory': 295, 'motor': 299, 'rest': 299, 'visual': 299}
+upper bound before the frame filter (runs with < 50 frames are dropped in the real run).
+expected time: about 37 min at 28 MB/s (ext1's fetch rate) + header reads (about 1 min) + verification (MD5, a few min)
+destination /data1/test/readyneuro/ext2/ds007857/raw/openneuro.org/ds007857; 8 threads; not started (the user adds --i-am-the-user-starting-a-long-job). Nothing was written.
+
+real	3m3.294s
+user	0m4.370s
+sys	0m0.230s

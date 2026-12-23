@@ -1,0 +1,35 @@
+{
+ "root": "/data1/test/readyneuro/ext2/build_affine_v1",
+ "config_path": "/data1/test/readyneuro/ext2/build_affine_v1/build_config.json",
+ "subjects_file": "/home/test/CortexMAE-ReadyNeuro/artifacts/ext2_cohort_648_ids_v1.txt",
+ "cohort_sha256": "9c53ee49103433271e09c6b73fd8ce8f291c83169923876bd199c9c7ecc84344",
+ "n_cohort": 648,
+ "canary_file": "/home/test/CortexMAE-ReadyNeuro/artifacts/ext2_pilot_subjects_v1.txt",
+ "canary_ref_dir": "/data1/test/readyneuro/ext2/pilot_v2/affine/shards/train/MNI152NLin2009cAsym_affine",
+ "raw_root": "/data1/test/readyneuro/ext1/raw",
+ "ext1_shards": "/data1/test/readyneuro/ext1/build/shards/train/native",
+ "ext1_preprocess_status": "/data1/test/readyneuro/ext1/build/preprocess_status.csv",
+ "readyneuro_new": "/data1/test/readyneuro/sources/ReadyNeuro_ext2_v1",
+ "readyneuro_orig": "/data1/test/readyneuro/sources/ReadyNeuro",
+ "rn_python": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python",
+ "venv_python": "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+ "tools_bin": "/data1/test/readyneuro/tools/ext1/bin",
+ "templateflow": "/data1/test/readyneuro/tools/ext1/templateflow",
+ "fs_license": "/data1/test/readyneuro/tools/ext1/freesurfer_license.txt",
+ "procs": 8,
+ "memory_max_gib": 180,
+ "expected_builder_commit": "30808f39c433790f678a596236b33842b9c1fbf5",
+ "expected_kernel_sha256": {
+  "new": "efbb9a325f16472067ff54af524b37d9a5bdff0e6f93d86aa578ff7732565355",
+  "orig": "fe16ba0f33ea93cf6ebff29fd80896f74ce2dd45426da812852eb77e2b87cacc"
+ },
+ "required_tags": [
+  "ext2-processing-plan-v1",
+  "ext2-builder-patch-v1",
+  "ext2-build-affine-prep-v1"
+ ],
+ "start_min_free_bytes": 700000000000,
+ "abort_free_bytes": 100000000000,
+ "fail_limit": 33,
+ "max_attempts": 2
+}

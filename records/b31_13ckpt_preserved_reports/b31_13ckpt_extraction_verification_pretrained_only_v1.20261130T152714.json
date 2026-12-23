@@ -1,0 +1,27 @@
+{
+ "checkpoints": {
+  "readyneuro-747h/seed43": "already aggregated (not repeated)",
+  "readyneuro-1520h/seed42": "already aggregated (not repeated)",
+  "readyneuro-1520h/seed43": "already aggregated (not repeated)",
+  "readyneuro-2984h/seed42": "already aggregated (not repeated)",
+  "readyneuro-2984h/seed43": "already aggregated (not repeated)",
+  "readyneuro-5919h/seed42": "already aggregated (not repeated)",
+  "readyneuro-5919h/seed43": "already aggregated (not repeated)",
+  "readyneuro-11837h/seed42": "already aggregated (not repeated)",
+  "readyneuro-11837h/seed43": "already aggregated (not repeated)",
+  "readyneuro-22373h/seed43": "already aggregated (not repeated)",
+  "readyneuro-22373h/seed44": "already aggregated (not repeated)"
+ },
+ "random_init": {},
+ "pilot": {
+  "readyneuro-747h/seed42": {
+   "files": 219,
+   "sha256_ok": true
+  },
+  "readyneuro-22373h/seed42": {
+   "files": 219,
+   "sha256_ok": true
+  }
+ },
+ "random_init_hashes_distinct": true
+}

@@ -1,0 +1,36 @@
+{
+ "created": "2026-12-13T08:32:12+09:00",
+ "n_subjects": 299,
+ "n_eligible": 294,
+ "ineligible_R": [
+  "ds007857__mindb232",
+  "ds007857__mindo107",
+  "ds007857__mindo169",
+  "ds007857__mindo227",
+  "ds007857__mindo418"
+ ],
+ "ineligible_A": [
+  "ds007857__mindb232",
+  "ds007857__mindo107",
+  "ds007857__mindo169",
+  "ds007857__mindo227",
+  "ds007857__mindo418"
+ ],
+ "per_level": {
+  "created": "2026-12-13T08:06:22+09:00",
+  "R": {
+   "included": 294,
+   "E2": 0,
+   "E5": 2,
+   "ineligible": 5
+  },
+  "A": {
+   "included": 294,
+   "E2": 0,
+   "E5": 2,
+   "ineligible": 5
+  }
+ },
+ "time_selection_n_differ": 0,
+ "seconds": 1550.3
+}

@@ -1,0 +1,7 @@
+2f0ef5a3523aae8809afd7670a781e05c88404004f7cefbe025a1d1006a7553d  build/shards/train/native/ds000030__11104.tar
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  build/shards/train/native/ds000030__11104.tar.done
+d39a9697085f209ca7d72ad05792ec4689d99d28d62d3f2c1344bed3627ac4df  raw/openneuro.org/ds000030/participants.tsv
+2f3bff33d999c2c3f99c67536b24340c13cff65a47004116617c35cf7614081d  raw/openneuro.org/ds000030/sub-11104/anat/sub-11104_T1w.nii.gz
+dabe630d84ab335fc08e39511ae35b2612022c18626cce1648a8e94590f7740e  raw/openneuro.org/ds000030/sub-11104/func/sub-11104_task-rest_bold.json
+2fb13f6fe88fb689fc4976df9e03b62288b27a9ddae1faa5ffe7d93ca3688755  raw/openneuro.org/ds000030/sub-11104/func/sub-11104_task-rest_bold.nii.gz
+687e3de62991298fb9260dedd689ca0c069ada55e14278ef6a9e6348b9d3b937  raw/openneuro.org/ds000030/task-rest_bold.json

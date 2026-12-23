@@ -1,0 +1,224 @@
+{
+ "created": "2026-12-08T15:26:06+09:00",
+ "definition": "artifacts/ext2_pilot_metric_definitions_v2.md 1-1, 1-2",
+ "n_bitwise": 9,
+ "n_subjects": 9,
+ "mismatching": [],
+ "rebuilt_with_unchanged_builder": [],
+ "subjects": [
+  {
+   "key": "ds004665__1031",
+   "new": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/shards/train/native/ds004665__1031.tar",
+   "existing": "/data1/test/readyneuro/ext1/build/shards/train/native/ds004665__1031.tar",
+   "new_sha256": "33e013e89f8660e6331a3d97a55143edbbf72351ef499a6f971d50d4a5ebe510",
+   "existing_sha256": "510f9c1c2bde0a6fcb7eb268d91f484ef2480453339d044e575aba7601888b0c",
+   "member_names_equal": true,
+   "n_members": [
+    16,
+    16
+   ],
+   "differing_members": [],
+   "bundle_json": {
+    "label_keys_removed_from_existing": [
+     "age",
+     "sex"
+    ],
+    "label_keys_in_new": [],
+    "equal_after_removal": true,
+    "differing_keys": [],
+    "key_order_equal": true
+   },
+   "bitwise": true
+  },
+  {
+   "key": "ds008507__12",
+   "new": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/shards/train/native/ds008507__12.tar",
+   "existing": "/data1/test/readyneuro/ext1/build/shards/train/native/ds008507__12.tar",
+   "new_sha256": "d01ce74c6218bce0e5fd0a17d498bdbc2ad7b927ea8d5f9de7196343d23aef1a",
+   "existing_sha256": "3bffae14f9a8a8a1df9e7df1b945ea50bf1251a01b06401cc3fb0dc3d90718cc",
+   "member_names_equal": true,
+   "n_members": [
+    56,
+    56
+   ],
+   "differing_members": [],
+   "bundle_json": {
+    "label_keys_removed_from_existing": [
+     "age",
+     "sex"
+    ],
+    "label_keys_in_new": [],
+    "equal_after_removal": true,
+    "differing_keys": [],
+    "key_order_equal": true
+   },
+   "bitwise": true
+  },
+  {
+   "key": "ds008557__21",
+   "new": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/shards/train/native/ds008557__21.tar",
+   "existing": "/data1/test/readyneuro/ext1/build/shards/train/native/ds008557__21.tar",
+   "new_sha256": "6971caa9b76d24af5f2f5a08c4d447d77bcfb2c6bc24ec32a6b9352dc7303aeb",
+   "existing_sha256": "9426e7beaf23b0832f88e106f2cf9dc3a28b788a20ff5de77c53c338f0956648",
+   "member_names_equal": true,
+   "n_members": [
+    48,
+    48
+   ],
+   "differing_members": [],
+   "bundle_json": {
+    "label_keys_removed_from_existing": [
+     "age",
+     "sex"
+    ],
+    "label_keys_in_new": [],
+    "equal_after_removal": true,
+    "differing_keys": [],
+    "key_order_equal": true
+   },
+   "bitwise": true
+  },
+  {
+   "key": "ds008579__20461",
+   "new": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/shards/train/native/ds008579__20461.tar",
+   "existing": "/data1/test/readyneuro/ext1/build/shards/train/native/ds008579__20461.tar",
+   "new_sha256": "0035e0756ec963a59d1d2c03bd5ec0222bbf257102b6fed46908685ea62834da",
+   "existing_sha256": "2cb7e44a9ecac7d6c15b9d55cf24b4786c65dd3929e9b617688c9075662a97af",
+   "member_names_equal": true,
+   "n_members": [
+    24,
+    24
+   ],
+   "differing_members": [],
+   "bundle_json": {
+    "label_keys_removed_from_existing": [
+     "age",
+     "sex"
+    ],
+    "label_keys_in_new": [],
+    "equal_after_removal": true,
+    "differing_keys": [],
+    "key_order_equal": true
+   },
+   "bitwise": true
+  },
+  {
+   "key": "ds008765__YA005",
+   "new": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/shards/train/native/ds008765__YA005.tar",
+   "existing": "/data1/test/readyneuro/ext1/build/shards/train/native/ds008765__YA005.tar",
+   "new_sha256": "e6fba860f1e0e2059229722d857bcaae2352991b8687734a68b7e7ac49e1c4b5",
+   "existing_sha256": "dd3bb9b5b4aa42427904dc7b388048e8c410c61cb6b12a5337afb3604a562fef",
+   "member_names_equal": true,
+   "n_members": [
+    44,
+    44
+   ],
+   "differing_members": [],
+   "bundle_json": {
+    "label_keys_removed_from_existing": [
+     "age",
+     "sex"
+    ],
+    "label_keys_in_new": [],
+    "equal_after_removal": true,
+    "differing_keys": [],
+    "key_order_equal": true
+   },
+   "bitwise": true
+  },
+  {
+   "key": "ds008844__9045",
+   "new": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/shards/train/native/ds008844__9045.tar",
+   "existing": "/data1/test/readyneuro/ext1/build/shards/train/native/ds008844__9045.tar",
+   "new_sha256": "798ae5ae6f52c78e6dcf4919bf3cf6fcf5953b38da1dfdafdfd3257216201959",
+   "existing_sha256": "1eaa0c14828feb8490d8958ca7346d5cef45c12192dee6707701b71d9216a9de",
+   "member_names_equal": true,
+   "n_members": [
+    52,
+    52
+   ],
+   "differing_members": [],
+   "bundle_json": {
+    "label_keys_removed_from_existing": [
+     "sex"
+    ],
+    "label_keys_in_new": [],
+    "equal_after_removal": true,
+    "differing_keys": [],
+    "key_order_equal": true
+   },
+   "bitwise": true
+  },
+  {
+   "key": "ds008919__037",
+   "new": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/shards/train/native/ds008919__037.tar",
+   "existing": "/data1/test/readyneuro/ext1/build/shards/train/native/ds008919__037.tar",
+   "new_sha256": "631d2cc37fd82e5a068610762f8f0e4a59ff238a76c4dc1ba15494160487c2ce",
+   "existing_sha256": "e2d55eadf724ff6fe4e2d01a50e4bd86bc8d7739162a4cf87d837735765e39d2",
+   "member_names_equal": true,
+   "n_members": [
+    16,
+    16
+   ],
+   "differing_members": [],
+   "bundle_json": {
+    "label_keys_removed_from_existing": [
+     "age",
+     "sex"
+    ],
+    "label_keys_in_new": [],
+    "equal_after_removal": true,
+    "differing_keys": [],
+    "key_order_equal": true
+   },
+   "bitwise": true
+  },
+  {
+   "key": "ds008985__9059",
+   "new": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/shards/train/native/ds008985__9059.tar",
+   "existing": "/data1/test/readyneuro/ext1/build/shards/train/native/ds008985__9059.tar",
+   "new_sha256": "9df2104e045484164061b7b40ea56af9e2cb08cf9f79f54e1219f1c42f54cb6e",
+   "existing_sha256": "50628c52f282b64c9716e2cf0d5bbeb124fe9270b1ecd7a5f7c5b42a74f1a164",
+   "member_names_equal": true,
+   "n_members": [
+    76,
+    76
+   ],
+   "differing_members": [],
+   "bundle_json": {
+    "label_keys_removed_from_existing": [
+     "age",
+     "sex"
+    ],
+    "label_keys_in_new": [],
+    "equal_after_removal": true,
+    "differing_keys": [],
+    "key_order_equal": true
+   },
+   "bitwise": true
+  },
+  {
+   "key": "ds009062__027",
+   "new": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/shards/train/native/ds009062__027.tar",
+   "existing": "/data1/test/readyneuro/ext1/build/shards/train/native/ds009062__027.tar",
+   "new_sha256": "63b26c7488365f7f780a246b033dba60bb355f7d543cdba581bdfa7a98ffc4da",
+   "existing_sha256": "265d9efc3d6c8ea7fad2bd3a29fe3f3de57eda2dc2837d2a4225a34df4117f07",
+   "member_names_equal": true,
+   "n_members": [
+    40,
+    40
+   ],
+   "differing_members": [],
+   "bundle_json": {
+    "label_keys_removed_from_existing": [
+     "age"
+    ],
+    "label_keys_in_new": [],
+    "equal_after_removal": true,
+    "differing_keys": [],
+    "key_order_equal": true
+   },
+   "bitwise": true
+  }
+ ]
+}

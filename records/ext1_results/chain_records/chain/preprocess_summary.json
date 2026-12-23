@@ -1,0 +1,181 @@
+{
+ "complete_marker": {
+  "finished": "2026-12-04T00:27:53+0900",
+  "verified_subjects": 681,
+  "not_verified": 0,
+  "ok_or_complete": 648,
+  "failed_after_retry": 33,
+  "status_csv": "/data1/test/readyneuro/ext1/build/preprocess_status.csv"
+ },
+ "n_ok_or_complete": 648,
+ "n_failed_after_retry": 33,
+ "failed": [
+  {
+   "key": "ds008942__02",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 08:39:13,806 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-02\", \"key\": \"ds008942__02\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:29:54,845 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__03",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 08:45:47,028 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-03\", \"key\": \"ds008942__03\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:31:32,198 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__04",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 08:45:51,553 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-04\", \"key\": \"ds008942__04\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:31:31,964 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__05",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 08:47:18,212 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-05\", \"key\": \"ds008942__05\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:31:29,591 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__06",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 08:46:11,135 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-06\", \"key\": \"ds008942__06\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:29:29,355 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__07",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 08:47:32,417 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-07\", \"key\": \"ds008942__07\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:29:42,355 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__08",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 08:51:06,369 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-08\", \"key\": \"ds008942__08\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:30:00,593 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__09",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 08:59:18,653 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-09\", \"key\": \"ds008942__09\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:29:58,629 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__10",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:00:48,720 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-10\", \"key\": \"ds008942__10\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:29:46,083 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__11",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:03:05,740 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-11\", \"key\": \"ds008942__11\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:29:36,706 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__12",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:07:22,360 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-12\", \"key\": \"ds008942__12\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:29:34,701 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__13",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:07:57,984 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-13\", \"key\": \"ds008942__13\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:29:32,377 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__14",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:13:38,349 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-14\", \"key\": \"ds008942__14\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:58:16,763 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__15",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:14:36,472 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-15\", \"key\": \"ds008942__15\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:58:22,280 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__16",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:14:48,986 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-16\", \"key\": \"ds008942__16\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:58:32,891 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__51",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:14:56,881 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-51\", \"key\": \"ds008942__51\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:58:25,122 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__52",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:08:28,938 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-52\", \"key\": \"ds008942__52\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:50:53,544 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__54",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 08:57:56,954 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-54\", \"key\": \"ds008942__54\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:40:12,276 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__55",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:12:15,769 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-55\", \"key\": \"ds008942__55\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:51:08,546 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__56",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:27:37,829 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-56\", \"key\": \"ds008942__56\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:59:43,958 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__57",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:28:10,711 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-57\", \"key\": \"ds008942__57\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:58:57,007 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__58",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:20:13,401 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-58\", \"key\": \"ds008942__58\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:50:56,141 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__59",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:32:10,349 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-59\", \"key\": \"ds008942__59\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-04 00:00:40,072 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__60",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:26:41,069 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-60\", \"key\": \"ds008942__60\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-03 23:50:54,428 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__61",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:37:15,193 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-61\", \"key\": \"ds008942__61\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-04 00:09:29,407 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__62",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:37:18,953 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-62\", \"key\": \"ds008942__62\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-04 00:19:46,170 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__63",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:41:21,819 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-63\", \"key\": \"ds008942__63\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-04 00:20:00,691 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__64",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:43:02,742 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-64\", \"key\": \"ds008942__64\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-04 00:20:22,367 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__65",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:43:33,391 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-65\", \"key\": \"ds008942__65\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-04 00:20:04,297 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__66",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:43:47,655 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-66\", \"key\": \"ds008942__66\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-04 00:27:15,558 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__67",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:44:01,616 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-67\", \"key\": \"ds008942__67\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-04 00:27:24,358 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__68",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:49:41,308 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-68\", \"key\": \"ds008942__68\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-04 00:27:53,679 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  },
+  {
+   "key": "ds008942__69",
+   "status": "failed (rc=1)",
+   "error": "2026-12-03 09:55:45,625 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"study\": \"ds008942\", \"subject\": \"sub-69\", \"key\": \"ds008942__69\", \"shipped\": 0, \"failed\": 1, \"runs\": [\"func_rest_0\"]} | 2026-12-04 00:27:37,926 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 fail"
+  }
+ ],
+ "n_not_verified": 0,
+ "not_verified": []
+}

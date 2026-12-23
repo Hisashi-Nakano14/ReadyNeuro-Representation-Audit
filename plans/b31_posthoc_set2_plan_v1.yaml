@@ -1,0 +1,82 @@
+# Post hoc set 2 plan v1 (frozen at tag b31-posthoc-set2-freeze-v1). Source: CC_instruction_b31_posthoc_set2_v1.md
+status: post hoc (after tag b31-decodability-13ckpt-results-v1); each analysis run once after the freeze tag
+prerequisite_tag: b31-reextract-equivalence-qc-v1
+threshold: 0.0952380952   # 10/105
+compute: {gpu: none, cpu_threads_max: 8, probe_env: /data1/test/venvs/b31-probe, probe_code: scripts/b31_probe_lib.py}
+wording: comparison among public checkpoints; never "scale effect" / "changed with scale"
+operational_details_fixed_before_computation:
+  q2a_distance: StandardScaler fit on the outer-fold training side; L2-normalise; max cosine similarity; ties -> first training subject in frozen cohort order
+  q2a_linear_reference: existing D3 values artifacts/b31_13ckpt/baseline_random_init_v1.json (5-seed mean 0.620952), not recomputed
+  q2b_pretrained_reference: same-representation BAcc of the 13 checkpoints from artifacts/b31_13ckpt/summary_v1.json
+  q2b_rule: b31_baseline_lib.judge_random_init (unchanged)
+  q3_missing: items b-d exclude an error if either study's value is 'missing'; item a excludes an error if either study has any missing field, shared = all 4 equal
+  q3_expected: per error, among the 20 other studies with non-missing value(s) for the item, fraction with the true study's value; mean over included errors
+  q3_values: D1 signatures (first subject per study), compared as strings
+  q3_error_unit: each (checkpoint, subject) with true != predicted on the primary OOF predictions
+  q4_mean: exact permutation expectation 3.5 * 105 * 21 = 7717.5 (empirical null mean also reported)
+  q4_tolerance: count |L_perm - mean| >= |L_obs - mean| - 1e-9
+  q4_rank_direction: larger c_is -> larger rank (scipy.stats.rankdata, average ties); L < mean -> lower with larger scale
+  q4_permutation: numpy default_rng(20261130); per permutation and subject, argsort of uniforms
+Q1:
+  action: specification draft only (artifacts/b31_posthoc_spatial_baseline_spec_draft_v1.md); no probe, no per-study tabulation
+  allowed_inspection: label-free input structure (array shape, dtype, coordinate dimension and overall range, patch counts)
+  frame:
+    input: frozen K=18 clips, preprocessed x and coord (same as D2); no encoder
+    grid: 6x6x6 if coordinates are 3-D, 12x12 if 2-D, common to all subjects
+    features_per_cell: [mean over cell of temporal mean, mean over cell of temporal SD, fraction of valid patches in the cell]
+    empty_cell: all three = 0
+    within_subject: arithmetic mean over the 18 clips
+    variants: {absolute: "grid fixed on the pooled coordinate range", normalised: "per-subject coordinates scaled to [0,1]"}
+    padding: same as D2 (including deterministic padding)
+    probe: identical to primary
+  reading:
+    vs_pretrained: {lt_threshold: "no material separation at this sample size", else: "spatial statistics below pretrained; not interpreted"}
+    vs_random_init_mean: {ge_threshold: "spatial statistics above random-init", else: "not materially separated from random-init"}
+Q2a:
+  targets: [13 pretrained checkpoints, random-init seeds 101 202 303 404 505]
+  representation: mean1024_K18
+  method: 1-NN, frozen outer folds, StandardScaler fit on training, cosine distance; no tuning
+  metrics: [OOF balanced accuracy, number correct]
+  reading_random_init:
+    rule: mean_1nn_5seed - mean_linear_5seed >= threshold
+    true: "random-init: study information more accessible to a nonlinear probe"
+    false: "random-init: no material gain from the nonlinear probe"
+  pretrained: numbers only
+  limitation: only one nonlinear probe; no difference does not mean no nonlinearly readable information
+Q2b:
+  targets: random-init seeds 101 202 303 404 505
+  representations: [mean1024_K16, temporal4096_K18, meansd2048_K18]
+  source: existing extracted and aggregated outputs (subject_level); no re-extraction; report and skip any representation that cannot be built
+  probe: identical to primary (b31_probe_lib.nested_cv)
+  reading: D4 random-init rule per representation for each of the 13 checkpoints; report count of "materially above random-init baseline" of 13
+Q3:
+  targets: primary OOF predictions of the 13 checkpoints (pilot two from artifacts/b31_probe_oof_predictions_v1.csv, analysis=primary)
+  items: [signature_all, Manufacturer, RepetitionTime, MagneticFieldStrength]
+  source: artifacts/b31_baseline_d1_v2.json
+  counts: [subjects misclassified by any checkpoint, subjects misclassified by >=7 of 13 and their studies]
+  reading: {concentrated: "observed >= 2 * expected AND shared errors >= 5 -> errors concentrated among studies sharing <item>", else: "not concentrated"}
+  test: none (descriptive)
+Q4:
+  status: exploratory (pattern found in the same data)
+  data: correctness of the 105 primary OOF predictions
+  c_is: mean correctness over the seeds of scale s
+  ranks: within subject over the 6 scales, average ties
+  statistic: L = sum_s w_s * R_s, w_s = 1..6 by pretraining hours ascending
+  permutation: {n: 100000, seed: 20261130, scheme: shuffle the 6 scale labels within each subject}
+  p_two_sided: (count(|L_perm - mean| >= |L_obs - mean|) + 1) / (n + 1)
+  report: [L observed, direction, two-sided p, number of subjects whose c_is vary across scales]
+  follow_up_rule_fixed_2026_11_30_before_computation:
+    p_gt_0.10: "SCALE-TREND FOLLOW-UP = NO-GO"
+    p_le_0.10: "SCALE-TREND FOLLOW-UP = ELIGIBLE"
+Q5:
+  action: prepare only if Q4 is ELIGIBLE; never executed here
+  cohort: all eligible holdout subjects of the 21 studies not in the primary 105 (design F criteria 1, 2, 4, 5; any sex; no ds005405)
+  probe: per checkpoint, C chosen within the 105 using frozen outer folds as CV, refit on all 105; same probe family, preprocessing, C grid
+  evaluation: new subjects only; no cross-validation
+  metrics: [balanced accuracy over studies with >=1 new subject, number correct]
+  confirmatory: Q4 statistic and permutation on new subjects only
+  reading: {replicated: "two-sided p <= 0.05 AND lower with larger scale -> ordered difference across public checkpoints replicated in independent holdout subjects", else: "not replicated"}
+  outputs_if_eligible: [artifacts/b31_posthoc_q5_plan_v1.md, subject list csv]
+outputs: [artifacts/b31_posthoc_set2_results_v1.md, artifacts/b31_posthoc_set2_results_v1.json]
+results_tag: b31-posthoc-set2-results-v1
+audit_zip: b31_audit_posthoc_set2_v1_<YYYYMMDD>.zip

@@ -1,0 +1,2 @@
+=== 2026-12-09T11:28:26+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage A_prepare --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[A_prepare] 9 subjects, 327 files copied, identical True

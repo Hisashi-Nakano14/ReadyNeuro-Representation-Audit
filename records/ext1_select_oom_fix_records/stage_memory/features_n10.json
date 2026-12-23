@@ -1,0 +1,25 @@
+{
+ "stage": "features (v3 compute_features)",
+ "n_subjects": 10,
+ "wall_seconds": 39.4,
+ "shapes": {
+  "D2": [
+   10,
+   18
+  ],
+  "Q1_absolute": [
+   10,
+   648
+  ],
+  "Q1_normalized": [
+   10,
+   648
+  ]
+ },
+ "self_ru_maxrss_gib": 2.74,
+ "children_ru_maxrss_gib": 0.0,
+ "cgroup_peak_gib": 2.816,
+ "cgroup_file_gib": 0.0,
+ "cgroup_memory_max": "34359738368",
+ "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+}

@@ -1,0 +1,104 @@
+{
+ "catalog_rerun": {
+  "catalog_public_datasets": 1965,
+  "used_studies": 838,
+  "condition_counts": {
+   "catalog_public_dsNNNNNN": 1965,
+   "c1_not_used": 1149,
+   "c2_human_fmri_catalog": 256,
+   "c2_after_listing_recheck": 198,
+   "c3_rest_plain": 58,
+   "c4_binary_sex": 38,
+   "c5_not_withdrawn_licence": 38,
+   "c6_no_described_overlap": 38
+  },
+  "new": {
+   "A_plus": 10,
+   "A_plus_subjects": 703,
+   "A": 11,
+   "A_subjects": 722,
+   "ge10_eligible_any_sex": 13,
+   "studies": 15
+  },
+  "older": {
+   "A_plus": 2,
+   "A_plus_subjects": 321,
+   "A": 3,
+   "A_subjects": 336,
+   "ge10_eligible_any_sex": 4,
+   "studies": 23
+  },
+  "new_plus_older": {
+   "A_plus": 12,
+   "A_plus_subjects": 1024,
+   "A": 14,
+   "A_subjects": 1058,
+   "ge10_eligible_any_sex": 17,
+   "studies": 38
+  },
+  "decision": "EXT1 FEASIBILITY = GO (A)"
+ },
+ "byte_ledger": {
+  "total_bytes": 126179847,
+  "by_kind": {
+   "graphql": 2054604,
+   "s3_list": 123360934,
+   "participants": 331859,
+   "description": 62418,
+   "sidecar": 370032
+  }
+ },
+ "b31_studies": [
+  "ds000030",
+  "ds000201",
+  "ds000221",
+  "ds002785",
+  "ds002790",
+  "ds002843",
+  "ds003346",
+  "ds003592",
+  "ds004169",
+  "ds004718",
+  "ds004856",
+  "ds004884",
+  "ds005237",
+  "ds005270",
+  "ds005613",
+  "ds005713",
+  "ds006148",
+  "ds006303",
+  "ds007286",
+  "ds007522",
+  "ds008162"
+ ],
+ "ext1_prereg": [
+  "ds008579",
+  "ds008985",
+  "ds008765",
+  "ds004665",
+  "ds008919",
+  "ds009062",
+  "ds008557",
+  "ds008942",
+  "ds008844",
+  "ds008507"
+ ],
+ "inventory_rows": 14,
+ "by_category": {
+  "候補": 1,
+  "別枠": 2,
+  "除外": 11
+ },
+ "candidates": [
+  "ds007857"
+ ],
+ "candidates_F": 175,
+ "candidates_M": 123,
+ "candidates_total": 298,
+ "class_appendix_A": "R-C",
+ "reference_new_only": {
+  "studies": [],
+  "total": 0,
+  "class": "R-C"
+ }
+}

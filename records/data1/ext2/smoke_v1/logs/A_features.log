@@ -1,0 +1,6 @@
+=== 2026-12-09T11:37:29+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage A_features --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[features] page cache released for 9 of 9 shards streamed; peak_rss=3.28GiB
+[features] dense 9/9 0s missing=0
+[features] A done (59s): 9 subjects, dense missing 0
+[features] dense 9/9 1s missing=0
+[features] DONE (60s) -> /data1/test/readyneuro/ext2/smoke_v1/A/chain/features

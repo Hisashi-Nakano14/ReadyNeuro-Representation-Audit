@@ -1,0 +1,30 @@
+=== 2026-12-12T13:40:04+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_features_v1.py run --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json
+[features] page cache released for 648 of 648 shards streamed; peak_rss=5.06GiB
+[features] dense 50/648 2s missing=0
+[features] dense 100/648 5s missing=0
+[features] dense 150/648 7s missing=0
+[features] dense 200/648 10s missing=0
+[features] dense 250/648 12s missing=0
+[features] dense 300/648 15s missing=0
+[features] dense 350/648 17s missing=0
+[features] dense 400/648 20s missing=0
+[features] dense 450/648 23s missing=0
+[features] dense 500/648 25s missing=0
+[features] dense 550/648 28s missing=0
+[features] dense 600/648 31s missing=0
+[features] dense 648/648 34s missing=0
+[features] A done (4053s): 648 subjects, dense missing 0
+[features] dense 50/648 2s missing=0
+[features] dense 100/648 4s missing=0
+[features] dense 150/648 7s missing=0
+[features] dense 200/648 9s missing=0
+[features] dense 250/648 11s missing=0
+[features] dense 300/648 13s missing=0
+[features] dense 350/648 15s missing=0
+[features] dense 400/648 18s missing=0
+[features] dense 450/648 20s missing=0
+[features] dense 500/648 23s missing=0
+[features] dense 550/648 25s missing=0
+[features] dense 600/648 28s missing=0
+[features] dense 648/648 31s missing=0
+[features] DONE (4084s) -> /data1/test/readyneuro/ext2/chain_v1/features

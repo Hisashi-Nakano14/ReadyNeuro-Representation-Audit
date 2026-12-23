@@ -1,0 +1,14 @@
+{
+ "cohort": "pilot-equiv",
+ "checkpoint": "readyneuro-747h/seed42",
+ "started": "2026-12-01T08:46:02.003822+09:00",
+ "wall_seconds": 549.286602973938,
+ "prior_state": "absent",
+ "return_code": 0,
+ "selection_dir": "/home/test/CortexMAE-ReadyNeuro/artifacts/b31_posthoc_q5/pilot_equiv_selection",
+ "raw_tree": "/data1/test/readyneuro/raw/b31_primary_v1/shards",
+ "n_subjects": 105,
+ "physical_gpu_index": 1,
+ "device_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+ "gpu_mapping": "none (v2)"
+}

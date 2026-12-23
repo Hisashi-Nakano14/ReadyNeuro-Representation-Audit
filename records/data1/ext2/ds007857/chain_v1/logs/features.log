@@ -1,0 +1,18 @@
+=== 2026-12-13T20:55:02+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_ds007857_chain_v1.py _stage features --config /data1/test/readyneuro/ext2/ds007857/chain_v1/ds_chain_config.json
+[features] page cache released for 294 of 294 shards streamed; peak_rss=3.33GiB
+[features] dense 50/294 2s missing=0
+[features] dense 100/294 5s missing=0
+[features] dense 150/294 7s missing=0
+[features] dense 200/294 10s missing=0
+[features] dense 250/294 12s missing=0
+[features] dense 294/294 14s missing=0
+[features] A done (1540s): 294 subjects, dense missing 0
+[features] dense 50/294 2s missing=0
+[features] dense 100/294 4s missing=0
+[features] dense 150/294 7s missing=0
+[features] dense 200/294 9s missing=0
+[features] dense 250/294 11s missing=0
+[features] dense 294/294 13s missing=0
+[features] DONE (1553s) -> /data1/test/readyneuro/ext2/ds007857/chain_v1/features
+[features] page cache released for 294 of 294 shards streamed; peak_rss=2.89GiB
+[features] R D2 / Q1 / GEO done: {'n_subjects': 294, 'finite': {'D2': True, 'Q1_absolute': True, 'Q1_normalized': True}, 'patches_out_of_abs_range_total': 28, 'seconds': 1127.6, 'code': 'ext1_analysis_v4.compute_features (frozen)'}

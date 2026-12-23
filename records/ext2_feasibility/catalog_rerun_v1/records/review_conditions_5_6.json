@@ -1,0 +1,470 @@
+[
+ {
+  "accession": "ds000031",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds000031",
+    "used_ids_nearby": [],
+    "context": "{\"Acknowledgements\": \"\", \"Authors\": [\"Russell Poldrack\"], \"BIDSVersion\": \"1.4.1\", \"DatasetDOI\": \"doi:10.18112/openneuro.ds000031.v2.0.2\", \"Funding\": [\"Texas Emerging Technology Fund\"], \"HowToAcknowledge\": \"Please acknowledge as follows: Data for the MyConnectome project were obtained fro"
+   },
+   {
+    "match": "ds000031",
+    "used_ids_nearby": [],
+    "context": "as Emerging Technology Fund\"], \"HowToAcknowledge\": \"Please acknowledge as follows: Data for the MyConnectome project were obtained from the OpenNeuro database (ds000031); also cite: Poldrack et al., (2015). Long-term neural and physiological phenotyping of a single human. Nature Communications.\", \"License\": \"CC0\", \"Name\": \"Myc"
+   }
+  ]
+ },
+ {
+  "accession": "ds001461",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds001461",
+    "used_ids_nearby": [],
+    "context": "rs\": [\"Wei Liao\", \"Yun-Shuang Fan\"], \"Acknowledgements\": \"\", \"HowToAcknowledge\": \"\", \"Funding\": \"\", \"ReferencesAndLinks\": [], \"DatasetDOI\": \"10.18112/openneuro.ds001461.v1.0.3\", \"BIDSVersion\": \"1.0.0\"} sub-1** : nonsmoking-schizophrenia  sub-2** : smoking-schizophrenia  sub-3** : nonsmoking-healthy controls sub-4** : smoking-h"
+   }
+  ]
+ },
+ {
+  "accession": "ds001529",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds001529",
+    "used_ids_nearby": [],
+    "context": "med/25175535\", \"Funding\": \"Swiss National Science Foundation SNF 310030-141202, SNF 310030-126029\", \"ReferencesAndLinks\": [], \"DatasetDOI\": \"10.18112/openneuro.ds001529.v1.0.1\", \"BIDSVersion\": \"1.0.2\"} "
+   }
+  ]
+ },
+ {
+  "accession": "ds001547",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds001547",
+    "used_ids_nearby": [],
+    "context": "for helpful discussion about high-resolution VASO in V1.\\n\", \"HowToAcknowledge\": \"\", \"Funding\": \"\", \"ReferencesAndLinks\": [], \"DatasetDOI\": \"10.18112/openneuro.ds001547.v1.1.0\", \"BIDSVersion\": \"\", \"ReferenceAndLinks\": [\"see ISMRM 2019\"]} # High-resolution VASO in V1  Renzo Huber   ### Abstract With recent developments of ultra"
+   }
+  ]
+ },
+ {
+  "accession": "ds001653",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds001653",
+    "used_ids_nearby": [],
+    "context": "eow Ling Yun\", \"Joanes Grandjean\"], \"Funding\": [\"This work was supported by the Singapore Bioimaging Consortium core funds\"], \"DatasetDOI\": \"10.18112/openneuro.ds001653.v1.0.2\", \"License\": \"CC0\"} "
+   }
+  ]
+ },
+ {
+  "accession": "ds001720",
+  "license": "unstated",
+  "hits": [
+   {
+    "match": "ds001720",
+    "used_ids_nearby": [],
+    "context": "ing from France-Alzheimer Association, Plan Alzheimer Foundation and the French Public Investment Bank’s “ROMANE” program.\"], \"DatasetDOI\": \"10.18112/openneuro.ds001720.v1.0.2\", \"BIDSVersion\": \"1.0.2\"} "
+   }
+  ]
+ },
+ {
+  "accession": "ds001725",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds001725",
+    "used_ids_nearby": [],
+    "context": ", and by project grants 31003A-141137 (to CRP and ES) and 310030-160310 (to MR) from the Swiss National Science Foundation.\", \"DatasetDOI\": \"10.18112/openneuro.ds001725.v1.1.0\", \"BIDSVersion\": \"1.0.2\"} "
+   }
+  ]
+ },
+ {
+  "accession": "ds001890",
+  "license": "unstated",
+  "hits": [
+   {
+    "match": "ds001890",
+    "used_ids_nearby": [],
+    "context": "m (SBIC), A*STAR, Singapore. Animal work was supported by Laboratory of Bio-optical Imaging (LBOI), SBIC A*STAR, Singapore\"], \"DatasetDOI\": \"10.18112/openneuro.ds001890.v1.0.1\"} Resting state fMRI data acquired on a cohort of triple transgenic mice for Alzheimer's disease-like pathology, 3xTGAD, and a cohort of controls.  Aim:"
+   }
+  ]
+ },
+ {
+  "accession": "ds001942",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds001942",
+    "used_ids_nearby": [],
+    "context": "Omer Faruk Gulban\", \"Kevin R. Sitek\", \"Satrajit S. Ghosh\", \"Michelle Moerel\", \"Federico De Martino\"], \"BIDSVersion\": \"1.0.1\", \"DatasetDOI\": \"10.18112/openneuro.ds001942.v1.2.0\", \"Funding\": [\"Data collected by Omer Faruk Gulban and Federico De Martino under NWO VIDI grant 864-13-012. \", \"Data also collected by Michelle Moerel u"
+   }
+  ]
+ },
+ {
+  "accession": "ds002154",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds002154",
+    "used_ids_nearby": [],
+    "context": ", and by project grants 31003A-141137 (to CRP and ES) and 310030-160310 (to MR) from the Swiss National Science Foundation.\", \"DatasetDOI\": \"10.18112/openneuro.ds002154.v1.0.0\", \"BIDSVersion\": \"1.0.2\"} "
+   }
+  ]
+ },
+ {
+  "accession": "ds003468",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds003468",
+    "used_ids_nearby": [],
+    "context": "ation (770/17; to I.K.), the National Institutes of Health (1R01NS091037; to I.K.) and the Adelis Foundation (to I.K.)\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds003468.v1.1.0\", \"License\": \"CC0\", \"ReferencesAndLinks\": [], \"Acknowledgements\": \"We thank Technion’s Biological Core Facilities and Edith Suss-Toby for her assistance"
+   }
+  ]
+ },
+ {
+  "accession": "ds004068",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds003743",
+    "used_ids_nearby": [],
+    "context": "tps://doi.org/10.1101/2021.07.27.454049. Consider including the following message: 'This data was obtained from the OpenNeuro database. Its accession number is ds003743.'\", \"ReferencesAndLinks\": [\"https://doi.org/10.1101/2021.07.27.454049\", \"Kaptan, M., Vannesjo, S. J., Mildner, T., Horn, U., Hartley-Davies, R., Oliva, V., Bro"
+   },
+   {
+    "match": "ds004068",
+    "used_ids_nearby": [],
+    "context": "esearch Council under the European Union’s Horizon 2020 research and innovation programme (grant agreement No 758974).\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds004068.v1.0.1\"} Description -------- This is a data set consisting of spinal cord MRI data from 48 participants. For each participant, there is i) a T2-weighted anato"
+   }
+  ]
+ },
+ {
+  "accession": "ds004146",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds004146",
+    "used_ids_nearby": [],
+    "context": " Research Ethics Committee (HREC) (reference HREC/16/QRCH/270)\", \"University of Queensland HREC (reference 2016001784)\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds004146.v1.0.4\"} The Queensland Twin Adolescent Brain (QTAB) Project  We describe the Queensland Twin Adolescent Brain (QTAB) dataset and provide a detailed methodolog"
+   }
+  ]
+ },
+ {
+  "accession": "ds004386",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds004386",
+    "used_ids_nearby": [],
+    "context": "oi.org/10.1016/j.neuroimage.2023.120152. Consider including the following message: 'This data was obtained from the OpenNeuro database. Its accession number is ds004386.'\", \"ReferencesAndLinks\": [\"Kaptan, M., Horn, U., Vannesjo, S. J., Mildner, T., Weiskopf, N., Finsterbusch, J., Brooks, J. C. W., & Eippert, F. (2023). Reliabi"
+   },
+   {
+    "match": "ds004386",
+    "used_ids_nearby": [],
+    "context": "esearch Council under the European Union’s Horizon 2020 research and innovation programme (grant agreement No 758974).\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds004386.v1.1.2\"} README  Description --------  This data set consists of two sessions of resting-state spinal cord fMRI data from 48 healthy participants. This data se"
+   },
+   {
+    "match": "openneuro.org/datasets/ds004068",
+    "used_ids_nearby": [],
+    "context": "llected as a part of a larger methodological project (see https://doi.org/10.1002/hbm.26018). Data from these 48 participants have already been shared (https://openneuro.org/datasets/ds004068/versions/1.0.3), but here we provide previously unavailable resting-state fMRI data associated with the following manuscript: https://www.sciencedirect.com/sci"
+   }
+  ]
+ },
+ {
+  "accession": "ds004498",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds004498",
+    "used_ids_nearby": [],
+    "context": "{\"Name\": \"Perinatal Stroke\", \"BIDSVersion\": \"1.8.0\", \"Authors\": [\"Evan Gordon, Ph.D.\", \"Timothy Laumann, Ph.D.\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds004498.v2.0.0\", \"License\": \"CC0\"} "
+   }
+  ]
+ },
+ {
+  "accession": "ds004533",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds004533",
+    "used_ids_nearby": [],
+    "context": "ed by grants from DGAPA-PAPIIT (IN 203818) and CONACyT (Fronteras No. 225-2015 and scholarship to E. V. C. No. 755580).\", \"DatasetDOI\": \"doi:10.18112/openneuro.ds004533.v1.0.0\"} "
+   }
+  ]
+ },
+ {
+  "accession": "ds004645",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds004645",
+    "used_ids_nearby": [],
+    "context": "olars Program\", \"Pew Biomedical Scholars Program\", \"Sloan Fellowship\", \"One Mind Risint Star award\", \"NIH T32-GM008764\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds004645.v1.0.0\"} # README  This dataset contains 7T fMRI data from 15 subjects collected between May-October 2021.   Subjects underwent a total of 7 functional scans: "
+   }
+  ]
+ },
+ {
+  "accession": "ds004665",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds004665",
+    "used_ids_nearby": [],
+    "context": " medial temporal lobe\", \"BIDSVersion\": \"1.1.1\", \"License\": \"CC0\", \"Authors\": [\"Christopher R. Doxey\", \"C. Brock Kirwan\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds004665.v1.0.0\"} ABSTRACT Structures of the medial temporal lobe (MTL) are known to be involved in declarative memory processes. However, little is known about how age"
+   }
+  ]
+ },
+ {
+  "accession": "ds004796",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds004796",
+    "used_ids_nearby": [],
+    "context": "he Nicolaus Copernicus University in Toruń at the Ludwik Rydygier Collegium Medicum in Bydgoszcz, Poland (KB 684/2019)\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds004796.v1.1.0\", \"Genetics\": {\"Dataset\": \"https://openneuro.org/datasets/ds004796\", \"Database\": \"https://openneuro.org/datasets/ds004796\"}, \"ReferencesAndLinks\": []} #"
+   },
+   {
+    "match": "openneuro.org/datasets/ds004796",
+    "used_ids_nearby": [],
+    "context": "udwik Rydygier Collegium Medicum in Bydgoszcz, Poland (KB 684/2019)\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds004796.v1.1.0\", \"Genetics\": {\"Dataset\": \"https://openneuro.org/datasets/ds004796\", \"Database\": \"https://openneuro.org/datasets/ds004796\"}, \"ReferencesAndLinks\": []} ## A Polish Electroencephalography, Alzheimer’s Risk-genes, Lifestyle and N"
+   },
+   {
+    "match": "openneuro.org/datasets/ds004796",
+    "used_ids_nearby": [],
+    "context": "KB 684/2019)\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds004796.v1.1.0\", \"Genetics\": {\"Dataset\": \"https://openneuro.org/datasets/ds004796\", \"Database\": \"https://openneuro.org/datasets/ds004796\"}, \"ReferencesAndLinks\": []} ## A Polish Electroencephalography, Alzheimer’s Risk-genes, Lifestyle and Neuroimaging (PEARL-Neuro) Database   IMPORTANT NOTE: Th"
+   }
+  ]
+ },
+ {
+  "accession": "ds005264",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds005264",
+    "used_ids_nearby": [],
+    "context": "tion Program protocol # HS-22-00008\"], \"ReferencesAndLinks\": [\"www.socalkinesia.org\", \"https://parkinsonsroadmap.org/#\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds005264.v1.1.1\"} # Ultra-High Field Functional Connectivity / Network Mapping (highresFC) from the SKIP Dataset  The Socal Kinesia and Incentivization for Parkinson's "
+   }
+  ]
+ },
+ {
+  "accession": "ds006212",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds006212",
+    "used_ids_nearby": [],
+    "context": "1-NS134712\", \"US National Institute of Health grant R01-NS121040\"], \"ReferencesAndLinks\": [\"https://doi.org/...\", \"...\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds006212.v1.0.3\", \"EthicsApprovals\": [\"Institutional Review Board (IRB) of the University of Southern California\"]} raw data for analyzing cerebral microvascular volume"
+   }
+  ]
+ },
+ {
+  "accession": "ds006373",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds006373",
+    "used_ids_nearby": [],
+    "context": "edgements\": \"TODO: whom you want to acknowledge\", \"Authors\": [\"Roselyne Chauvin\", \"Evan Gordon\"], \"BIDSVersion\": \"1.8.0\", \"DatasetDOI\": \"doi:10.18112/openneuro.ds006373.v1.1.0\", \"Funding\": [\"TODO\", \"GRANT #1\", \"GRANT #2\"], \"HowToAcknowledge\": \"TODO: describe how to acknowledge -- either cite a corresponding paper, or just in a"
+   }
+  ]
+ },
+ {
+  "accession": "ds006677",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds006677",
+    "used_ids_nearby": [],
+    "context": "paper 'Ubiquitous cortical sensitivity to visual information during naturalistic, audiovisual movie viewing' (link TBD)\", \"DatasetDOI\": \"doi:10.18112/openneuro.ds006677.v1.1.0\", \"License\": \"CC0\"} "
+   }
+  ]
+ },
+ {
+  "accession": "ds007276",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds007276",
+    "used_ids_nearby": [],
+    "context": ". Multi-Task Batteries for Precision Functional Mapping. eLife, reviewed preprint. https://doi.org/10.7554/eLife.111868\", \"DatasetDOI\": \"doi:10.18112/openneuro.ds007276.v1.3.0\"} Language Task Battery (LTB) dataset: -fMRI data for 17 subjects, 8 of which had resting state data as well.  Task data: -16 tasks (including rest), so"
+   }
+  ]
+ },
+ {
+  "accession": "ds007544",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds007544",
+    "used_ids_nearby": [],
+    "context": "turalistic Social Mind Neuroimaging Database (NSM) and include the dataset DOI in any publications that use these data.\", \"DatasetDOI\": \"doi:10.18112/openneuro.ds007544.v2.0.0\", \"License\": \"CC0\"} # Naturalistic Social Mind Neuroimaging Database (NSM)  ## Overview  The Naturalistic Social Mind Neuroimaging Database (NSM) is a B"
+   }
+  ]
+ },
+ {
+  "accession": "ds007857",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds007857",
+    "used_ids_nearby": [],
+    "context": "(2019) BMC Neurology doi:10.1186/s12883-019-1294-6\", \"ReferencesAndLinks\": [\"https://doi.org/10.1186/s12883-019-1294-6\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds007857.v1.0.4\"} # Michigan Neural Distinctiveness (MiND) Study  This dataset contains multimodal neuroimaging data collected as part of the MiND project, investigatin"
+   }
+  ]
+ },
+ {
+  "accession": "ds008174",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds008174",
+    "used_ids_nearby": [],
+    "context": "\"Description\": \"Anatomical images were defaced with pydeface. Suffixes processed: T1w.\", \"Date\": \"2026-07-13T11:58:56\"}], \"DatasetDOI\": \"doi:10.18112/openneuro.ds008174.v1.0.0\"} ### Data  This dataset includes T1-weighted and resting-state fMRI scans from idiopathic cervical dystonia patients. All data were collected at Monash"
+   }
+  ]
+ },
+ {
+  "accession": "ds008507",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds008507",
+    "used_ids_nearby": [],
+    "context": "tedBy\": [{\"Name\": \"RetinoMaps experiments codes\", \"CodeURL\": \"https://github.com/mszinte/RetinoMaps\"}], \"License\": \"CC0\", \"DatasetDOI\": \"doi:10.18112/openneuro.ds008507.v1.0.0\", \"Acknowledgements\": \"\", \"HowToAcknowledge\": \"\", \"SourceDatasets\": [], \"ReferencesAndLinks\": []} "
+   }
+  ]
+ },
+ {
+  "accession": "ds008557",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "openneuro.org/datasets/ds007544",
+    "used_ids_nearby": [],
+    "context": "2422033, 32595491, 32430041 to Yin Wang; 32371139 to Yijie Zhang)\", \"Fundamental Research Funds for the Central Universities\"], \"ReferencesAndLinks\": [\"https://openneuro.org/datasets/ds007544\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds008557.v1.0.0\"} # Naturalistic Social Mind (NSM): A theory‑informed reference dataset for naturalistic social cognit"
+   },
+   {
+    "match": "ds008557",
+    "used_ids_nearby": [],
+    "context": "amental Research Funds for the Central Universities\"], \"ReferencesAndLinks\": [\"https://openneuro.org/datasets/ds007544\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds008557.v1.0.0\"} # Naturalistic Social Mind (NSM): A theory‑informed reference dataset for naturalistic social cognition  ## Overview NSM is a BIDS‑formatted (v1.9.0) "
+   },
+   {
+    "match": "also included",
+    "used_ids_nearby": [],
+    "context": "ars) watching eight videos (~35 min) with >150,000 theory‑driven, time‑resolved social annotations (2‑s resolution, matching TR). A 6‑min resting‑state scan is also included. The dataset supports research on naturalistic social cognition, encoding/decoding models, and benchmarking computational models against human judgments.  ## S"
+   }
+  ]
+ },
+ {
+  "accession": "ds008579",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds008579",
+    "used_ids_nearby": [],
+    "context": ". Satterthwaite\"], \"Acknowledgments\": \"\", \"HowToAcknowledge\": \"\", \"Funding\": [\"R01MH107703\"], \"ReferencesAndLinks\": [\"\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds008579.v1.0.0\"} GRMPY Raw data "
+   }
+  ]
+ },
+ {
+  "accession": "ds008765",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds008765",
+    "used_ids_nearby": [],
+    "context": "e relative to the preprocessed series rather than to the raw images and are now shifted by +60 s to the raw timeline.\"}], \"DatasetDOI\": \"doi:10.18112/openneuro.ds008765.v1.2.1\", \"HowToAcknowledge\": \"If you use this dataset, please cite Kuhnke, Martin et al. (2026; https://doi.org/10.1016/j.cortex.2026.09.006).\", \"ReferencesAnd"
+   },
+   {
+    "match": "overlap",
+    "used_ids_nearby": [],
+    "context": "e group-level statistical maps for the   semantic > non-semantic contrast (younger adults, older adults, their conjunction, the   age-group difference, and its overlap with two published templates). Already   thresholded at corrected p < 0.05.  See the README in each derivatives directory for the full processing and model spe"
+   }
+  ]
+ },
+ {
+  "accession": "ds008813",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds008813",
+    "used_ids_nearby": [],
+    "context": "co (UNAM)\", \"Authors\": [\"Joel Martinez-Soto\", \"Leopoldo Gonzalez-Santos\", \"Fernando A. Barrios\"], \"BIDSVersion\": \"1.9.0\", \"DatasetDOI\": \"doi:10.18112/openneuro.ds008813.v2.0.0\", \"Funding\": [\"Dirección General de Asuntos del Personal Académico (DGAPA) Postdoctoral Fellowship Program at the Universidad Nacional Autónoma de Méxic"
+   }
+  ]
+ },
+ {
+  "accession": "ds008844",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds008844",
+    "used_ids_nearby": [],
+    "context": "estigating the neural mechanisms of morphological learning and consolidation in adults learning an artificial language.\", \"DatasetDOI\": \"doi:10.18112/openneuro.ds008844.v1.0.0\"} # Known Issues  * Not all participants have data for all functional tasks. The number of participants with available data is:   - AR (Auditory Repetit"
+   }
+  ]
+ },
+ {
+  "accession": "ds008919",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds008919",
+    "used_ids_nearby": [],
+    "context": "in an untreated chronic pain population, beyond regression to the mean and the placebo effect. Pain Reports 9.3 (2024)\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds008919.v1.0.1\"} ## Participants:  For this study 27 participants with chronic lower back pain (14 males, 13 females) and 25 control participants (10 males, 15 females"
+   }
+  ]
+ },
+ {
+  "accession": "ds008942",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds008942",
+    "used_ids_nearby": [],
+    "context": "1-NS134712\", \"US National Institute of Health grant R01-NS121040\"], \"ReferencesAndLinks\": [\"https://doi.org/...\", \"...\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds008942.v1.0.0\"} raw data for hippocampal vascular MRI study  cite this paper:  F. Guo, A.J. Kim, C. Zhao, et al. Distinct spatial organization of human hippocampal pe"
+   }
+  ]
+ },
+ {
+  "accession": "ds008985",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds008985",
+    "used_ids_nearby": [],
+    "context": "\", \"BIDSVersion\": \"1.9.0\", \"DatasetType\": \"raw\", \"License\": \"CC0\", \"Authors\": [\"Tongyi Zhang\", \"Yajie Gong\", \"Xin Zhao\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds008985.v1.0.1\"} Data for the paper \"General decision parameters account for shared behavioural and neural variation across interference and response inhibition\". "
+   }
+  ]
+ },
+ {
+  "accession": "ds009028",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds009028",
+    "used_ids_nearby": [],
+    "context": "ng\", \"Chao Zou\", \"Dong Liang\", \"Hairong Zheng\", \"Ye Li\", \"Yi He\"], \"EthicsApprovals\": [\"SIAT-IACUC-240702-YGS-LY-A2838\"], \"DatasetDOI\": \"doi:10.18112/openneuro.ds009028.v1.0.0\"} SIAT awake-mouse MRI: eight-subject analysis subset  Contents -------- This subset contains one T2-weighted anatomical image and one selected long BOL"
+   },
+   {
+    "match": "ds009028",
+    "used_ids_nearby": [],
+    "context": "ween the two scan occasions for sub-03 were not provided. These omissions are reported explicitly rather than filled with inferred values. OpenNeuro accession: ds009028. The preparation archive and audit records are retained separately from this release. "
+   }
+  ]
+ },
+ {
+  "accession": "ds009062",
+  "license": "CC0",
+  "hits": [
+   {
+    "match": "ds009062",
+    "used_ids_nearby": [],
+    "context": "glab_vmPFC\", \"Authors\": [\"Dong-Hui Song\", \"Si-Yi Li\", \"Ming-Xue Fu\", \"Guo-Qiu Chen\", \"Yin Wang\"], \"BIDSVersion\": \"1.0.2\", \"DatasetDOI\": \"doi:10.18112/openneuro.ds009062.v1.0.1\", \"License\": \"CC0\"} "
+   }
+  ]
+ }
+]

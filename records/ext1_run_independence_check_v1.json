@@ -1,0 +1,105 @@
+{
+ "key": "ds000030__11104",
+ "full_run": "func_rest_4",
+ "rest_only_run": "func_rest_0",
+ "items": {
+  "run.values.npy": {
+   "bitwise": false,
+   "shape": [
+    [
+     200000,
+     303
+    ],
+    [
+     199958,
+     303
+    ]
+   ],
+   "max_abs_diff": null
+  },
+  "run.mean.npy": {
+   "bitwise": false,
+   "shape": [
+    [
+     200000
+    ],
+    [
+     199958
+    ]
+   ],
+   "max_abs_diff": null
+  },
+  "run.std.npy": {
+   "bitwise": false,
+   "shape": [
+    [
+     200000
+    ],
+    [
+     199958
+    ]
+   ],
+   "max_abs_diff": null
+  },
+  "run.json": {
+   "scale_equal": false,
+   "keys_differing": {
+    "phase": [
+     "4",
+     "0"
+    ],
+    "scale": [
+     0.02688167414327306,
+     0.026882378135140488
+    ]
+   }
+  },
+  "bold_idx": {
+   "bitwise": false
+  },
+  "bold_gm": {
+   "bitwise": false
+  },
+  "bold_cortical_gm": {
+   "bitwise": false
+  },
+  "bold_seg": {
+   "bitwise": false
+  },
+  "bold_affine": {
+   "bitwise": true
+  },
+  "t1_values": {
+   "bitwise": true
+  },
+  "t1_idx": {
+   "bitwise": true
+  },
+  "t1_gm": {
+   "bitwise": true
+  },
+  "t1_cortical_gm": {
+   "bitwise": true
+  },
+  "t1_seg": {
+   "bitwise": true
+  },
+  "t1_affine": {
+   "bitwise": true
+  },
+  "bundle.json": {
+   "equal": true
+  },
+  "patches": {
+   "n": [
+    794,
+    794
+   ],
+   "grid_centers_bitwise": true,
+   "world_centers_bitwise": true
+  }
+ },
+ "pass": false,
+ "verdict": "RUN INDEPENDENCE: FAIL",
+ "created": "2026-12-01T15:45:36+0900"
+}

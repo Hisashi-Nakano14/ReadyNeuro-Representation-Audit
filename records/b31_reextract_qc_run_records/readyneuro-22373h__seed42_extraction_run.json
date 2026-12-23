@@ -1,0 +1,75 @@
+{
+ "checkpoint": "readyneuro-22373h/seed42",
+ "verification": {
+  "checkpoint": "readyneuro-22373h/seed42",
+  "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+  "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+  "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/model.safetensors",
+  "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/config.yaml",
+  "weights_sha256": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+  "weights_sha256_expected": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+  "weights_lfs_oid_in_pinned_tree": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+  "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+  "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+  "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+  "n_tensors": 196,
+  "safetensors_metadata": {
+   "format": "pt",
+   "step": "200000",
+   "artifact": "fmrifm-encoder"
+  },
+  "problems": []
+ },
+ "started": "2026-11-30T16:00:26.704891+09:00",
+ "finished": "2026-11-30T16:09:33.870530+09:00",
+ "runtime_seconds": 547.1653699874878,
+ "peak_vram_gib": 1.4713397026062012,
+ "determinism": [
+  {
+   "shard": "ds000030__11104",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds000201__9094",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds000221__010284",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "qa_clips": [
+  [
+   "ds000030__11104",
+   0
+  ],
+  [
+   "ds000201__9094",
+   0
+  ],
+  [
+   "ds000221__010284",
+   0
+  ]
+ ],
+ "n_subjects": 105,
+ "n_forwards": 2582,
+ "environment": {
+  "python": "3.14.8",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "CUDA_VISIBLE_DEVICES": "1",
+  "torch_threads": 8,
+  "OMP_NUM_THREADS": "8",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+  "git_commit": "c074b84d5f76737918dcac552882872f659f34e1"
+ },
+ "config_sha256": "a2fdca4062b2fad3ac439629c9dff4ff7d75277ed057e5966e03366283dbbc7e"
+}

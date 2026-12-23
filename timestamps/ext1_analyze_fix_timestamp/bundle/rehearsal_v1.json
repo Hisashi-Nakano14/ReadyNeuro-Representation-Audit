@@ -1,0 +1,165 @@
+{
+ "what": "ext1 analyze stage rehearsal on SYNTHETIC features (instruction F3)",
+ "synthetic_inputs": {
+  "SYNTHETIC": true,
+  "seed": 20261208,
+  "n_subjects": 648,
+  "n_studies": 9,
+  "n_models": 18,
+  "n_npz_files": 11664,
+  "shapes": {
+   "mean1024 per shard": "[n_blocks (K18 u K16), 1024] float32",
+   "D2": [
+    648,
+    18
+   ],
+   "Q1_absolute": [
+    648,
+    648
+   ],
+   "Q1_normalized": [
+    648,
+    648
+   ]
+  },
+  "real_inputs_read": [
+   "artifacts/ext1_results/selection/*",
+   "artifacts/ext1_cohort_subjects_v1.csv"
+  ],
+  "seconds": 9.2
+ },
+ "run": {
+  "return_code": 0,
+  "wall_seconds": 151.1,
+  "unit": "ext1-rehearsal-analyze-20261208T080141.scope",
+  "memory_max": "8589934592",
+  "memory_swap_max": "0",
+  "cgroup_peak_gib": 0.905,
+  "cgroup_file_gib_at_end": 0.003,
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+  "self_ru_maxrss_gib": 0.171,
+  "children_ru_maxrss_gib": 0.0,
+  "real_results_folder_unchanged": true,
+  "real_result_file_absent": true,
+  "result_file": "/data1/test/readyneuro/ext1/diag/analyze_rehearsal_v1/SYNTHETIC_results/ext1_results_v1.SYNTHETIC_REHEARSAL.json"
+ },
+ "result_file": "/data1/test/readyneuro/ext1/diag/analyze_rehearsal_v1/SYNTHETIC_results/ext1_results_v1.SYNTHETIC_REHEARSAL.json",
+ "stages_reached": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "U1": true,
+  "U2": true,
+  "decision": true,
+  "write_once": true
+ },
+ "H3_manufacturer_by_study (real metadata)": {
+  "ds004665": "Siemens",
+  "ds008507": "Siemens",
+  "ds008557": "Siemens",
+  "ds008579": "Siemens",
+  "ds008765": "Siemens",
+  "ds008844": "Philips",
+  "ds008919": "Philips",
+  "ds008985": null,
+  "ds009062": "Siemens"
+ },
+ "H3_targets": {
+  "ds004665": "Siemens",
+  "ds008507": "Siemens",
+  "ds008557": "Siemens",
+  "ds008579": "Siemens",
+  "ds008765": "Siemens",
+  "ds008844": "Philips",
+  "ds008919": "Philips",
+  "ds009062": "Siemens"
+ },
+ "analysis_seconds_reported_by_cmd_analyze": 147.2,
+ "checks": [
+  {
+   "item": "R2-1 H1 label",
+   "ok": true
+  },
+  {
+   "item": "R2-1 H2 label",
+   "ok": true
+  },
+  {
+   "item": "R2-1 ASYMMETRY label",
+   "ok": true
+  },
+  {
+   "item": "R2-2 n_subjects",
+   "ok": true
+  },
+  {
+   "item": "R2-2 studies",
+   "ok": true
+  },
+  {
+   "item": "R2-2 subjects_per_study_sex (F/M per study)",
+   "ok": true
+  },
+  {
+   "item": "R2-2 exclusions (selection.json / excluded.csv, not the result file)",
+   "ok": true
+  },
+  {
+   "item": "R2-3 H1 BA of the 13 checkpoints, 5 seeds, D2, Q1 x2",
+   "ok": true
+  },
+  {
+   "item": "R2-3 random-init 5-seed mean",
+   "ok": true
+  },
+  {
+   "item": "R2-3 counts a/b/c of 13",
+   "ok": true
+  },
+  {
+   "item": "R2-4 D2 sex BA and p",
+   "ok": true
+  },
+  {
+   "item": "R2-4 13 checkpoints sex BA (difference to D2 computable)",
+   "ok": true
+  },
+  {
+   "item": "R2-4 condition (a) and (b) count",
+   "ok": true
+  },
+  {
+   "item": "R2-5 H3 manufacturer by study + targets",
+   "ok": true
+  },
+  {
+   "item": "R2-5 H3 per feature set BA, p, reading (if >= 2 classes)",
+   "ok": true
+  },
+  {
+   "item": "R2-5 descriptive: 13 checkpoint values + seed mean per scale",
+   "ok": true
+  },
+  {
+   "item": "R2-5 descriptive: U2 few-shot m=1..4 per set",
+   "ok": true
+  },
+  {
+   "item": "R2-5 descriptive: U1 study share of variance per set",
+   "ok": true
+  },
+  {
+   "item": "R2-5 descriptive: Q1 (i)/(ii) and pretrained sex",
+   "ok": true
+  },
+  {
+   "item": "code_tag v4",
+   "ok": true
+  },
+  {
+   "item": "run: rc 0, real results untouched",
+   "ok": true
+  }
+ ],
+ "all_ok": true
+}

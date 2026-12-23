@@ -1,0 +1,25 @@
+{
+ "command": [
+  "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+  "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_ds007857_chain_v1.py",
+  "_stage",
+  "verify",
+  "--config",
+  "/data1/test/readyneuro/ext2/ds007857/chain_v1/ds_chain_config.json"
+ ],
+ "return_code": 0,
+ "seconds": 48.8,
+ "ended": "2026-12-13T20:55:02+09:00",
+ "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-ds007857-verify-20261213T205413531.scope",
+ "memory.peak": "66772992",
+ "memory.max": "25769803776",
+ "memory.swap.max": "0",
+ "memory.events": {
+  "low": 0,
+  "high": 0,
+  "max": 0,
+  "oom": 0,
+  "oom_kill": 0,
+  "oom_group_kill": 0
+ }
+}

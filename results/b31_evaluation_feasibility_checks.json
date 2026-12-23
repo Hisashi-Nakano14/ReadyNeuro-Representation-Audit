@@ -1,0 +1,238 @@
+{
+ "generated": "2026-11-27T08:46:08+09:00",
+ "inputs": {
+  "audit_csv": [
+   "/home/test/CortexMAE-ReadyNeuro/artifacts/pretraining_membership_audit.csv",
+   "91abeb11d68483edb8c30fcc59e0b52aa957113d108a5be24eb874123b0088b4"
+  ],
+  "manifest": [
+   "/data1/test/readyneuro/sources/ReadyNeuro/manifests/openneuro_rebuild_manifest.jsonl.gz",
+   "97885d0cc2cdf9115d8d9727a5232b35af7d5a73539edcaea0db696289664828"
+  ]
+ },
+ "previous_artifact_sha256": {
+  "pretraining_membership_audit.csv": "91abeb11d68483edb8c30fcc59e0b52aa957113d108a5be24eb874123b0088b4",
+  "pretraining_membership_checks.json": "e4c8e1338291b3fec48f75a887e0006a4b03d617e8ea661009bc284ad306a713",
+  "pretraining_membership_runs.csv.gz": "c6f062bb53dd6a304ffec29bedfc8abea62a5656b6463b21bcec29db0ece87d3",
+  "pretraining_membership_studies.csv": "00ef18b28e458555f9aa7b1e5879f453fe8ae052a0627e44f4dc6be30a00a369",
+  "pretraining_membership_summary.md": "e729022d889c8223e5c150d250c2b0fb9a60760f67452890258189b90381af47"
+ },
+ "checks": [
+  [
+   "audit rows == manifest records",
+   true,
+   "30720 vs 30720"
+  ],
+  [
+   "every audit row resolves to a manifest record",
+   true,
+   ""
+  ],
+  [
+   "every public b31 study in all scales grows monotonically",
+   true,
+   ""
+  ],
+  [
+   "previous audit artifacts unchanged by this script",
+   true,
+   "['pretraining_membership_audit.csv', 'pretraining_membership_checks.json', 'pretraining_membership_runs.csv.gz', 'pretraining_membership_studies.csv', 'pretraining_membership_summary.md']"
+  ],
+  [
+   "previous audit artifacts unchanged after writing",
+   true,
+   ""
+  ]
+ ],
+ "corpus_totals": {
+  "747h": {
+   "shards": 972,
+   "subjects": 972,
+   "runs": 5764,
+   "est_hours": 790.6879261687918
+  },
+  "1520h": {
+   "shards": 2002,
+   "subjects": 2002,
+   "runs": 11707,
+   "est_hours": 1605.1961160898604
+  },
+  "2984h": {
+   "shards": 3890,
+   "subjects": 3890,
+   "runs": 23075,
+   "est_hours": 3147.6281355191254
+  },
+  "5919h": {
+   "shards": 7801,
+   "subjects": 7801,
+   "runs": 45947,
+   "est_hours": 6241.870805100182
+  },
+  "11837h": {
+   "shards": 15592,
+   "subjects": 15578,
+   "runs": 91883,
+   "est_hours": 12476.949325561627
+  },
+  "22373h": {
+   "shards": 29740,
+   "subjects": 29678,
+   "runs": 173975,
+   "est_hours": 23616.45633904068
+  }
+ },
+ "corpus_subject_fold_22373h_vs_747h": 30.532921810699587,
+ "sampler_expected_draws_per_listed_shard_EST": {
+  "747h": 152.31295552580693,
+  "1520h": 74.85380116959064,
+  "2984h": 38.12928209711052,
+  "5919h": 19.22246625743838,
+  "11837h": 9.61204509400843,
+  "22373h": 5.085494916988234
+ },
+ "byte_hours_calibration_vs_hf_sidecar": {
+  "n": 672,
+  "median": 1.054118242407279,
+  "p5": 0.8703214976238233,
+  "p95": 1.2603264744556162,
+  "min": 0.5911572052401747,
+  "max": 3.0875,
+  "pooled": 1.0460268949497873
+ },
+ "n_b31_studies": 448,
+ "n_public": 439,
+ "n_public_all_scales": 297,
+ "decoding_tiers": {
+  "all_b31_studies": {
+   ">=2": 205,
+   ">=3": 102,
+   ">=5": 35,
+   ">=10": 8,
+   ">=20": 3
+  },
+  "public": {
+   ">=2": 202,
+   ">=3": 101,
+   ">=5": 35,
+   ">=10": 8,
+   ">=20": 3
+  },
+  "public_in_all_scales": {
+   ">=2": 157,
+   ">=3": 87,
+   ">=5": 35,
+   ">=10": 8,
+   ">=20": 3
+  },
+  "public_in_all_scales_open_license_no_eval_overlap": {
+   ">=2": 151,
+   ">=3": 85,
+   ">=5": 35,
+   ">=10": 8,
+   ">=20": 3
+  }
+ },
+ "subjects_in_public_all_scales_by_min": {
+  ">=2": 622,
+  ">=3": 482,
+  ">=5": 310,
+  ">=10": 148,
+  ">=20": 80
+ },
+ "stable_exposure_counts_public_all_scales": {
+  "exact": 0,
+  "le10pct": 0,
+  "le25pct": 0,
+  "le50pct": 0
+ },
+ "min_fold_public_all_scales": 4.333,
+ "fold_quantiles": [
+  12.0,
+  15.0,
+  17.0,
+  19.333,
+  23.5,
+  27.5336,
+  32.3,
+  38.0,
+  51.0
+ ],
+ "plateau_scale_counts": {
+  "22373h": 297
+ },
+ "primary": {
+  "n": 35,
+  "accessions": [
+   "ds000030",
+   "ds000119",
+   "ds000201",
+   "ds000221",
+   "ds000228",
+   "ds001894",
+   "ds002345",
+   "ds002620",
+   "ds002785",
+   "ds002790",
+   "ds002843",
+   "ds003097",
+   "ds003126",
+   "ds003346",
+   "ds003592",
+   "ds003604",
+   "ds004169",
+   "ds004718",
+   "ds004746",
+   "ds004856",
+   "ds004884",
+   "ds005027",
+   "ds005237",
+   "ds005270",
+   "ds005339",
+   "ds005405",
+   "ds005613",
+   "ds005713",
+   "ds005896",
+   "ds005901",
+   "ds006148",
+   "ds006303",
+   "ds007286",
+   "ds007522",
+   "ds008162"
+  ],
+  "subjects": 310,
+  "subjects_cap5": 175,
+  "bytes_all_b31": 142916157440,
+  "excluded_from_ge5": [],
+  "fold_min": 7.833,
+  "fold_max": 123.0,
+  "fold_tertile_cuts": [
+   29.0,
+   40.5
+  ],
+  "share_ratio_min": 0.2566,
+  "share_ratio_max": 4.0284,
+  "share_ratio_median": 1.2053,
+  "single_tr": 31,
+  "tr_values": {
+   "2": 13,
+   "1.5": 2,
+   "2.5;3": 1,
+   "1.4": 1,
+   "0.75;2": 1,
+   "3": 3,
+   "2.2": 1,
+   "2.34": 1,
+   "1.25": 1,
+   "2.1": 1,
+   "0.46": 1,
+   "1.65;1.85;10": 1,
+   "0.8": 1,
+   "0.802": 1,
+   "1": 3,
+   "1.008": 1,
+   "2;2.3": 1,
+   "0.662": 1
+  }
+ }
+}

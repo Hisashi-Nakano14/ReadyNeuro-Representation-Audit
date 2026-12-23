@@ -1,0 +1,263 @@
+# 13-checkpoint decodability specification v2 (amendment v1 applied, 2026-11-30). Do not edit after any added-checkpoint result exists.
+plan_id: b31-decodability-13ckpt-v2
+status: frozen at tag b31-decodability-13ckpt-freeze-v1 (amendment v1 applied); nothing executed on added checkpoints
+positioning: extension planned after seeing the 2-checkpoint pilot results; specification fixed before seeing any
+  result of the 11 added checkpoints
+b31_framing: subject-disjoint, study-overlapping holdout (not OOD)
+scale_claim: 'NOT allowed (scale-claim gate not met: 747h has 2 seeds); wording = comparison among public checkpoints'
+checkpoints:
+- id: readyneuro-747h/seed42
+  scale_hours: 747
+  seed: 42
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-747h/seed42/model.safetensors
+  file_bytes: 1211731968
+  sha256: ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e
+  step: 200000
+  training_run: on-native-b1-s42
+  status: 'pilot: reuse existing embeddings and frozen results (no re-extraction, no recomputation)'
+- id: readyneuro-747h/seed43
+  scale_hours: 747
+  seed: 43
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-747h/seed43/model.safetensors
+  file_bytes: 1211731968
+  sha256: b60b4435fbd8d136e841e9d2a5904031fb27dacd7c308649d67f4d641780d86a
+  step: 200000
+  training_run: on-native-b1-s43
+  status: 'new: extract once, probe once'
+- id: readyneuro-1520h/seed42
+  scale_hours: 1520
+  seed: 42
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-1520h/seed42/model.safetensors
+  file_bytes: 1211731968
+  sha256: 85a445d28eb0ab26a859094079a1c5d0616fee42b4a1df608000b744b24ddfab
+  step: 200000
+  training_run: on-native-h1604-s42
+  status: 'new: extract once, probe once'
+- id: readyneuro-1520h/seed43
+  scale_hours: 1520
+  seed: 43
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-1520h/seed43/model.safetensors
+  file_bytes: 1211731968
+  sha256: b8f6116fbfd957a8dbca9f1b69b4c3dafd3a3ec2f90393667e6b83e9a36af7d8
+  step: 200000
+  training_run: on-native-h1604-s43
+  status: 'new: extract once, probe once'
+- id: readyneuro-2984h/seed42
+  scale_hours: 2984
+  seed: 42
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-2984h/seed42/model.safetensors
+  file_bytes: 1211731968
+  sha256: 08a914c9036dc2383b723ced4c1d2b19ec17e3ab14d95da33af323dfbebd472d
+  step: 200000
+  training_run: on-native-b4-s42
+  status: 'new: extract once, probe once'
+- id: readyneuro-2984h/seed43
+  scale_hours: 2984
+  seed: 43
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-2984h/seed43/model.safetensors
+  file_bytes: 1211731968
+  sha256: 3dc7e5f8704a2d96fbdb3d8bda52ca9f36290e7f58c0705690d191b9618f4986
+  step: 200000
+  training_run: on-native-b4-s43
+  status: 'new: extract once, probe once'
+- id: readyneuro-5919h/seed42
+  scale_hours: 5919
+  seed: 42
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-5919h/seed42/model.safetensors
+  file_bytes: 1211731968
+  sha256: 4687cd00fe98c73cd113f99ce9ddc08638cbdf8a769223223412b12b12f898e7
+  step: 200000
+  training_run: on-native-b8-s42
+  status: 'new: extract once, probe once'
+- id: readyneuro-5919h/seed43
+  scale_hours: 5919
+  seed: 43
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-5919h/seed43/model.safetensors
+  file_bytes: 1211731968
+  sha256: ce5638a20709cabe47c879cffff2b8e36b881d3a3669b84630ac407afb47c423
+  step: 200000
+  training_run: on-native-b8-s43
+  status: 'new: extract once, probe once'
+- id: readyneuro-11837h/seed42
+  scale_hours: 11837
+  seed: 42
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-11837h/seed42/model.safetensors
+  file_bytes: 1211731968
+  sha256: b28d65e2e1ccc1952e759afcd0d5a088950f30bf24050ff68eb7bc36664f774e
+  step: 200000
+  training_run: on-native-b16-s42
+  status: 'new: extract once, probe once'
+- id: readyneuro-11837h/seed43
+  scale_hours: 11837
+  seed: 43
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-11837h/seed43/model.safetensors
+  file_bytes: 1211731968
+  sha256: 1b0645295866811e8034accd6395c3184cc3b90ed5ef3852c53332f431817053
+  step: 200000
+  training_run: on-native-b16-s43
+  status: 'new: extract once, probe once'
+- id: readyneuro-22373h/seed42
+  scale_hours: 22373
+  seed: 42
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-22373h/seed42/model.safetensors
+  file_bytes: 1211731968
+  sha256: a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588
+  step: 200000
+  training_run: on-native-s42
+  status: 'pilot: reuse existing embeddings and frozen results (no re-extraction, no recomputation)'
+- id: readyneuro-22373h/seed43
+  scale_hours: 22373
+  seed: 43
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-22373h/seed43/model.safetensors
+  file_bytes: 1211731968
+  sha256: 38e6244b31f361b8fb51d7cae1702b24495ec5da851c253c612d07d2f85abb65
+  step: 200000
+  training_run: on-native-s43
+  status: 'new: extract once, probe once'
+- id: readyneuro-22373h/seed44
+  scale_hours: 22373
+  seed: 44
+  hf_repo: medarc/CortexMAE-ReadyNeuro
+  hf_revision: 42a31cfb053703cd5d20620699d79d6672ba14a4
+  file: readyneuro-22373h/seed44/model.safetensors
+  file_bytes: 1211731968
+  sha256: 5a3fc45dc41dc55a824b59103caed7700cb4cb442700aac557a8b0a6618753f4
+  step: 200000
+  training_run: on-native-s44
+  status: 'new: extract once, probe once'
+cohort:
+  definition: 'frozen b31 primary v1: 21 studies x 5 subjects = 105'
+  selector: artifacts/b31_primary_v1_final_runs.csv cohort == primary
+  labels: study accession (21 classes)
+  sha256_final_runs: 55e6c8474fc471d5d97d0c9e8cc9db535d409b530da7fe8c1a015461566ee7d5
+inputs:
+  clips_k18: artifacts/b31_primary_v1_final_clips.csv
+  clips_k16: artifacts/b31_primary_v1_final_clips_k16.csv
+  sha256_clips_k18: 7e82f3990d36598b032852b3c98bb803da4f9990128bce95dfc966b78e74e903
+  sha256_clips_k16: 363bdca266e31458c085a11b30d2abe74ff465c99c63b782614f0c3a48aa2eea
+  raw: /data1/test/readyneuro/raw/b31_primary_v1/shards (read-only, sha256 in b31_primary_v1_freeze_checks.json)
+extraction:
+  path: identical to the pilot (scripts/b31_extract_embeddings.py main(), unchanged) via scripts/b31_extract_13ckpt_v2.py
+  gpu: GPU 1 only (pilot-verified path), checkpoints processed sequentially; no GPU-0 mapping
+  decode_sharing: false
+  outputs: same set as the pilot
+representations:
+  primary: mean1024_K18
+  sensitivity:
+  - mean1024_K16
+  - temporal4096_K18
+  - meansd2048_K18
+  definitions: artifacts/b31_representation_probe_config_v1.yaml (representations)
+probe:
+  definition: 'identical to the pilot: artifacts/b31_representation_probe_config_v1.yaml (classifier, C_grid, selection)
+    via scripts/b31_probe_lib.py and the audited nested CV of scripts/b31_run_probe.py'
+  outer_folds: artifacts/b31_probe_outer_folds_v1.csv
+  inner_folds: artifacts/b31_probe_inner_folds_v1.csv
+  sha256_outer: bac1c2db89fa3ec4d6ee610595ad374ca7d82ebca49a2b2d3596415801291411
+  sha256_inner: 3ead2dffd04bfaec4aa8ae32760e809c15eeff73d313ea3c1f979b5720fa4b82
+  sha256_probe_lib: 914e3648391174562d6a7f9959246a532cb80be68a70312b5f2556b000f5008e
+metrics:
+- balanced_accuracy (primary, pooled OOF)
+- macro_f1
+- accuracy
+- per-fold values
+- correct count
+oof_saved: true
+runs_per_checkpoint: 1
+post_result_changes: none allowed (no re-run, no specification change)
+summary:
+  m_s: seed-mean balanced accuracy at scale s (descriptive)
+  r_s: max - min across seeds within scale s
+  r: max over s of r_s
+  D: max_s m_s - min_s m_s
+  threshold: 0.0952380952
+  positive_labels: REMOVED (no material / significant wording for checkpoint differences)
+  only_rule: if D < 0.095238 or D <= r -> "checkpoint differences not resolved at this sample size"; otherwise no
+    label, numbers only
+  descriptive:
+  - 13 balanced accuracies
+  - m_s and r_s per scale
+  - D and r
+  - Spearman correlation of scale rank vs m_s (descriptive only; not used for inference about scale trends)
+  - per-study exposure shown alongside (artifacts/b31_study_exposure_by_checkpoint_v1.csv), no modelling
+  - same summary for each sensitivity representation
+  wording_restrictions:
+  - never "effect of scale" / "changed with scale"; write "among public checkpoints"
+  - no "significant" or "material" for checkpoint differences
+  - no causal reliance, scanner or site interpretation
+known_person_disjoint_sensitivity:
+  cohort: 20 studies x 5 = 100 (ds005713 removed); frozen folds minus ds005713 rows; chance 1/20
+  checkpoints: all 13 (amendment 1.2)
+  representation: mean1024_K18
+  permutation: none
+  wording: post-hoc known-person-disjoint sensitivity; does not claim all cross-study person overlap is excluded
+posthoc_baselines:
+  plan: artifacts/b31_decodability_posthoc_baseline_plan_v2.md
+  config: artifacts/b31_decodability_posthoc_baseline_config_v2.yaml
+  d4_applied_to: each of the 13 checkpoints
+  materiality_scope: baseline comparisons only, never checkpoint differences
+  random_init_root: /data1/test/readyneuro/embeddings/b31_posthoc_baseline_v1/random_init/seed<s>/
+outputs:
+  embeddings: /data1/test/readyneuro/embeddings/b31_primary_v1/<checkpoint>/
+  random_init: /data1/test/readyneuro/embeddings/b31_posthoc_baseline_v1/random_init/seed<s>/readyneuro-747h/seed42/
+    (subfolder imposed by the frozen pilot main())
+  results: artifacts/b31_13ckpt/
+compute:
+  cpu_threads_max: 8
+  gpu: user-started jobs only
+supersedes: artifacts/b31_decodability_13ckpt_config_v1.yaml (kept unchanged)
+amendment: artifacts/b31_decodability_13ckpt_freeze_amendment_v1.md
+research_decisions:
+  causal_arm: NO-GO_THIS_DESIGN / CLOSED
+  alternative_sex_balanced_cohort_within_readyneuro: HOLD
+  13ckpt_decodability_descriptive_arm: GO
+  scale: public checkpoint comparison only; no claim that it changes with pretraining scale
+statistics:
+  bootstrap: none (no new bootstrap)
+  permutation:
+    as_pilot: true
+    representation: mean1024_K18 only
+    n: 200
+    seed: 314159
+    sequence: the pilot permutation sequence (default_rng(314159), permute_labels within outer folds) reused for
+      every checkpoint
+    sensitivity_representations: no new permutation
+  scale_level_value: arithmetic mean of the published seeds (747h = mean of seed42 and seed43); not used for inference
+    about scale trends
+a_alone_manuscript_rule:
+  status: fixed before results (amendment 1.5); not changed after results
+  rule: count checkpoints labelled "materially above random-init baseline" by D4; < 7 of 13 -> A-ALONE MANUSCRIPT
+    = NO-GO; otherwise MANUSCRIPT CANDIDATE — requires scientific review (never automatic GO)
+  not_used:
+  - simple-statistics baseline result
+  - exposure-result relation
+  - checkpoint differences
+  known_person_disjoint_conflict: if the known-person-disjoint sensitivity clearly contradicts the main interpretation,
+    no automatic manuscript GO
+limitations:
+- ds004169 contains twins/siblings (family_id); related individuals are not excluded (known relatedness)
+- D2 features include deterministic padding of the preprocessed encoder input

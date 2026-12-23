@@ -1,0 +1,19 @@
+{
+ "completed": "2026-12-11T15:39:32+09:00",
+ "run_id": "ecd670b39877458fa6df1f2f9d517bfe",
+ "n_cohort": 648,
+ "done": 648,
+ "failed_E1": 0,
+ "failed_list": [],
+ "canary": {
+  "state": "passed",
+  "checked": "9/9",
+  "mismatch": [],
+  "canary_E1": []
+ },
+ "qc_flags": {
+  "E3_det_out_of_range": [],
+  "E4_volume_mismatch": []
+ },
+ "note": "E2 and E5 are counted at the select stage (notes 4); E3 / E4 here are QC flags of done subjects"
+}

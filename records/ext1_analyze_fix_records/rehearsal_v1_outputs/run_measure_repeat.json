@@ -1,0 +1,15 @@
+{
+ "return_code": 0,
+ "wall_seconds": 150.5,
+ "unit": "ext1-rehearsal-analyze-repeat-20261208T083551.scope",
+ "memory_max": "8589934592",
+ "memory_swap_max": "0",
+ "cgroup_peak_gib": 0.911,
+ "cgroup_file_gib_at_end": 0.003,
+ "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+ "self_ru_maxrss_gib": 0.171,
+ "children_ru_maxrss_gib": 0.0,
+ "real_results_folder_unchanged": true,
+ "real_result_file_absent": true,
+ "result_file": "/data1/test/readyneuro/ext1/diag/analyze_rehearsal_v1/SYNTHETIC_results_repeat/ext1_results_v1.SYNTHETIC_REHEARSAL.json"
+}

@@ -1,0 +1,25 @@
+{
+ "command": [
+  "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+  "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py",
+  "_stage",
+  "A_prepare",
+  "--config",
+  "/data1/test/readyneuro/ext2/smoke_v1/smoke_config.json"
+ ],
+ "return_code": 0,
+ "seconds": 0.2,
+ "ended": "2026-12-09T11:28:26+09:00",
+ "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-smoke-a-prepare-20261209T112826.scope",
+ "memory.peak": "32288768",
+ "memory.max": "34359738368",
+ "memory.swap.max": "0",
+ "memory.events": {
+  "low": 0,
+  "high": 0,
+  "max": 0,
+  "oom": 0,
+  "oom_kill": 0,
+  "oom_group_kill": 0
+ }
+}

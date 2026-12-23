@@ -1,0 +1,1 @@
+Copies (2026-12-08, after chain v3 completed) of the ext1 chain state files and stage logs; originals in /data1/test/readyneuro/ext1/ (CHAIN_STATUS.json, CHAIN_COMPLETE.json, chain/, logs/). Lock files and embeddings/shards not copied.

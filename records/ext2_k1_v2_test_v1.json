@@ -1,0 +1,599 @@
+{
+ "created": "2026-12-08T12:54:16+0900",
+ "seconds": 9.2,
+ "synthetic_only": true,
+ "n_patches_per_synthetic_subject": 248,
+ "cases": {
+  "1_all_bitwise": {
+   "expected": "a",
+   "got": "a",
+   "ok": true,
+   "mismatching": [],
+   "rebuilt": [],
+   "i": null,
+   "ii": null,
+   "per_subject": {},
+   "label_keys_removed": [
+    "age",
+    "sex"
+   ]
+  },
+  "2_two_mismatching_b1_b2": {
+   "expected": "b",
+   "got": "b",
+   "ok": true,
+   "mismatching": [
+    "dsT03__01",
+    "dsT07__01"
+   ],
+   "rebuilt": [
+    "dsT03__01",
+    "dsT07__01"
+   ],
+   "i": true,
+   "ii": true,
+   "per_subject": {
+    "dsT03__01": {
+     "rebuilt": true,
+     "satisfied_by": "b1",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": true,
+     "new_vs_rerun_max_abs": 0.0,
+     "error": null
+    },
+    "dsT07__01": {
+     "rebuilt": true,
+     "satisfied_by": "b2",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": false,
+     "new_vs_rerun_max_abs": 0.05078125,
+     "error": null
+    }
+   },
+   "label_keys_removed": [
+    "age",
+    "sex"
+   ]
+  },
+  "3a_all_mismatching_b1": {
+   "expected": "b",
+   "got": "b",
+   "ok": true,
+   "mismatching": [
+    "dsT01__01",
+    "dsT02__01",
+    "dsT03__01",
+    "dsT04__01",
+    "dsT05__01",
+    "dsT06__01",
+    "dsT07__01",
+    "dsT08__01",
+    "dsT09__01"
+   ],
+   "rebuilt": [
+    "dsT01__01",
+    "dsT02__01",
+    "dsT03__01"
+   ],
+   "i": true,
+   "ii": true,
+   "per_subject": {
+    "dsT01__01": {
+     "rebuilt": true,
+     "satisfied_by": "b1",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": true,
+     "new_vs_rerun_max_abs": 0.0,
+     "error": null
+    },
+    "dsT02__01": {
+     "rebuilt": true,
+     "satisfied_by": "b1",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": true,
+     "new_vs_rerun_max_abs": 0.0,
+     "error": null
+    },
+    "dsT03__01": {
+     "rebuilt": true,
+     "satisfied_by": "b1",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": true,
+     "new_vs_rerun_max_abs": 0.0,
+     "error": null
+    },
+    "dsT04__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 0,
+     "P_F": null,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    },
+    "dsT05__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 0,
+     "P_F": null,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    },
+    "dsT06__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 0,
+     "P_F": null,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    },
+    "dsT07__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 0,
+     "P_F": null,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    },
+    "dsT08__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 0,
+     "P_F": null,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    },
+    "dsT09__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 0,
+     "P_F": null,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    }
+   },
+   "label_keys_removed": [
+    "age",
+    "sex"
+   ]
+  },
+  "3b_all_mismatching_b2": {
+   "expected": "b",
+   "got": "b",
+   "ok": true,
+   "mismatching": [
+    "dsT01__01",
+    "dsT02__01",
+    "dsT03__01",
+    "dsT04__01",
+    "dsT05__01",
+    "dsT06__01",
+    "dsT07__01",
+    "dsT08__01",
+    "dsT09__01"
+   ],
+   "rebuilt": [
+    "dsT01__01",
+    "dsT02__01",
+    "dsT03__01"
+   ],
+   "i": true,
+   "ii": true,
+   "per_subject": {
+    "dsT01__01": {
+     "rebuilt": true,
+     "satisfied_by": "b2",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 1,
+     "P_F": 1,
+     "jaccard": 0.9959677419354839,
+     "b1_new_vs_rerun_bitwise": false,
+     "new_vs_rerun_max_abs": 0.05078125,
+     "error": null
+    },
+    "dsT02__01": {
+     "rebuilt": true,
+     "satisfied_by": "b2",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 1,
+     "P_F": 1,
+     "jaccard": 0.9959677419354839,
+     "b1_new_vs_rerun_bitwise": false,
+     "new_vs_rerun_max_abs": 0.05078125,
+     "error": null
+    },
+    "dsT03__01": {
+     "rebuilt": true,
+     "satisfied_by": "b2",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 1,
+     "P_F": 1,
+     "jaccard": 0.9959677419354839,
+     "b1_new_vs_rerun_bitwise": false,
+     "new_vs_rerun_max_abs": 0.05078125,
+     "error": null
+    },
+    "dsT04__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 1,
+     "P_F": null,
+     "jaccard": 0.9959677419354839,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    },
+    "dsT05__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 1,
+     "P_F": null,
+     "jaccard": 0.9959677419354839,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    },
+    "dsT06__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 1,
+     "P_F": null,
+     "jaccard": 0.9959677419354839,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    },
+    "dsT07__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 1,
+     "P_F": null,
+     "jaccard": 0.9959677419354839,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    },
+    "dsT08__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 1,
+     "P_F": null,
+     "jaccard": 0.9959677419354839,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    },
+    "dsT09__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 1,
+     "P_F": null,
+     "jaccard": 0.9959677419354839,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    }
+   },
+   "label_keys_removed": [
+    "age",
+    "sex"
+   ]
+  },
+  "4a_D_gt_2F": {
+   "expected": "c",
+   "got": "c",
+   "ok": true,
+   "mismatching": [
+    "dsT01__01",
+    "dsT02__01"
+   ],
+   "rebuilt": [
+    "dsT01__01",
+    "dsT02__01"
+   ],
+   "i": false,
+   "ii": true,
+   "per_subject": {
+    "dsT01__01": {
+     "rebuilt": true,
+     "satisfied_by": null,
+     "D": 0.2509765625,
+     "F": 0.05078125,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": false,
+     "new_vs_rerun_max_abs": 0.2509765625,
+     "error": null
+    },
+    "dsT02__01": {
+     "rebuilt": true,
+     "satisfied_by": "b1",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": true,
+     "new_vs_rerun_max_abs": 0.0,
+     "error": null
+    }
+   },
+   "label_keys_removed": [
+    "age",
+    "sex"
+   ]
+  },
+  "4b_PD_gt_2PF_only": {
+   "expected": "c",
+   "got": "c",
+   "ok": true,
+   "mismatching": [
+    "dsT01__01"
+   ],
+   "rebuilt": [
+    "dsT01__01"
+   ],
+   "i": false,
+   "ii": true,
+   "per_subject": {
+    "dsT01__01": {
+     "rebuilt": true,
+     "satisfied_by": null,
+     "D": 0.0,
+     "F": 0.0,
+     "P_D": 1,
+     "P_F": 0,
+     "jaccard": 0.9959677419354839,
+     "b1_new_vs_rerun_bitwise": false,
+     "new_vs_rerun_max_abs": 0.0,
+     "error": null
+    }
+   },
+   "label_keys_removed": [
+    "age",
+    "sex"
+   ]
+  },
+  "4b2_PD_gt_2PF_and_jaccard": {
+   "expected": "c",
+   "got": "c",
+   "ok": true,
+   "mismatching": [
+    "dsT01__01"
+   ],
+   "rebuilt": [
+    "dsT01__01"
+   ],
+   "i": false,
+   "ii": false,
+   "per_subject": {
+    "dsT01__01": {
+     "rebuilt": true,
+     "satisfied_by": null,
+     "D": 0.0,
+     "F": 0.0,
+     "P_D": 3,
+     "P_F": 1,
+     "jaccard": 0.9879032258064516,
+     "b1_new_vs_rerun_bitwise": false,
+     "new_vs_rerun_max_abs": 0.0,
+     "error": null
+    }
+   },
+   "label_keys_removed": [
+    "age",
+    "sex"
+   ]
+  },
+  "4c_jaccard_not_rebuilt": {
+   "expected": "c",
+   "got": "c",
+   "ok": true,
+   "mismatching": [
+    "dsT01__01",
+    "dsT02__01",
+    "dsT03__01",
+    "dsT06__01"
+   ],
+   "rebuilt": [
+    "dsT01__01",
+    "dsT02__01",
+    "dsT03__01"
+   ],
+   "i": true,
+   "ii": false,
+   "per_subject": {
+    "dsT01__01": {
+     "rebuilt": true,
+     "satisfied_by": "b1",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": true,
+     "new_vs_rerun_max_abs": 0.0,
+     "error": null
+    },
+    "dsT02__01": {
+     "rebuilt": true,
+     "satisfied_by": "b1",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": true,
+     "new_vs_rerun_max_abs": 0.0,
+     "error": null
+    },
+    "dsT03__01": {
+     "rebuilt": true,
+     "satisfied_by": "b1",
+     "D": 0.05078125,
+     "F": 0.05078125,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": true,
+     "new_vs_rerun_max_abs": 0.0,
+     "error": null
+    },
+    "dsT06__01": {
+     "rebuilt": false,
+     "satisfied_by": null,
+     "D": 0.0,
+     "F": null,
+     "P_D": 7,
+     "P_F": null,
+     "jaccard": 0.9717741935483871,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": null
+    }
+   },
+   "label_keys_removed": [
+    "age",
+    "sex"
+   ]
+  },
+  "4d_F_zero": {
+   "expected": "c",
+   "got": "c",
+   "ok": true,
+   "mismatching": [
+    "dsT01__01"
+   ],
+   "rebuilt": [
+    "dsT01__01"
+   ],
+   "i": false,
+   "ii": true,
+   "per_subject": {
+    "dsT01__01": {
+     "rebuilt": true,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": 0.0,
+     "P_D": 0,
+     "P_F": 0,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": false,
+     "new_vs_rerun_max_abs": 0.05078125,
+     "error": null
+    }
+   },
+   "label_keys_removed": [
+    "age",
+    "sex"
+   ]
+  },
+  "5_rerun_missing": {
+   "expected": null,
+   "got": null,
+   "ok": true,
+   "mismatching": [
+    "dsT01__01"
+   ],
+   "rebuilt": [
+    "dsT01__01"
+   ],
+   "i": false,
+   "ii": true,
+   "per_subject": {
+    "dsT01__01": {
+     "rebuilt": true,
+     "satisfied_by": null,
+     "D": 0.05078125,
+     "F": null,
+     "P_D": 0,
+     "P_F": null,
+     "jaccard": 1.0,
+     "b1_new_vs_rerun_bitwise": null,
+     "new_vs_rerun_max_abs": null,
+     "error": "rerun shard missing"
+    }
+   },
+   "label_keys_removed": [
+    "age",
+    "sex"
+   ]
+  }
+ },
+ "rebuild_rule": {
+  "got": {
+   "out_of_order": [
+    "dsT01__01",
+    "dsT02__01",
+    "dsT05__01"
+   ],
+   "two": [
+    "dsT03__01",
+    "dsT08__01"
+   ],
+   "none": []
+  },
+  "ok": true
+ },
+ "label_value_in_results": false,
+ "all_ok": true
+}

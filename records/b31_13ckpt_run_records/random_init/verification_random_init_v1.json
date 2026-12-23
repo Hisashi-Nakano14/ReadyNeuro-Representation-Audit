@@ -1,0 +1,152 @@
+{
+ "101": {
+  "weights_loaded": false,
+  "init_hash": "35ab8bfcfd68fe082a26ad93b338ab420ffe9a4b2c861b83d5607691fefc8038",
+  "result": {
+   "root": "/data1/test/readyneuro/embeddings/b31_posthoc_baseline_v1/random_init/seed101/readyneuro-747h/seed42",
+   "checks": [
+    [
+     "105 npz + 105 qc",
+     true
+    ],
+    [
+     "3 QA token files",
+     true
+    ],
+    [
+     "determinism: >=3 QA clips bitwise identical",
+     true
+    ],
+    [
+     "frozen K18/K16 blocks present, run keys match, shapes/dtypes",
+     true
+    ],
+    [
+     "no NaN/Inf",
+     true
+    ]
+   ],
+   "ok": true
+  }
+ },
+ "202": {
+  "weights_loaded": false,
+  "init_hash": "654240538fe28ca56b23cc9d57254777fb0ec268c9b1daf098a55206505b9e8a",
+  "result": {
+   "root": "/data1/test/readyneuro/embeddings/b31_posthoc_baseline_v1/random_init/seed202/readyneuro-747h/seed42",
+   "checks": [
+    [
+     "105 npz + 105 qc",
+     true
+    ],
+    [
+     "3 QA token files",
+     true
+    ],
+    [
+     "determinism: >=3 QA clips bitwise identical",
+     true
+    ],
+    [
+     "frozen K18/K16 blocks present, run keys match, shapes/dtypes",
+     true
+    ],
+    [
+     "no NaN/Inf",
+     true
+    ]
+   ],
+   "ok": true
+  }
+ },
+ "303": {
+  "weights_loaded": false,
+  "init_hash": "57b6ca9e0aa55bf984fb405c50cf3620d030c88604e3ba465566bb69c7442fff",
+  "result": {
+   "root": "/data1/test/readyneuro/embeddings/b31_posthoc_baseline_v1/random_init/seed303/readyneuro-747h/seed42",
+   "checks": [
+    [
+     "105 npz + 105 qc",
+     true
+    ],
+    [
+     "3 QA token files",
+     true
+    ],
+    [
+     "determinism: >=3 QA clips bitwise identical",
+     true
+    ],
+    [
+     "frozen K18/K16 blocks present, run keys match, shapes/dtypes",
+     true
+    ],
+    [
+     "no NaN/Inf",
+     true
+    ]
+   ],
+   "ok": true
+  }
+ },
+ "404": {
+  "weights_loaded": false,
+  "init_hash": "b695d872cfe6c6c1b84d0835d1e7c1f8fbb28af94d7ed7dbfec8355c7a8e12ea",
+  "result": {
+   "root": "/data1/test/readyneuro/embeddings/b31_posthoc_baseline_v1/random_init/seed404/readyneuro-747h/seed42",
+   "checks": [
+    [
+     "105 npz + 105 qc",
+     true
+    ],
+    [
+     "3 QA token files",
+     true
+    ],
+    [
+     "determinism: >=3 QA clips bitwise identical",
+     true
+    ],
+    [
+     "frozen K18/K16 blocks present, run keys match, shapes/dtypes",
+     true
+    ],
+    [
+     "no NaN/Inf",
+     true
+    ]
+   ],
+   "ok": true
+  }
+ },
+ "505": {
+  "weights_loaded": false,
+  "init_hash": "3fdc14b9326ac15606a5a9f786109da9b1ccbe457ae6535f1a890352a5a5c6e5",
+  "result": {
+   "root": "/data1/test/readyneuro/embeddings/b31_posthoc_baseline_v1/random_init/seed505/readyneuro-747h/seed42",
+   "checks": [
+    [
+     "105 npz + 105 qc",
+     true
+    ],
+    [
+     "3 QA token files",
+     true
+    ],
+    [
+     "determinism: >=3 QA clips bitwise identical",
+     true
+    ],
+    [
+     "frozen K18/K16 blocks present, run keys match, shapes/dtypes",
+     true
+    ],
+    [
+     "no NaN/Inf",
+     true
+    ]
+   ],
+   "ok": true
+  }
+ }
+}

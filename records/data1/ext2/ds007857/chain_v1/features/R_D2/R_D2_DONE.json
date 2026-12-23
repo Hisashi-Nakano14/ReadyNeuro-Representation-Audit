@@ -1,0 +1,12 @@
+{
+ "created": "2026-12-13T21:39:43+09:00",
+ "n_subjects": 294,
+ "finite": {
+  "D2": true,
+  "Q1_absolute": true,
+  "Q1_normalized": true
+ },
+ "patches_out_of_abs_range_total": 28,
+ "seconds": 1127.6,
+ "code": "ext1_analysis_v4.compute_features (frozen)"
+}

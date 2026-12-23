@@ -1,0 +1,15 @@
+2026-12-08T13:20:55+09:00 start: run 75e8550b6827438a9b79781bb128d175; stages ['build_rigid_regress', 'build_affine', 'noise_floor', 'select_affine', 'extract', 'features', 'verify']; root /data1/test/readyneuro/ext2/pilot_v2
+2026-12-08T13:20:55+09:00 build_rigid_regress: start (scope ext2-pilot-build-rigid-regress-20261208T132055, MemoryMax 180 GiB, no swap); log /data1/test/readyneuro/ext2/pilot_v2/logs/build_rigid_regress.log
+2026-12-08T15:25:45+09:00 build_rigid_regress: rc=0 inner=0 peak=193273528320 oom_kill=0 7489s
+2026-12-08T15:25:45+09:00 build_affine: ok (built in the same scope ext2-pilot-build-rigid-regress-20261208T132055)
+2026-12-08T15:25:45+09:00 noise_floor: start (scope ext2-pilot-noise-floor-20261208T152545, MemoryMax 72 GiB, no swap); log /data1/test/readyneuro/ext2/pilot_v2/logs/noise_floor.log
+2026-12-08T15:26:06+09:00 noise_floor: rc=0 inner=0 peak=1587720192 oom_kill=0 21s
+2026-12-08T15:26:06+09:00 select_affine: start (scope ext2-pilot-select-affine-20261208T152606, MemoryMax 12 GiB, no swap); log /data1/test/readyneuro/ext2/pilot_v2/logs/select_affine.log
+2026-12-08T15:26:58+09:00 select_affine: rc=0 inner=0 peak=3966414848 oom_kill=0 53s
+2026-12-08T15:26:58+09:00 extract: start (scope ext2-pilot-extract-20261208T152658, MemoryMax 48 GiB, no swap); log /data1/test/readyneuro/ext2/pilot_v2/logs/extract.log
+2026-12-08T15:32:58+09:00 extract: rc=0 inner=0 peak=5327593472 oom_kill=0 359s
+2026-12-08T15:32:58+09:00 features: start (scope ext2-pilot-features-20261208T153258, MemoryMax 12 GiB, no swap); log /data1/test/readyneuro/ext2/pilot_v2/logs/features.log
+2026-12-08T15:34:37+09:00 features: rc=0 inner=0 peak=4166209536 oom_kill=0 99s
+2026-12-08T15:34:37+09:00 verify: start (scope ext2-pilot-verify-20261208T153437, MemoryMax 24 GiB, no swap); log /data1/test/readyneuro/ext2/pilot_v2/logs/verify.log
+2026-12-08T15:35:47+09:00 verify: rc=0 inner=0 peak=9082077184 oom_kill=0 69s
+2026-12-08T15:35:47+09:00 COMPLETE -> /data1/test/readyneuro/ext2/pilot_v2/PILOT_COMPLETE.json

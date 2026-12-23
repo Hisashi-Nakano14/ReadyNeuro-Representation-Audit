@@ -1,0 +1,19 @@
+{
+ "selection_all_equal": true,
+ "subjects": 105,
+ "subjects_frozen": 105,
+ "x_blocks_compared_with_frozen_record": 2582,
+ "x_blocks_bitwise_equal": 2582,
+ "subjects_with_block_set_mismatch": [],
+ "coord_subjects_compared_with_frozen_path": 105,
+ "coord_subjects_bitwise_equal": 105,
+ "x_K18_cross_check_with_frozen_path_subjects_equal": 105,
+ "reference_x": "input_sha256 in the frozen pilot extraction qc.json (readyneuro-747h/seed42; identical inputs for every checkpoint), every forwarded block",
+ "reference_coord": "the frozen D2 input path driven by the frozen CSVs (no frozen coord record exists)",
+ "seconds": {
+  "reference_pass": 304.3,
+  "total": 610.1
+ },
+ "created": "2026-12-01T08:42:20.937081+09:00",
+ "cpu_check_pass": true
+}

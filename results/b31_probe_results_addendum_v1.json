@@ -1,0 +1,51 @@
+{
+ "label": "POST HOC description added after the primary results were seen",
+ "oof_file": "b31_probe_oof_predictions_v1.csv",
+ "oof_sha256": "d46c7d78881aba1132bad48a7793a61f869ec4392752b24955de9da3b720d8a4",
+ "results": {
+  "mean1024_K16": {
+   "analysis": "prespecified_sensitivity",
+   "n_subjects": 105,
+   "correct_747h": 98,
+   "correct_22373h": 94,
+   "b_747h_right_22373h_wrong": 4,
+   "c_747h_wrong_22373h_right": 0,
+   "both_right": 94,
+   "both_wrong": 7,
+   "exact_mcnemar_two_sided_p": 0.125
+  },
+  "mean1024_K18": {
+   "analysis": "primary",
+   "n_subjects": 105,
+   "correct_747h": 99,
+   "correct_22373h": 94,
+   "b_747h_right_22373h_wrong": 5,
+   "c_747h_wrong_22373h_right": 0,
+   "both_right": 94,
+   "both_wrong": 6,
+   "exact_mcnemar_two_sided_p": 0.0625
+  },
+  "meansd2048_K18": {
+   "analysis": "prespecified_sensitivity",
+   "n_subjects": 105,
+   "correct_747h": 96,
+   "correct_22373h": 94,
+   "b_747h_right_22373h_wrong": 4,
+   "c_747h_wrong_22373h_right": 2,
+   "both_right": 92,
+   "both_wrong": 7,
+   "exact_mcnemar_two_sided_p": 0.6875
+  },
+  "temporal4096_K18": {
+   "analysis": "prespecified_sensitivity",
+   "n_subjects": 105,
+   "correct_747h": 100,
+   "correct_22373h": 95,
+   "b_747h_right_22373h_wrong": 5,
+   "c_747h_wrong_22373h_right": 0,
+   "both_right": 95,
+   "both_wrong": 5,
+   "exact_mcnemar_two_sided_p": 0.0625
+  }
+ }
+}

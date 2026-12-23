@@ -1,0 +1,206 @@
+[
+ {
+  "uri": "s3://openneuro.org/ds000030/sub-11104/anat/sub-11104_T1w.nii.gz",
+  "etag_p2": "7f7de9a07e77f5d39d4cd7fb6fd8986d",
+  "etag_now": "7f7de9a07e77f5d39d4cd7fb6fd8986d",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000030/sub-11104/func/sub-11104_task-bart_bold.nii.gz",
+  "etag_p2": "52c030123314ee1cdacf5b56ea5c3cb0",
+  "etag_now": "52c030123314ee1cdacf5b56ea5c3cb0",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000030/sub-11104/func/sub-11104_task-bht_bold.nii.gz",
+  "etag_p2": "8d657746fecb325410d2944fb247e23e",
+  "etag_now": "8d657746fecb325410d2944fb247e23e",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000030/sub-11104/func/sub-11104_task-pamenc_bold.nii.gz",
+  "etag_p2": "1b8a8e7f36689d7c66a8c901eb7caf68",
+  "etag_now": "1b8a8e7f36689d7c66a8c901eb7caf68",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000030/sub-11104/func/sub-11104_task-pamret_bold.nii.gz",
+  "etag_p2": "a22db188521203fa2a96f286d94f7c62",
+  "etag_now": "a22db188521203fa2a96f286d94f7c62",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000030/sub-11104/func/sub-11104_task-rest_bold.nii.gz",
+  "etag_p2": "b7ae8a965d317cda334e78eb4416cab1",
+  "etag_now": "b7ae8a965d317cda334e78eb4416cab1",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000030/sub-11104/func/sub-11104_task-scap_bold.nii.gz",
+  "etag_p2": "0ac34c69e133a62223f2d9d9ed16e5ff",
+  "etag_now": "0ac34c69e133a62223f2d9d9ed16e5ff",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000030/sub-11104/func/sub-11104_task-stopsignal_bold.nii.gz",
+  "etag_p2": "b981756bfab19f4f436e2430ecf5d7e0",
+  "etag_now": "b981756bfab19f4f436e2430ecf5d7e0",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000030/sub-11104/func/sub-11104_task-taskswitch_bold.nii.gz",
+  "etag_p2": "bfabc14613fcd4803d57598685347129",
+  "etag_now": "bfabc14613fcd4803d57598685347129",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-1/anat/sub-9094_ses-1_T1w.nii.gz",
+  "etag_p2": "123e5a7a097f90b0b137104e5842b1c9",
+  "etag_now": "123e5a7a097f90b0b137104e5842b1c9",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-1/func/sub-9094_ses-1_task-arrows_bold.nii.gz",
+  "etag_p2": "f84c16e4ec39bd52bc4e677fbd5ea287",
+  "etag_now": "f84c16e4ec39bd52bc4e677fbd5ea287",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-1/func/sub-9094_ses-1_task-faces_bold.nii.gz",
+  "etag_p2": "fb88409851fcedea43704a92e48ccc63",
+  "etag_now": "fb88409851fcedea43704a92e48ccc63",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-1/func/sub-9094_ses-1_task-hands_bold.nii.gz",
+  "etag_p2": "5e7ad6c5e5263d8b52857eaa89ef71df",
+  "etag_now": "5e7ad6c5e5263d8b52857eaa89ef71df",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-1/func/sub-9094_ses-1_task-rest_bold.nii.gz",
+  "etag_p2": "b3f35c90b6f01c6d4074971d3f59b2ac",
+  "etag_now": "b3f35c90b6f01c6d4074971d3f59b2ac",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-1/func/sub-9094_ses-1_task-sleepiness_bold.nii.gz",
+  "etag_p2": "305dcc3ff5c8a93c3ac6bbbf6b31be9a",
+  "etag_now": "305dcc3ff5c8a93c3ac6bbbf6b31be9a",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-2/func/sub-9094_ses-2_task-arrows_bold.nii.gz",
+  "etag_p2": "586a2bd482ed89d8b13b97730ea365d0",
+  "etag_now": "586a2bd482ed89d8b13b97730ea365d0",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-2/func/sub-9094_ses-2_task-faces_bold.nii.gz",
+  "etag_p2": "4aae2d1d171d931ccd368b882470c512",
+  "etag_now": "4aae2d1d171d931ccd368b882470c512",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-2/func/sub-9094_ses-2_task-hands_bold.nii.gz",
+  "etag_p2": "c00fc0238ad64765b16b979ccbcc4a25",
+  "etag_now": "c00fc0238ad64765b16b979ccbcc4a25",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-2/func/sub-9094_ses-2_task-rest_bold.nii.gz",
+  "etag_p2": "599845b2388be3ff1f6358f07762097e",
+  "etag_now": "599845b2388be3ff1f6358f07762097e",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000201/sub-9094/ses-2/func/sub-9094_ses-2_task-sleepiness_bold.nii.gz",
+  "etag_p2": "5c3019439bcf84b3c6900080d0a7e6b0",
+  "etag_now": "5c3019439bcf84b3c6900080d0a7e6b0",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000221/sub-010284/ses-01/anat/sub-010284_ses-01_acq-mp2rage_T1w.nii.gz",
+  "etag_p2": "2cefbcdaa79e6661bf3a94927d41f686",
+  "etag_now": "2cefbcdaa79e6661bf3a94927d41f686",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds000221/sub-010284/ses-01/func/sub-010284_ses-01_task-rest_acq-AP_run-01_bold.nii.gz",
+  "etag_p2": "6b1f31b3fc35459de800e3ccfcbff448",
+  "etag_now": "6b1f31b3fc35459de800e3ccfcbff448",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002785/sub-0173/anat/sub-0173_T1w.nii.gz",
+  "etag_p2": "d3e959575bce53b7cb8a69869baa83fa",
+  "etag_now": "d3e959575bce53b7cb8a69869baa83fa",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002785/sub-0173/func/sub-0173_task-anticipation_acq-seq_bold.nii.gz",
+  "etag_p2": "4d4d6cd9d5e7706887d53915eb2c3065",
+  "etag_now": "4d4d6cd9d5e7706887d53915eb2c3065",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002785/sub-0173/func/sub-0173_task-emomatching_acq-seq_bold.nii.gz",
+  "etag_p2": "e5b20d71f7b352dd8d6620b7a1c7bd18",
+  "etag_now": "e5b20d71f7b352dd8d6620b7a1c7bd18",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002785/sub-0173/func/sub-0173_task-faces_acq-mb3_bold.nii.gz",
+  "etag_p2": "ac8b1e8f7080b5961deeff0080ed6117",
+  "etag_now": "ac8b1e8f7080b5961deeff0080ed6117",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002785/sub-0173/func/sub-0173_task-gstroop_acq-seq_bold.nii.gz",
+  "etag_p2": "ae5ae6448e1bc0721f64a4e86afcf612",
+  "etag_now": "ae5ae6448e1bc0721f64a4e86afcf612",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002785/sub-0173/func/sub-0173_task-restingstate_acq-mb3_bold.nii.gz",
+  "etag_p2": "44b33a50972842936e5b0e06b798eb7f",
+  "etag_now": "44b33a50972842936e5b0e06b798eb7f",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002785/sub-0173/func/sub-0173_task-workingmemory_acq-seq_bold.nii.gz",
+  "etag_p2": "372aa985975ee5fa6c4eaadc398b9123",
+  "etag_now": "372aa985975ee5fa6c4eaadc398b9123",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002790/sub-0011/anat/sub-0011_T1w.nii.gz",
+  "etag_p2": "18e052ef8f74f7851782171be5d708e0",
+  "etag_now": "18e052ef8f74f7851782171be5d708e0",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002790/sub-0011/func/sub-0011_task-emomatching_acq-seq_bold.nii.gz",
+  "etag_p2": "6773b1d7a91ab577081d93b8a4485706",
+  "etag_now": "6773b1d7a91ab577081d93b8a4485706",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002790/sub-0011/func/sub-0011_task-restingstate_acq-seq_bold.nii.gz",
+  "etag_p2": "4c88d6a3be0d0691ad3c34d10a79671d",
+  "etag_now": "4c88d6a3be0d0691ad3c34d10a79671d",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002790/sub-0011/func/sub-0011_task-stopsignal_acq-seq_bold.nii.gz",
+  "etag_p2": "c05d8d5e67d8c2185ca80522a63da27d",
+  "etag_now": "c05d8d5e67d8c2185ca80522a63da27d",
+  "same": true
+ },
+ {
+  "uri": "s3://openneuro.org/ds002790/sub-0011/func/sub-0011_task-workingmemory_acq-seq_bold.nii.gz",
+  "etag_p2": "a3db98e7faedd82c5c59055eb05b147a",
+  "etag_now": "a3db98e7faedd82c5c59055eb05b147a",
+  "same": true
+ }
+]

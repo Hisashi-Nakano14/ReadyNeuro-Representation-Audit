@@ -1,0 +1,22 @@
+start conditions (with the guard flag): OK
+Linger now: yes; memory now (GiB): {'MemTotal': 251.2, 'MemFree': 206.7, 'MemAvailable': 238.5, 'Cached': 31.1, 'SwapTotal': 16.0, 'SwapFree': 15.9}
+status file: /data1/test/readyneuro/ext1/CHAIN_STATUS.json (status now: 'stopped'; stages with a result: ['wait_preprocess', 'record_preprocess', 'select', 'extract', 'verify', 'features', 'analyze']; started without a result: [])
+GPUs: [0, 1]; memory limits (GiB, no swap): {'select': 12, 'extract': 48, 'verify': 24, 'features': 12, 'analyze': 8}; largest total at once: 96 (max 180)
+0 release the page cache of the shards in /data1/test/readyneuro/ext1/build/shards/train/native
+1 wait for /data1/test/readyneuro/ext1/build/PREPROCESS_COMPLETE.json (every 300 s, at most 96 h)  [skipped if already ok]
+2 record the preprocessing result -> /data1/test/readyneuro/ext1/chain/preprocess_summary.json  [skipped if already ok]
+chain v3 runs the analyze stage only; the earlier stages: {'select': '[skip: ok in status]', 'extract': '[skip: ok in status]', 'verify': '[skip: ok in status]', 'features': '[skip: ok in status]'}
+code versions recorded in the status file: {
+ "select": "chain v2 with scripts/ext1_analysis_v3.py (tag ext1-analysis-code-freeze-v3), 2026-12-07; output reused as it is (v4 changes only the import in the analyze stage)",
+ "extract": "chain v2 with scripts/ext1_analysis_v3.py (tag ext1-analysis-code-freeze-v3), 2026-12-07; output reused as it is (v4 changes only the import in the analyze stage)",
+ "verify": "chain v2 with scripts/ext1_analysis_v3.py (tag ext1-analysis-code-freeze-v3), 2026-12-07; output reused as it is (v4 changes only the import in the analyze stage)",
+ "features": "chain v2 with scripts/ext1_analysis_v3.py (tag ext1-analysis-code-freeze-v3), 2026-12-07; output reused as it is (v4 changes only the import in the analyze stage)",
+ "analyze": "chain v3 with scripts/ext1_analysis_v4.py (tag ext1-analysis-code-freeze-v4)"
+}
+3 select:   [skip: ok in status] systemd-run --user --scope --quiet --unit=ext1-chain-select-<time> -p MemoryMax=12G -p MemorySwapMax=0 --description=ext1-chain-v3 env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v4.py select
+4 extract (group 0, parallel) part 0: [skip: ok in status] systemd-run --user --scope --quiet --unit=ext1-chain-extract-part0-<time> -p MemoryMax=48G -p MemorySwapMax=0 --description=ext1-chain-v3 env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v4.py extract --part=0 --i-am-the-user-starting-a-long-job
+4 extract (group 0, parallel) part 1: [skip: ok in status] systemd-run --user --scope --quiet --unit=ext1-chain-extract-part1-<time> -p MemoryMax=48G -p MemorySwapMax=0 --description=ext1-chain-v3 env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v4.py extract --part=1 --i-am-the-user-starting-a-long-job
+5 verify:   [skip: ok in status] systemd-run --user --scope --quiet --unit=ext1-chain-verify-<time> -p MemoryMax=24G -p MemorySwapMax=0 --description=ext1-chain-v3 env OMP_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v4.py verify
+6 features: [skip: ok in status] systemd-run --user --scope --quiet --unit=ext1-chain-features-<time> -p MemoryMax=12G -p MemorySwapMax=0 --description=ext1-chain-v3 env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v4.py features
+7 analyze:  [RUNS] systemd-run --user --scope --quiet --unit=ext1-chain-analyze-<time> -p MemoryMax=8G -p MemorySwapMax=0 --description=ext1-chain-v3 env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /data1/test/venvs/b31-probe/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v4.py analyze
+log: /data1/test/readyneuro/ext1/logs/ext1_chain_v3.log | complete marker: /data1/test/readyneuro/ext1/CHAIN_COMPLETE.json

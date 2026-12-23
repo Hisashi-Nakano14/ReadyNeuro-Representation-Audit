@@ -1,0 +1,593 @@
+{
+ "levels": {
+  "rigid_regress": {
+   "builder": "/data1/test/readyneuro/sources/ReadyNeuro_ext2_v1",
+   "space": "native",
+   "registration_cfg": {
+    "t1_to_template_model": "rigid",
+    "transform_dir": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/transforms"
+   },
+   "kernel_tool_lines_T1_to_template": [
+    "mri_synthmorph register -m rigid -j 1 -t <work>/t1_to_mni.lta <work>/t1_brain.nii.gz <template brain>",
+    "lta_convert --inlta <work>/t1_to_mni.lta --outfsl <work>/t1_to_mni.mat --src <work>/t1_brain.nii.gz --trg <template brain>"
+   ],
+   "kernel_tool_lines_EPI_to_T1": [
+    "mri_synthmorph register -m rigid -j 1 -t <work>/epi2t1_00.lta <work>/moco00_mean_reg.nii.gz <work>/t1_brain.nii.gz",
+    "lta_convert --inlta <work>/epi2t1_00.lta --outfsl <work>/epi2t1_00.mat --src <work>/moco00_mean_reg.nii.gz --trg <work>/t1_brain.nii.gz"
+   ],
+   "build_one_command": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py build-one --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json --level rigid_regress --key <key>",
+   "builder_cfg_overrides_example": {
+    "results_dir": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/work/ds004665__1031/results",
+    "scratch": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/work/ds004665__1031/scratch",
+    "pretrain_root": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/shards",
+    "workers": 1,
+    "stage_ahead": 1,
+    "batch_workers": 1,
+    "download_workers": 2,
+    "spaces": [
+     "native"
+    ],
+    "t1_to_template_model": "rigid",
+    "transform_dir": "/data1/test/readyneuro/ext2/pilot_v2/rigid_regress/transforms"
+   },
+   "items": {
+    "ds004665__1031": {
+     "key": "ds004665__1031",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "native",
+       "split": "train"
+      }
+     ],
+     "n_runs": 1,
+     "runs": [
+      "func_resting_0"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds004665"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008507__12": {
+     "key": "ds008507__12",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "native",
+       "split": "train"
+      }
+     ],
+     "n_runs": 11,
+     "runs": [
+      "func_pRF_0",
+      "func_pRF_1",
+      "func_pRF_2",
+      "func_pRF_3",
+      "func_pRF_4",
+      "func_rest_5",
+      "func_rest_6",
+      "func_PurLoc_7",
+      "func_PurLoc_8",
+      "func_SacLoc_9",
+      "func_SacLoc_10"
+     ],
+     "tr_acq": [
+      0.8,
+      1.2
+     ],
+     "meta": {
+      "accession": "ds008507"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008557__21": {
+     "key": "ds008557__21",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "native",
+       "split": "train"
+      }
+     ],
+     "n_runs": 9,
+     "runs": [
+      "func_BAO_0",
+      "func_GAME_1",
+      "func_GG_2",
+      "func_LD_3",
+      "func_LOU_4",
+      "func_LR_5",
+      "func_NZ_6",
+      "func_SA_7",
+      "func_rest_8"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds008557"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008579__20461": {
+     "key": "ds008579__20461",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "native",
+       "split": "train"
+      }
+     ],
+     "n_runs": 3,
+     "runs": [
+      "func_fracback_0",
+      "func_rest_1",
+      "func_rest_2"
+     ],
+     "tr_acq": [
+      0.5,
+      3.0
+     ],
+     "meta": {
+      "accession": "ds008579"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008765__YA005": {
+     "key": "ds008765__YA005",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "native",
+       "split": "train"
+      }
+     ],
+     "n_runs": 8,
+     "runs": [
+      "func_rest_0",
+      "func_rest_1",
+      "func_scram_2",
+      "func_scram_3",
+      "func_tax_4",
+      "func_tax_5",
+      "func_them_6",
+      "func_them_7"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds008765"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008844__9045": {
+     "key": "ds008844__9045",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "native",
+       "split": "train"
+      }
+     ],
+     "n_runs": 10,
+     "runs": [
+      "func_AR_0",
+      "func_MJ_1",
+      "func_MJ_2",
+      "func_rest_3",
+      "func_AR_4",
+      "func_MJ_5",
+      "func_MJ_6",
+      "func_uAR_7",
+      "func_uMJ_8",
+      "func_uMJ_9"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds008844"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008919__037": {
+     "key": "ds008919__037",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "native",
+       "split": "train"
+      }
+     ],
+     "n_runs": 1,
+     "runs": [
+      "func_rest_0"
+     ],
+     "tr_acq": [
+      1.075
+     ],
+     "meta": {
+      "accession": "ds008919"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008985__9059": {
+     "key": "ds008985__9059",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "native",
+       "split": "train"
+      }
+     ],
+     "n_runs": 16,
+     "runs": [
+      "func_gonogo_0",
+      "func_gonogo_1",
+      "func_gonogo_2",
+      "func_gonogo_3",
+      "func_gonogo_4",
+      "func_gonogo_5",
+      "func_gonogo_6",
+      "func_gonogo_7",
+      "func_rest_8",
+      "func_rest_9",
+      "func_rest_10",
+      "func_rest_11",
+      "func_stroop_12",
+      "func_stroop_13",
+      "func_stroop_14",
+      "func_stroop_15"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds008985"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds009062__027": {
+     "key": "ds009062__027",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "native",
+       "split": "train"
+      }
+     ],
+     "n_runs": 7,
+     "runs": [
+      "func_emoreg_0",
+      "func_emoreg_1",
+      "func_gambling_2",
+      "func_gambling_3",
+      "func_resting_4",
+      "func_social_5",
+      "func_social_6"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds009062"
+     },
+     "t1": "T1w.nii.gz"
+    }
+   }
+  },
+  "affine": {
+   "builder": "/data1/test/readyneuro/sources/ReadyNeuro_ext2_v1",
+   "space": "MNI152NLin2009cAsym_affine",
+   "registration_cfg": {
+    "t1_to_template_model": "affine",
+    "transform_dir": "/data1/test/readyneuro/ext2/pilot_v2/affine/transforms"
+   },
+   "kernel_tool_lines_T1_to_template": [
+    "mri_synthmorph register -m affine -j 1 -t <work>/t1_to_mni.lta <work>/t1_brain.nii.gz <template brain>",
+    "lta_convert --inlta <work>/t1_to_mni.lta --outfsl <work>/t1_to_mni.mat --src <work>/t1_brain.nii.gz --trg <template brain>"
+   ],
+   "kernel_tool_lines_EPI_to_T1": [
+    "mri_synthmorph register -m rigid -j 1 -t <work>/epi2t1_00.lta <work>/moco00_mean_reg.nii.gz <work>/t1_brain.nii.gz",
+    "lta_convert --inlta <work>/epi2t1_00.lta --outfsl <work>/epi2t1_00.mat --src <work>/moco00_mean_reg.nii.gz --trg <work>/t1_brain.nii.gz"
+   ],
+   "build_one_command": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py build-one --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json --level affine --key <key>",
+   "builder_cfg_overrides_example": {
+    "results_dir": "/data1/test/readyneuro/ext2/pilot_v2/affine/work/ds004665__1031/results",
+    "scratch": "/data1/test/readyneuro/ext2/pilot_v2/affine/work/ds004665__1031/scratch",
+    "pretrain_root": "/data1/test/readyneuro/ext2/pilot_v2/affine/shards",
+    "workers": 1,
+    "stage_ahead": 1,
+    "batch_workers": 1,
+    "download_workers": 2,
+    "spaces": [
+     "MNI152NLin2009cAsym_affine"
+    ],
+    "t1_to_template_model": "affine",
+    "transform_dir": "/data1/test/readyneuro/ext2/pilot_v2/affine/transforms"
+   },
+   "items": {
+    "ds004665__1031": {
+     "key": "ds004665__1031",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "MNI152NLin2009cAsym_affine",
+       "split": "train"
+      }
+     ],
+     "n_runs": 1,
+     "runs": [
+      "func_resting_0"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds004665"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008507__12": {
+     "key": "ds008507__12",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "MNI152NLin2009cAsym_affine",
+       "split": "train"
+      }
+     ],
+     "n_runs": 11,
+     "runs": [
+      "func_pRF_0",
+      "func_pRF_1",
+      "func_pRF_2",
+      "func_pRF_3",
+      "func_pRF_4",
+      "func_rest_5",
+      "func_rest_6",
+      "func_PurLoc_7",
+      "func_PurLoc_8",
+      "func_SacLoc_9",
+      "func_SacLoc_10"
+     ],
+     "tr_acq": [
+      0.8,
+      1.2
+     ],
+     "meta": {
+      "accession": "ds008507"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008557__21": {
+     "key": "ds008557__21",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "MNI152NLin2009cAsym_affine",
+       "split": "train"
+      }
+     ],
+     "n_runs": 9,
+     "runs": [
+      "func_BAO_0",
+      "func_GAME_1",
+      "func_GG_2",
+      "func_LD_3",
+      "func_LOU_4",
+      "func_LR_5",
+      "func_NZ_6",
+      "func_SA_7",
+      "func_rest_8"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds008557"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008579__20461": {
+     "key": "ds008579__20461",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "MNI152NLin2009cAsym_affine",
+       "split": "train"
+      }
+     ],
+     "n_runs": 3,
+     "runs": [
+      "func_fracback_0",
+      "func_rest_1",
+      "func_rest_2"
+     ],
+     "tr_acq": [
+      0.5,
+      3.0
+     ],
+     "meta": {
+      "accession": "ds008579"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008765__YA005": {
+     "key": "ds008765__YA005",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "MNI152NLin2009cAsym_affine",
+       "split": "train"
+      }
+     ],
+     "n_runs": 8,
+     "runs": [
+      "func_rest_0",
+      "func_rest_1",
+      "func_scram_2",
+      "func_scram_3",
+      "func_tax_4",
+      "func_tax_5",
+      "func_them_6",
+      "func_them_7"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds008765"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008844__9045": {
+     "key": "ds008844__9045",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "MNI152NLin2009cAsym_affine",
+       "split": "train"
+      }
+     ],
+     "n_runs": 10,
+     "runs": [
+      "func_AR_0",
+      "func_MJ_1",
+      "func_MJ_2",
+      "func_rest_3",
+      "func_AR_4",
+      "func_MJ_5",
+      "func_MJ_6",
+      "func_uAR_7",
+      "func_uMJ_8",
+      "func_uMJ_9"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds008844"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008919__037": {
+     "key": "ds008919__037",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "MNI152NLin2009cAsym_affine",
+       "split": "train"
+      }
+     ],
+     "n_runs": 1,
+     "runs": [
+      "func_rest_0"
+     ],
+     "tr_acq": [
+      1.075
+     ],
+     "meta": {
+      "accession": "ds008919"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds008985__9059": {
+     "key": "ds008985__9059",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "MNI152NLin2009cAsym_affine",
+       "split": "train"
+      }
+     ],
+     "n_runs": 16,
+     "runs": [
+      "func_gonogo_0",
+      "func_gonogo_1",
+      "func_gonogo_2",
+      "func_gonogo_3",
+      "func_gonogo_4",
+      "func_gonogo_5",
+      "func_gonogo_6",
+      "func_gonogo_7",
+      "func_rest_8",
+      "func_rest_9",
+      "func_rest_10",
+      "func_rest_11",
+      "func_stroop_12",
+      "func_stroop_13",
+      "func_stroop_14",
+      "func_stroop_15"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds008985"
+     },
+     "t1": "T1w.nii.gz"
+    },
+    "ds009062__027": {
+     "key": "ds009062__027",
+     "deliverables": [
+      {
+       "kind": "pretrain_tar",
+       "space": "MNI152NLin2009cAsym_affine",
+       "split": "train"
+      }
+     ],
+     "n_runs": 7,
+     "runs": [
+      "func_emoreg_0",
+      "func_emoreg_1",
+      "func_gambling_2",
+      "func_gambling_3",
+      "func_resting_4",
+      "func_social_5",
+      "func_social_6"
+     ],
+     "tr_acq": [
+      2.0
+     ],
+     "meta": {
+      "accession": "ds009062"
+     },
+     "t1": "T1w.nii.gz"
+    }
+   }
+  },
+  "noise_floor": {
+   "builder": "/data1/test/readyneuro/sources/ReadyNeuro",
+   "space": "native",
+   "registration_cfg": {},
+   "kernel_tool_lines_T1_to_template": [
+    "mri_synthmorph register -m rigid -j 1 -t <work>/t1_to_mni.lta <work>/t1_brain.nii.gz <template brain>",
+    "lta_convert --inlta <work>/t1_to_mni.lta --outfsl <work>/t1_to_mni.mat --src <work>/t1_brain.nii.gz --trg <template brain>"
+   ],
+   "kernel_tool_lines_EPI_to_T1": [
+    "mri_synthmorph register -m rigid -j 1 -t <work>/epi2t1_00.lta <work>/moco00_mean_reg.nii.gz <work>/t1_brain.nii.gz",
+    "lta_convert --inlta <work>/epi2t1_00.lta --outfsl <work>/epi2t1_00.mat --src <work>/moco00_mean_reg.nii.gz --trg <work>/t1_brain.nii.gz"
+   ],
+   "build_one_command": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py build-one --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json --level noise_floor --key <key>",
+   "builder_cfg_overrides_example": {
+    "results_dir": "/data1/test/readyneuro/ext2/pilot_v2/noise_floor/work/ds004665__1031/results",
+    "scratch": "/data1/test/readyneuro/ext2/pilot_v2/noise_floor/work/ds004665__1031/scratch",
+    "pretrain_root": "/data1/test/readyneuro/ext2/pilot_v2/noise_floor/shards",
+    "workers": 1,
+    "stage_ahead": 1,
+    "batch_workers": 1,
+    "download_workers": 2,
+    "spaces": [
+     "native"
+    ]
+   },
+   "items": "(same items as rigid_regress, unchanged builder)"
+  }
+ }
+}

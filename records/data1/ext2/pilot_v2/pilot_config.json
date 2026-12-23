@@ -1,0 +1,91 @@
+{
+ "root": "/data1/test/readyneuro/ext2/pilot_v2",
+ "config_path": "/data1/test/readyneuro/ext2/pilot_v2/pilot_config.json",
+ "subjects_file": "/home/test/CortexMAE-ReadyNeuro/artifacts/ext2_pilot_subjects_v1.txt",
+ "raw_root": "/data1/test/readyneuro/ext1/raw",
+ "ext1_shards": "/data1/test/readyneuro/ext1/build/shards/train/native",
+ "ext1_sel": "/home/test/CortexMAE-ReadyNeuro/artifacts/ext1_results/selection",
+ "ext1_preprocess_status": "/data1/test/readyneuro/ext1/build/preprocess_status.csv",
+ "ext1_emb_22373h": "/data1/test/readyneuro/embeddings/ext1_v1/readyneuro-22373h/seed42",
+ "ext1_emb_dirs": [
+  "/data1/test/readyneuro/embeddings/ext1_v1",
+  "/data1/test/readyneuro/embeddings/ext1_v1_random_init"
+ ],
+ "readyneuro_new": "/data1/test/readyneuro/sources/ReadyNeuro_ext2_v1",
+ "readyneuro_orig": "/data1/test/readyneuro/sources/ReadyNeuro",
+ "rn_python": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python",
+ "venv_python": "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+ "tools_bin": "/data1/test/readyneuro/tools/ext1/bin",
+ "templateflow": "/data1/test/readyneuro/tools/ext1/templateflow",
+ "fs_license": "/data1/test/readyneuro/tools/ext1/freesurfer_license.txt",
+ "hf_cache_main": "/data1/test/cache/huggingface",
+ "hf_cache_hcpya": "/data1/test/readyneuro/ext2/hf_cache",
+ "gpu": 0,
+ "device": "cuda",
+ "procs": 8,
+ "noise_procs": 3,
+ "limits_gib": {
+  "build": 180,
+  "noise_floor": 72,
+  "select_affine": 12,
+  "extract": 48,
+  "features": 12,
+  "verify": 24
+ },
+ "expected_builder_commit": "30808f39c433790f678a596236b33842b9c1fbf5",
+ "expected_kernel_sha256": {
+  "new": "efbb9a325f16472067ff54af524b37d9a5bdff0e6f93d86aa578ff7732565355",
+  "orig": "fe16ba0f33ea93cf6ebff29fd80896f74ce2dd45426da812852eb77e2b87cacc"
+ },
+ "required_tags": [
+  "ext2-pilot-criteria-v2",
+  "ext2-builder-patch-v1",
+  "ext2-pilot-prep-v2"
+ ],
+ "min_free_bytes": 400000000000,
+ "n_ext1_cohort": 648,
+ "models": {
+  "affine": [
+   [
+    "ckpt",
+    "readyneuro-22373h/seed42"
+   ],
+   [
+    "random",
+    "101"
+   ],
+   [
+    "ckpt",
+    "hcpya-native/seed42"
+   ],
+   [
+    "ckpt",
+    "hcpya-mni/seed42"
+   ]
+  ],
+  "rigid_regress": [
+   [
+    "ckpt",
+    "readyneuro-22373h/seed42"
+   ]
+  ]
+ },
+ "hcpya_registry": [
+  {
+   "id": "hcpya-native/seed42",
+   "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+   "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+   "file": "hcpya-native/seed42/model.safetensors",
+   "sha256": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+   "step": 200000
+  },
+  {
+   "id": "hcpya-mni/seed42",
+   "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+   "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+   "file": "hcpya-mni/seed42/model.safetensors",
+   "sha256": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+   "step": 200000
+  }
+ ]
+}

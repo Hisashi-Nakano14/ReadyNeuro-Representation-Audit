@@ -1,0 +1,8 @@
+=== 2026-12-09T12:05:48+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage B_features --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[features] page cache released for 2 of 2 shards streamed; peak_rss=2.92GiB
+[features] dense 2/2 0s missing=0
+[features] A done (13s): 2 subjects, dense missing 0
+[features] dense 2/2 0s missing=0
+[features] DONE (13s) -> /data1/test/readyneuro/ext2/smoke_v1/B/chain/features
+[features] page cache released for 2 of 2 shards streamed; peak_rss=2.05GiB
+[features] R D2 / Q1 / GEO done: {'n_subjects': 2, 'finite': {'D2': True, 'Q1_absolute': True, 'Q1_normalized': True}, 'patches_out_of_abs_range_total': 0, 'seconds': 8.5, 'code': 'ext1_analysis_v4.compute_features (frozen)'}

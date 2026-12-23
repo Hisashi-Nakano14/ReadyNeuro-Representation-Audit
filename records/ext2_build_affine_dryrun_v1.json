@@ -1,0 +1,79 @@
+{
+ "created": "2026-12-08",
+ "by": "CC, E5 real-data dry-run (writes nothing; readyneuro venv; 6.2 s)",
+ "command": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python scripts/ext2_build_affine_v1.py dry-run",
+ "result": {
+  "n_cohort": 648,
+  "n_items": 648,
+  "not_buildable": [],
+  "all_keys_equal": true,
+  "meta_keys": [
+   "accession"
+  ],
+  "spaces": [
+   "MNI152NLin2009cAsym_affine"
+  ],
+  "runs_per_subject": {
+   "1": 73,
+   "11": 20,
+   "9": 43,
+   "3": 198,
+   "4": 51,
+   "2": 17,
+   "8": 76,
+   "10": 20,
+   "5": 1,
+   "7": 43,
+   "16": 105,
+   "12": 1
+  },
+  "total_runs": 4318,
+  "canary": [
+   "ds004665__1031",
+   "ds008507__12",
+   "ds008557__21",
+   "ds008579__20461",
+   "ds008765__YA005",
+   "ds008844__9045",
+   "ds008919__037",
+   "ds008985__9059",
+   "ds009062__027"
+  ],
+  "queue_head": [
+   "ds008507__12",
+   "ds008765__YA005",
+   "ds008985__9059",
+   "ds009062__027",
+   "ds008844__9045",
+   "ds008579__20461",
+   "ds008557__21",
+   "ds008919__037",
+   "ds004665__1031",
+   "ds008765__OA021",
+   "ds008507__08",
+   "ds008507__13"
+  ],
+  "canary_first": true,
+  "queue_len": 648,
+  "queue_unique": true,
+  "builder_cfg_example": {
+   "results_dir": "/data1/test/readyneuro/ext2/build_affine_v1/affine/work/ds004665__003/results",
+   "scratch": "/data1/test/readyneuro/ext2/build_affine_v1/affine/work/ds004665__003/scratch",
+   "pretrain_root": "/data1/test/readyneuro/ext2/build_affine_v1/affine/shards",
+   "workers": 1,
+   "spaces": [
+    "MNI152NLin2009cAsym_affine"
+   ],
+   "t1_to_template_model": "affine",
+   "transform_dir": "/data1/test/readyneuro/ext2/build_affine_v1/affine/transforms"
+  },
+  "build_one_command": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_build_affine_v1.py build-one --config /data1/test/readyneuro/ext2/build_affine_v1/build_config.json --key <key> --attempt <n>",
+  "subject_env_keys_compared": {
+   "CUDA_VISIBLE_DEVICES": "",
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1",
+   "ITK_GLOBAL_DEFAULT_NUMBER_OF_THREADS": "1"
+  }
+ }
+}

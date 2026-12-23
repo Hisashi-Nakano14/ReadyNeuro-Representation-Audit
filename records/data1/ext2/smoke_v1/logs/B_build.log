@@ -1,0 +1,11 @@
+=== 2026-12-09T11:38:30+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage B_build --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[ds-build] run d441d603d2704afab5070117e4daeeda: 4 jobs to build (0 done or E1), 2 in parallel; first: [('R', 'ds007857__mindo356'), ('A', 'ds007857__mindo356'), ('R', 'ds007857__mindm428'), ('A', 'ds007857__mindm428')]
+[ds-build] R ds007857__mindo356: attempt 1 start
+[ds-build] A ds007857__mindo356: attempt 1 start
+[ds-build] R ds007857__mindo356: attempt 1 ok
+[ds-build] R ds007857__mindm428: attempt 1 start
+[ds-build] A ds007857__mindo356: attempt 1 ok
+[ds-build] A ds007857__mindm428: attempt 1 start
+[ds-build] R ds007857__mindm428: attempt 1 ok
+[ds-build] A ds007857__mindm428: attempt 1 ok
+[ds-build] COMPLETE: {"R": {"done": 2, "E1": 0, "remaining": 0}, "A": {"done": 2, "E1": 0, "remaining": 0}, "running": 0, "free_gb": 837.5}

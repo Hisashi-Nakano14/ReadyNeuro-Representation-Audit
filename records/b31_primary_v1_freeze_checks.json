@@ -1,0 +1,335 @@
+{
+ "generated": "2026-11-27T09:42:41+09:00",
+ "repo_commit": "822468e6f9d60a7e41f0d20629fc8a59eee2b85a",
+ "rule_refinement": "metadata-only, before any embedding/model output exists",
+ "run_rule_v2": "first rest_plain run by (session key [none < numeric < metadata-stated order < lexicographic], BIDS run entity lexicographic, filename)",
+ "semantic_session_order": {
+  "ds005405": [
+   "ses-bhb",
+   "ses-glc"
+  ]
+ },
+ "excluded_from_primary": {
+  "ds005405": "pre-/post-intervention rest not uniquely identifiable: README states fasted scans immediately before and after a ketone bolus (Day 1) or glucose bolus (Day 2), but no allowed source maps run-1/run-2 to pre/post (sidecars lack AcquisitionTime/SeriesNumber, no scans.tsv, shard 'phase' is the builder's sorted index)"
+ },
+ "clip_rule": "blocks at 16*b; b_k = (2k(M-1) + (K-1)) // (2(K-1)), k=0..K-1 (round half up of k(M-1)/(K-1)); end_frame exclusive",
+ "K_primary": 18,
+ "K_sensitivity": 16,
+ "checks": [
+  [
+   "input cohort has 110 subjects",
+   true,
+   110
+  ],
+  [
+   "even_blocks: exact K, unique, sorted, endpoints, <=0.5 block from ideal, deterministic (M<200)",
+   true,
+   "960 cases"
+  ],
+  [
+   "primary: 21 studies x 5 subjects",
+   true,
+   {
+    "ds000030": 5,
+    "ds000201": 5,
+    "ds000221": 5,
+    "ds002785": 5,
+    "ds002790": 5,
+    "ds002843": 5,
+    "ds003346": 5,
+    "ds003592": 5,
+    "ds004169": 5,
+    "ds004718": 5,
+    "ds004856": 5,
+    "ds004884": 5,
+    "ds005237": 5,
+    "ds005270": 5,
+    "ds005613": 5,
+    "ds005713": 5,
+    "ds006148": 5,
+    "ds006303": 5,
+    "ds007286": 5,
+    "ds007522": 5,
+    "ds008162": 5
+   }
+  ],
+  [
+   "every final run is rest_plain",
+   true,
+   ""
+  ],
+  [
+   "K=18 feasible for all 110 subjects",
+   true,
+   18
+  ],
+  [
+   "K=16 feasible for all 110 subjects",
+   true,
+   ""
+  ],
+  [
+   "K=18: exactly K unique in-range blocks per subject, clip_index 0..K-1",
+   true,
+   ""
+  ],
+  [
+   "K=16: exactly K unique in-range blocks per subject, clip_index 0..K-1",
+   true,
+   ""
+  ],
+  [
+   "ds004884 sub-M2072 now uses ses-824",
+   true,
+   [
+    {
+     "study": "ds004884",
+     "subject": "sub-M2072",
+     "v1_run": "ds004884__M2072__func_rest_1",
+     "v1_session": "ses-3004",
+     "v2_run": "ds004884__M2072__func_rest_10",
+     "v2_session": "ses-824"
+    }
+   ]
+  ],
+  [
+   "only ds004884 runs changed between v1 and v2",
+   true,
+   [
+    {
+     "study": "ds004884",
+     "subject": "sub-M2072",
+     "v1_run": "ds004884__M2072__func_rest_1",
+     "v1_session": "ses-3004",
+     "v2_run": "ds004884__M2072__func_rest_10",
+     "v2_session": "ses-824"
+    }
+   ]
+  ],
+  [
+   "110 tar files present and exactly the cohort",
+   true,
+   110
+  ],
+  [
+   "no .part files",
+   true,
+   []
+  ],
+  [
+   "sha256 (recomputed) == sha256 recorded at download, all 110",
+   true,
+   ""
+  ],
+  [
+   "local size == remote size == recorded, all 110",
+   true,
+   ""
+  ],
+  [
+   "ETag verified at download (multipart match), all 110",
+   true,
+   {
+    "multipart match (part 50 MiB)": 84,
+    "multipart match (part 8 MiB)": 26
+   }
+  ],
+  [
+   "existing artifacts unchanged before chmod",
+   true,
+   ""
+  ],
+  [
+   "all 110 tars read-only (no write bit for u/g/o)",
+   true,
+   ""
+  ],
+  [
+   "shard directory still writable",
+   true,
+   ""
+  ],
+  [
+   "sha256 unchanged after chmod",
+   true,
+   ""
+  ],
+  [
+   "existing artifacts unchanged at end",
+   true,
+   22
+  ]
+ ],
+ "run_changes_v1_to_v2": [
+  {
+   "study": "ds004884",
+   "subject": "sub-M2072",
+   "v1_run": "ds004884__M2072__func_rest_1",
+   "v1_session": "ses-3004",
+   "v2_run": "ds004884__M2072__func_rest_10",
+   "v2_session": "ses-824"
+  }
+ ],
+ "counterfactual_numeric_run_entity_changes": [],
+ "primary_studies": 21,
+ "primary_subjects": 105,
+ "sensitivity_only_subjects": 5,
+ "clip_counts": {
+  "primary_K16": 1680,
+  "primary_K18": 1890,
+  "sensitivity_only_K16": 80,
+  "sensitivity_only_K18": 90
+ },
+ "frames_primary": {
+  "min": 303,
+  "max": 919
+ },
+ "M_primary": {
+  "min": 18,
+  "max": 57
+ },
+ "raw": {
+  "tars": 110,
+  "bytes": 62699939840,
+  "modes": {
+   "0o444": 110
+  },
+  "dir_mode": "0o775"
+ },
+ "shard_sha256": {
+  "ds000030__10217": "8067c1bc6a1ee9206cc99c4e786fc7cf9385a434bbe79fe37fb0cf841a6f7ded",
+  "ds000030__10304": "641b6f6fac7f5f117c177e72455c307bdf0048bd23151242c984eebccc6b450f",
+  "ds000030__10672": "840473b517c85022c8b5143816105d4eaec855034f3e75b2684d0e733f288fc3",
+  "ds000030__11104": "a922b21659e5d3c5ffe070b89b8e99017404a732719cb265cb30ee4b51f77bcd",
+  "ds000030__60015": "692ade5c6c5efc38329fa6900261ddc910e2b536f16dbe5faec6795ae369e515",
+  "ds000201__9007": "1ab316bc9cbd4008931d226540a51e94c50b13acc70e7d5a15eeb7607ab5cac5",
+  "ds000201__9012": "77f83bd431db0b0b206a1675af4eef1fbfee011f4d49f4d1019d8d159c581210",
+  "ds000201__9014": "9e41ed6bdf58801bc27ad56636925c366574d928891e561bff25b53fd35e9c0f",
+  "ds000201__9032": "1a54c8e09ae0d0da3f9707d8a65d05b0c4e0872958d338e28a8104c239ed52e6",
+  "ds000201__9094": "0bb3f15b140ff6aee9fa5b279fb7857051ad29ccfb77ee26823a3655f24099e5",
+  "ds000221__010072": "02688321adf5c5a4fb8228077d23db47ec570c887b53f45cbef252176854752b",
+  "ds000221__010159": "f7dadd85e5adb3f32ca054b14b644f772783ba21e0ebdac0f34091ee5bdb451f",
+  "ds000221__010195": "58ef05ff593529d3012ef6e2cdaf8a2f6552d6d3b5b9cef6de8876b565eb5a05",
+  "ds000221__010205": "48ff2b847044ef0d34f0e47d0ad4e65b383e77870dcb01d223dc6ea1abbf7427",
+  "ds000221__010284": "aa4187f17f29491dd68b7280ba45ee2c41fba6cd28724a2ef0a9679c0322c4cf",
+  "ds002785__0087": "5ee31f6a4621d685f22625ed77d3f42c1638261ce7866b458f8354b51f51a481",
+  "ds002785__0136": "cb724285582c76c4f267d3667bbd7f51b4af7401a1847ddaced4977802eccc81",
+  "ds002785__0156": "99d0c5f47e49663a9fd9b4a9b22e5564be0b86e40b66a277556b86230de7095b",
+  "ds002785__0173": "a865e53f0a79be1163a1339c1b591f577a1d4b08317362b9b8ff50778ce74631",
+  "ds002785__0175": "8991124d76953dab1c48b75b444a05fffcd737f5efe5ef76a8375eea20c1100e",
+  "ds002790__0004": "269db978d95b207f94ea2114f4658148265e0e4c5bb1e4e0d8b753e76d1828be",
+  "ds002790__0011": "a7cdccdf648e314ceb559fb599a2d87452fcebc515e847b928367e9981bf8a28",
+  "ds002790__0039": "03712597fe51f94054839625a4e0d2071339544fbc0b3e283816210ac298446c",
+  "ds002790__0120": "28552358c9c56ca7e427af0f298ffce5dbd1166b9c16979085108c1670d14a01",
+  "ds002790__0135": "b2e5c7b87a0c5e88d63a8ab6dd484530aa2279fc0d801794e9e6f4a3fef9cfd4",
+  "ds002843__dmp0011": "667232e942922bfa71c6a35fb7db98763d075e6ec68ed2010abae6563e8d1ef4",
+  "ds002843__dmp0018": "b865e4d7ced285a27a6c89c9fed42cb5e2d325406e8802739b42b304ff976878",
+  "ds002843__dmp0596": "06399b1648a4c1e0bee51538f98138e9a559ac0c1546aa4e7a73dafd09a988c0",
+  "ds002843__dmp0844": "e692ae499937bf607cedb153190bae6a3378a78aa5af81de885ba11070a696ee",
+  "ds002843__dmp1006": "6086b5d50ff5e89cb8dc0de68dc18dfcc6401654ec45e30c7a106a9b86f5f253",
+  "ds003346__020": "47711212b4b039059f97e5dc2ccb77cb539cf4443621af266dd792d31fa3ab08",
+  "ds003346__043": "004cc2fa024e14679b58ccfc5dd2f68ec7429151fef605e8392a0852ce070241",
+  "ds003346__061": "68da74824623eedd55fc13a57b1404a9274538b57cd2cd530b5e66a43284c2ca",
+  "ds003346__087": "17911e152a3cdfd40b06d4f2bee35cd393ce013d68f2dd384d71cd1582bc74c0",
+  "ds003346__088": "d60165af0b2317dbc9b6cce5693bebb58b27a75654b496d22fbb78ab4fd432d8",
+  "ds003592__11": "45501228bbd108eafbd1eb65426c33987e2ea0042248f535b7a503080eb312cf",
+  "ds003592__138": "7b314e9cc0112a8b9e71d140c85ca0b09f964c10c6811b74dc3fa0dd040f0f95",
+  "ds003592__140": "4ad818ad8f7a883e47b6f08e8f855ed6e5081f97016b7bce82724c5deaa3e6c0",
+  "ds003592__23": "bbb7e17a1e8a8b0fc57af66b76de3b477851cab98d497fbd0d0a1577199a9d08",
+  "ds003592__261": "f5a1271a3981fd9186581fe38ca1f5791c84119669511b055d36c4609c31a8ef",
+  "ds004169__0072": "8648314c5ae589621a5bef2e07c9c29a1ade1b85604abca61db0505574723915",
+  "ds004169__0177": "ef5eb051787781fa1a7b74d104beb412eb94d43d0578ee87a7729829d355d36e",
+  "ds004169__0635": "a242d07e862b2e125110ce133a16a0c5d99e10532e679e08ca50e46fe833f606",
+  "ds004169__0755": "b56c57df143eb92f229aa11306fc5a8e02c18d733cc83dadbda56bba93e96653",
+  "ds004169__1166": "cb2f644dfd71dc2dc0cb159dbf63a9d62b4957f42f8ca400e9f2a08cfba4096d",
+  "ds004718__HK011": "25659e022e03ad126819875eed03046d18e260c85caa0a0712fc2525ca98164a",
+  "ds004718__HK014": "78ae2a87e9cfd854e3fee17905c533e9610d3a6c1d0a942395df08f80b343bea",
+  "ds004718__HK020": "d2282ab7de7952ee50dad9d5d644fd865d29d03f1c117f9ef0a12eb1e4469163",
+  "ds004718__HK032": "8327e3f468502e4bd39192366457ed2f3fd00ea08dd34149465f27b85bd87770",
+  "ds004718__HK042": "e3fbb5c2d414ed2bbf4689df4b4b9e90bd53a5ed772dd3dc3ae9884a39e30eda",
+  "ds004856__1468": "e91a253f4b142fba8080c5887d1dd1a133bd87f9823ef7e8f2f29358be398bda",
+  "ds004856__1800": "32e8f96187e0f824275764c974d85243126661421b73f91030646d319c508f1e",
+  "ds004856__4658": "dd24949f8858bb771988e161b08eaa831e7a6438688f826c3fdf161d6b21e213",
+  "ds004856__680": "6eb460bd7aad5c49733a01c338a66683836346fec11ea82bc1075096b18c5a5d",
+  "ds004856__988": "ab22029d4f957f41072d35ad986ec3147c9afe4577829c4b282a64e246c85fe0",
+  "ds004884__M2072": "732a046a59e0617198741081d829582805a401520fb013df179fed55926907ea",
+  "ds004884__M2116": "3ba1d413674ce80b389628f71ed0565f4266155e5a667c4be932f6f23dbedb71",
+  "ds004884__M2124": "51d62b2a820d192282fcb22b7e4a5fd518f9ae6c34da8c9880badddc2515820b",
+  "ds004884__M2199": "f3cb6a44e0a7fbf78800539f8cf7b63d7d10c1f268d2517ce85e57eac1cb332d",
+  "ds004884__M2287": "74209014c351d5fb6570e90f35373acc1b4f65c74a68f32df74b555a24011cb9",
+  "ds005237__NDARINVDC524THW": "3eaf1def787f29f5c0e2ed0bc19acef25602363f86050562993ef11b43e4d35d",
+  "ds005237__NDARINVGG504ENV": "e51a99cf53369724742c1e7c83a0a36551c1c2ec7cc7c12592ea777bdf477b38",
+  "ds005237__NDARINVJC140HGJ": "dced572553166ff3977379f965a87f4455de6e9c325f4eaae099981c03f3d856",
+  "ds005237__NDARINVWJ892FLH": "7f88bfb430795252dea72d91c54f5d854d82dc4dd701dedf2c537c91b93bd70c",
+  "ds005237__NDARINVYA281VEM": "9b2803c8ca8021ecc6b34db53966ebc9abab01d523e656ca40f0ce320f09c64e",
+  "ds005270__007": "30a14cd35779e837855d02e697ca0ac26635ea76f823843d03f6de2ec89d76c2",
+  "ds005270__008": "aeef211085f31e41d3c03fe6b6742bece83c619b445d1ac82ceb250ab212057e",
+  "ds005270__029": "6505ecaa0734063b0a1e1c50db54bb6e6d8be22a4e096f29f7f2827ccc5f0812",
+  "ds005270__103": "dcf6298ab79367360a1582e3bd2aba72d22d4beabcfd26995b3187017a555b3e",
+  "ds005270__124": "af520bca1887096f1286b66836f5efc4df638137a9243f54c01445eaebe193ed",
+  "ds005405__035": "f9533e3394327722475884b5e9f6575c9194d92ee4473d50e792bb5a31e666c4",
+  "ds005405__037": "43c54231b085bcb303a63c2a28c7aeac55d00e3b41bf468467fcaa2e651e1247",
+  "ds005405__056": "941b8adffc3f89f6ec77d6ce125bc56c0150f11a9dde25506cddda41e1e4fdbe",
+  "ds005405__093": "120439d372971ac53c0c45716bf05adf722d77ad7be06e528f5d238d1379023c",
+  "ds005405__132": "84d830e7c9181a71c639649518efba31ab3f82be9f364eaa2776924b731d5ac7",
+  "ds005613__pp012": "eff57db443c909034a3d77105d56bf7d1fe4c428eb348d92934f022454d0ba4d",
+  "ds005613__pp027": "348441b196a690b1ee416108afcfc53469229ca793e0870e28151eb443db7db9",
+  "ds005613__pp119": "b8a6e03e2904c25fa050382de8d6a52a30d3e2249746fd3af084a5685672684b",
+  "ds005613__pp129": "3b93b4e351b692aa5b7fd93b7316b761e1dfb1f473c07cabfaf5440693cc8fa1",
+  "ds005613__pp168": "bf53dad2229c53864703bdcd8cabf1ad38be2db74b5f7283c37b8506b5827d12",
+  "ds005713__029fu": "41fe6c1a82987fc476b412d3d86f2c4965048c56425420d79a66aca11f6eb3a9",
+  "ds005713__037fu": "a8b55b99a45a4a021811c1f831a3036bd7f74d62ec8083255dd5f09b2109333e",
+  "ds005713__080": "b3738a83f86b031d362403e84c1d8070a4a319098c586b8d5269ea84f5c75d6a",
+  "ds005713__116": "d752c9b8a3a5ddf8f7391a38bb58ccf94593c5b1561a387efaf8e1fd3098513f",
+  "ds005713__25": "88654fe7f5f63406b1f6b6e8d1eb350edbcb3b4c8588d9fd7f1613534b9fbef1",
+  "ds006148__C00016": "f954af9b574565e433b423b486a2a8f4df6dfb3865836a1e717f1558ad96b445",
+  "ds006148__C00043": "99eed0b6544d01b1ec293b7762dd7e968e595f2751eea199956400ae56509a27",
+  "ds006148__C00327": "21dcf59be31a473e01aab44663f1cb924c487e0033edf39633746b1069cb3173",
+  "ds006148__C00432": "025658be5388943b8d14c9a2af03b09847739491f0186eac5453c511fdb2dbe1",
+  "ds006148__C00468": "907e647c01127757cdee37a269d3ddb2a901625542a65d25e5a8ed94aebef4d1",
+  "ds006303__22873": "d8947716e56d98cfa442e84841c2c93ea03e93272705c76400cd0bb5fbf8988a",
+  "ds006303__23690": "88eda81453514e6c90eb9b31c154ece7ed907fe6d419a5d814f6f3edc9131863",
+  "ds006303__23971": "7cb264e842706455ff8d474ca63fb19ffc2bf20431ca9f6b3e91d5a82577e580",
+  "ds006303__24039": "dd7732dc279d3a0fe9222cbc7195d6bcda76a880c6ba64e37f4044b1082a923f",
+  "ds006303__24198": "3643b8efd9ee26622d039ba5b79c2d57dfd0c482e67c39f63893d8bd1d1eace3",
+  "ds007286__pa0608": "e6387761a2ab8208c8e2c6f33aa7894ff8a3e39fa866bda3a80d370474ce0c5c",
+  "ds007286__pa2996": "f192af1468556cc7b7dfa99e95678655b53a16d34a031cdde908f14373288ae5",
+  "ds007286__pa4795": "3ce1eaf4163e6865937c474067958b87e6a6307769444f41faf0dea7b6060556",
+  "ds007286__pa5969": "742ee17cfd82c3b9193a6405125df856c01b3b6ce2ede44a1a7171daa9ff2c28",
+  "ds007286__pb7895": "d996db8dc8e0e2741fdcfc70f4a25fd072a351627471d30cfe9f53393218bf03",
+  "ds007522__HML0060": "c4958af828be9f3481ddf4a5e5f8e91b4151ae98227788aaf202e16339f66735",
+  "ds007522__HML0096": "61a55a6bf516c06a2d6459ee6141c9ff118468a1a84efbd49e2517d6fc281f5c",
+  "ds007522__HML1170": "0a06bcaefff5d126e14e6d7dd2713b194c2a3aa3d7af3e109a42e28bf626b47c",
+  "ds007522__HML1179": "d4d02251d179d70d28f250e12d80478a91fa45cb0718dd0cc64cc09f1cc69759",
+  "ds007522__HML1188": "6fa120db910ffaf0fa940a3a5291348ec1695c5537994fdee21ccd48d57cab36",
+  "ds008162__2016": "0a942ca72f2875115e860ac6303da930ccfb19ea0b66402564887c900a8fee6f",
+  "ds008162__2025": "d28087ffb8aaa21d8d0ce8620376e99893965ea1b64a552e6e85c9dbc8820f92",
+  "ds008162__2035": "db90665021fd11e940b6c65206dc4759e47ed039d34678f049b6e621b1f873ac",
+  "ds008162__2040": "8d76e0d65aa85f0264fec6558c03bf40a3a7cd432432179f68ce2e650a997c09",
+  "ds008162__2062": "7c19a65e82c5c3a436cd5a59aeb1ac15f38e423ec5eed2524c42d5a8d0f6dcc8"
+ },
+ "protected_sha256": {
+  "b31_evaluation_feasibility.csv": "664f5739d34bf1b5299fad483e9b1b949553d79e4b3ecdf5969e5fc6ecd02d71",
+  "b31_evaluation_feasibility_checks.json": "db7197ebe816b71cad53024b18e28872b9deff1a12783e99b9c634e91d3e2b5f",
+  "b31_evaluation_feasibility_summary.md": "7483d19c9925558167b07ad753923a4f97365688dfd420c9ccfccc7bae60366d",
+  "b31_exposure_trajectories.csv": "8e51556eba794bcf06003b0716b302473be3a4d3050262650f914fd84d99124b",
+  "b31_primary_v1_acquisition_summary.md": "86a937a02fdeb65c9e26169ca82a794eda5800868f98133a11eeab9aa6f7adc7",
+  "b31_primary_v1_checks.json": "016d3d84d70835c9baa1aa48bd54b78ef396d4652bed3fb743eb9161aa62b636",
+  "b31_primary_v1_download_manifest.csv": "46e60f9e81f3acd4ec0c05e1ae892052d36ecdc37d2c2ff750fc2d147275039e",
+  "b31_primary_v1_protected_sha256_before.json": "40f03e6dedd13f2b598ee4363005259ec4a03c759eeb35a09ab410a9cadf31cd",
+  "b31_primary_v1_replacement_log.csv": "b3fe0ee9e6e69601cbc9ba9108b529010ad5d8609b6785752fea75bec40cee90",
+  "b31_primary_v1_run_qc.csv": "58ec1c6e5a5909d1d76d12e358a9e2697827b2fa6bd91a048a9c2d56e045fc27",
+  "b31_primary_v1_selected_subjects.csv": "5497b01046539e49e78e8c90499eb89c27fb09677ab9c5c94c45dca885b7ad2f",
+  "b31_primary_v1_state.json": "087c58f5b107c6459d04455b048d1bebde3228aa7a7baef5bc930910603f4de3",
+  "b31_primary_v1_subject_ranking.csv": "939a01056cd5af075d65ab0e982808a788d84c6b5443257aaebd8a4cba95ffac",
+  "b31_task_control_audit.csv": "5e0a2b06f95271961d08f896ce31aedb1281d05f3599ba802ef16de94ca13c7f",
+  "b31_task_control_checks.json": "8b1b7cade91bea82af80998d231194300fc1cd42a99e7898271bba061f7e64aa",
+  "b31_task_control_cohorts.csv": "a6a1fb4ba6f4ea2e5ac08feda68ac295b0d8ea257239644d27185a564a70c931",
+  "b31_task_control_summary.md": "93731cd40d90f0f22ceb7898d562ef82b8ec6ce24ab157b2bcacd9bd27edc963",
+  "pretraining_membership_audit.csv": "91abeb11d68483edb8c30fcc59e0b52aa957113d108a5be24eb874123b0088b4",
+  "pretraining_membership_checks.json": "e4c8e1338291b3fec48f75a887e0006a4b03d617e8ea661009bc284ad306a713",
+  "pretraining_membership_runs.csv.gz": "c6f062bb53dd6a304ffec29bedfc8abea62a5656b6463b21bcec29db0ece87d3",
+  "pretraining_membership_studies.csv": "00ef18b28e458555f9aa7b1e5879f453fe8ae052a0627e44f4dc6be30a00a369",
+  "pretraining_membership_summary.md": "e729022d889c8223e5c150d250c2b0fb9a60760f67452890258189b90381af47"
+ }
+}

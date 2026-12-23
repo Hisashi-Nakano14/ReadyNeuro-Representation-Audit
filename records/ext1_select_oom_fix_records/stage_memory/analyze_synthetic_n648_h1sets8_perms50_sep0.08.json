@@ -1,0 +1,50 @@
+{
+ "stage": "analyze (v3 functions) on synthetic data",
+ "n_subjects": 648,
+ "n_studies": 9,
+ "n_feature_sets": 21,
+ "h1_sets_run": 8,
+ "perms": 50,
+ "separation": 0.08,
+ "perms_in_real_run": 1000,
+ "H1_balanced_accuracy_synthetic": {
+  "ckpt0": 0.432,
+  "ckpt1": 0.469,
+  "ckpt2": 0.474,
+  "ckpt3": 0.471,
+  "ckpt4": 0.508,
+  "ckpt5": 0.466,
+  "ckpt6": 0.486,
+  "ckpt7": 0.414
+ },
+ "after_H1": {
+  "self_ru_maxrss_gib": 0.102,
+  "children_ru_maxrss_gib": 0.0,
+  "cgroup_peak_gib": 0.889,
+  "cgroup_file_gib": 0.0,
+  "cgroup_memory_max": "34359738368",
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+ },
+ "seconds": {
+  "H1_probes": 8.3,
+  "H2": 5.7,
+  "H3": 6.2,
+  "U1": 0.8,
+  "U2": 0.8
+ },
+ "seconds_extrapolated_to_real_run": {
+  "H1_probes (21 sets, 8 processes)": 25.0,
+  "H2": 114.0,
+  "H3": 124.0,
+  "U1": 16.0,
+  "U2": 0.8
+ },
+ "end": {
+  "self_ru_maxrss_gib": 0.151,
+  "children_ru_maxrss_gib": 0.0,
+  "cgroup_peak_gib": 0.889,
+  "cgroup_file_gib": 0.0,
+  "cgroup_memory_max": "34359738368",
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+ }
+}

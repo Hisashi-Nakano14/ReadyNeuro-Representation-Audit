@@ -1,0 +1,69 @@
+{
+ "pairs": [
+  {
+   "checkpoint": "readyneuro-747h/seed42",
+   "file": "ds000030__11104.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-747h/seed42",
+   "file": "ds000201__9094.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-747h/seed42",
+   "file": "ds000221__010284.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-747h/seed42",
+   "file": "ds002785__0173.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-747h/seed42",
+   "file": "ds002790__0011.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-22373h/seed42",
+   "file": "ds000030__11104.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-22373h/seed42",
+   "file": "ds000201__9094.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-22373h/seed42",
+   "file": "ds000221__010284.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-22373h/seed42",
+   "file": "ds002785__0173.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-22373h/seed42",
+   "file": "ds002790__0011.npz",
+   "bitwise": true
+  }
+ ],
+ "created": "2026-12-02T08:18:40.634230+09:00",
+ "readyneuro-747h/seed42_gpu": {
+  "physical_gpu_index": 1,
+  "device_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "nvidia_smi_uuid": "GPU-5c3b6eec-f879-df99-1d13-3ef96b79d58b",
+  "pci_bus_id": "00000000:70:00.0"
+ },
+ "readyneuro-22373h/seed42_gpu": {
+  "physical_gpu_index": 1,
+  "device_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "nvidia_smi_uuid": "GPU-5c3b6eec-f879-df99-1d13-3ef96b79d58b",
+  "pci_bus_id": "00000000:70:00.0"
+ },
+ "all_bitwise": true,
+ "decision": "use both GPUs (0 and 1)"
+}

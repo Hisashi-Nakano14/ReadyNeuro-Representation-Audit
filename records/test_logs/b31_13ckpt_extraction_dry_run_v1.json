@@ -1,0 +1,152 @@
+{
+ "checks": [
+  [
+   "13 checkpoints in plan config",
+   true,
+   13
+  ],
+  [
+   "frozen input b31_primary_v1_final_clips.csv sha256 == probe config",
+   true,
+   ""
+  ],
+  [
+   "frozen input b31_primary_v1_final_clips_k16.csv sha256 == probe config",
+   true,
+   ""
+  ],
+  [
+   "frozen input b31_primary_v1_final_runs.csv sha256 == probe config",
+   true,
+   ""
+  ],
+  [
+   "105 primary raw tars present and read-only",
+   true,
+   ""
+  ],
+  [
+   "raw tar sha256 == freeze record (105)",
+   true,
+   []
+  ],
+  [
+   "pilot checkpoints: weights present, sha256 ok, outputs complete",
+   true,
+   ""
+  ],
+  [
+   "/data1 free space > 50 GB",
+   true,
+   2230170382336
+  ],
+  [
+   "argument parsing",
+   true,
+   ""
+  ]
+ ],
+ "checkpoints": {
+  "readyneuro-747h/seed42": {
+   "weights_present": true,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-747h/seed42",
+   "output_state": "complete",
+   "weights_sha256_ok": true
+  },
+  "readyneuro-747h/seed43": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-747h/seed43",
+   "output_state": "absent"
+  },
+  "readyneuro-1520h/seed42": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-1520h/seed42",
+   "output_state": "absent"
+  },
+  "readyneuro-1520h/seed43": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-1520h/seed43",
+   "output_state": "absent"
+  },
+  "readyneuro-2984h/seed42": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-2984h/seed42",
+   "output_state": "absent"
+  },
+  "readyneuro-2984h/seed43": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-2984h/seed43",
+   "output_state": "absent"
+  },
+  "readyneuro-5919h/seed42": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-5919h/seed42",
+   "output_state": "absent"
+  },
+  "readyneuro-5919h/seed43": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-5919h/seed43",
+   "output_state": "absent"
+  },
+  "readyneuro-11837h/seed42": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-11837h/seed42",
+   "output_state": "absent"
+  },
+  "readyneuro-11837h/seed43": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-11837h/seed43",
+   "output_state": "absent"
+  },
+  "readyneuro-22373h/seed42": {
+   "weights_present": true,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-22373h/seed42",
+   "output_state": "complete",
+   "weights_sha256_ok": true
+  },
+  "readyneuro-22373h/seed43": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-22373h/seed43",
+   "output_state": "absent"
+  },
+  "readyneuro-22373h/seed44": {
+   "weights_present": false,
+   "output_dir": "/data1/test/readyneuro/embeddings/b31_primary_v1/readyneuro-22373h/seed44",
+   "output_state": "absent"
+  }
+ },
+ "to_download": [
+  "readyneuro-747h/seed43",
+  "readyneuro-1520h/seed42",
+  "readyneuro-1520h/seed43",
+  "readyneuro-2984h/seed42",
+  "readyneuro-2984h/seed43",
+  "readyneuro-5919h/seed42",
+  "readyneuro-5919h/seed43",
+  "readyneuro-11837h/seed42",
+  "readyneuro-11837h/seed43",
+  "readyneuro-22373h/seed43",
+  "readyneuro-22373h/seed44"
+ ],
+ "to_extract": [
+  "readyneuro-747h/seed43",
+  "readyneuro-1520h/seed42",
+  "readyneuro-1520h/seed43",
+  "readyneuro-2984h/seed42",
+  "readyneuro-2984h/seed43",
+  "readyneuro-5919h/seed42",
+  "readyneuro-5919h/seed43",
+  "readyneuro-11837h/seed42",
+  "readyneuro-11837h/seed43",
+  "readyneuro-22373h/seed43",
+  "readyneuro-22373h/seed44"
+ ],
+ "random_init_outputs": {
+  "101": "absent",
+  "202": "absent",
+  "303": "absent",
+  "404": "absent",
+  "505": "absent"
+ },
+ "data1_free_bytes": 2230170382336
+}

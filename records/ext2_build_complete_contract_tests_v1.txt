@@ -1,0 +1,18 @@
+# BUILD_COMPLETE.json contract (build writer vs ext2_chain_v1.stage_build_check) — test record (synthetic only; CPU 4 threads; systemd scope MemoryMax=16G; no code changed)
+# run: 2026-12-09 12:58:36–12:58:36 JST, .venv/bin/python -m pytest -p no:cacheprovider research_tests/test_ext2_build_complete_contract_v1.py -v
+# sha256 of the files tested:
+#   1173840d0861b9f35496d135d1a959f7c54d007248b1fa20abbcb6dbb807f5df  research_tests/test_ext2_build_complete_contract_v1.py
+#   1dec8f3c12df18ad2f69be7d485e728ec85147ac4d2af3d5eb709c3229c044f2  scripts/ext2_build_affine_v1.py
+#   dd1e4e0a3c3197891876f12080d0684e16bcf1e3eb44086daf4a77c84e2bb702  scripts/ext2_chain_v1.py
+#   917a87b4e76e2e84d11c7302fa0e18582c51f1f8dd8c14f9b1b06684066249d7  artifacts/ext2_build_affine_rehearsal_v1.json
+
+research_tests/test_ext2_build_complete_contract_v1.py::test_paths_agree PASSED [ 11%]
+research_tests/test_ext2_build_complete_contract_v1.py::test_rehearsal_records_read_by_chain[1_normal] PASSED [ 22%]
+research_tests/test_ext2_build_complete_contract_v1.py::test_rehearsal_records_read_by_chain[3a_fail_once_retry_same_run] PASSED [ 33%]
+research_tests/test_ext2_build_complete_contract_v1.py::test_rehearsal_records_read_by_chain[3b_fail_once_restart] PASSED [ 44%]
+research_tests/test_ext2_build_complete_contract_v1.py::test_rehearsal_records_read_by_chain[4_fail_twice_E1] PASSED [ 55%]
+research_tests/test_ext2_build_complete_contract_v1.py::test_rehearsal_records_read_by_chain[5_kill_resume] PASSED [ 66%]
+research_tests/test_ext2_build_complete_contract_v1.py::test_real_writer_then_chain[clean] PASSED [ 77%]
+research_tests/test_ext2_build_complete_contract_v1.py::test_real_writer_then_chain[E3_E4_E1] PASSED [ 88%]
+research_tests/test_ext2_build_complete_contract_v1.py::test_chain_detects_disagreement PASSED [100%]
+============================== 9 passed in 0.11s ===============================

@@ -1,0 +1,70 @@
+{
+ "checks": [
+  [
+   "all 5 seeds present",
+   true,
+   [
+    101,
+    202,
+    303,
+    404,
+    505
+   ]
+  ],
+  [
+   "1. no seed hash equals any pretrained hash",
+   true,
+   {
+    "101": false,
+    "202": false,
+    "303": false,
+    "404": false,
+    "505": false
+   }
+  ],
+  [
+   "2. seed hashes pairwise different",
+   true,
+   {
+    "101": "35ab8bfcfd68fe082a26ad93b338ab420ffe9a4b2c861b83d5607691fefc8038",
+    "202": "654240538fe28ca56b23cc9d57254777fb0ec268c9b1daf098a55206505b9e8a",
+    "303": "57b6ca9e0aa55bf984fb405c50cf3620d030c88604e3ba465566bb69c7442fff",
+    "404": "b695d872cfe6c6c1b84d0835d1e7c1f8fbb28af94d7ed7dbfec8355c7a8e12ea",
+    "505": "3fdc14b9326ac15606a5a9f786109da9b1ccbe457ae6535f1a890352a5a5c6e5"
+   }
+  ],
+  [
+   "3. weights_loaded is false for every seed",
+   true,
+   {
+    "101": false,
+    "202": false,
+    "303": false,
+    "404": false,
+    "505": false
+   }
+  ],
+  [
+   "pretrained hashes cover 13 checkpoints and are distinct",
+   true,
+   13
+  ],
+  [
+   "4. no random-init clip vector equals the pilot 747h/seed42 vector",
+   true,
+   {
+    "compared_block_vectors": 12910,
+    "identical": 0,
+    "min_max_abs_diff": 2.8372230529785156,
+    "ok": true
+   }
+  ],
+  [
+   "5. manifest states kind=random-init and the seed for every file",
+   true,
+   1100
+  ]
+ ],
+ "passed": true,
+ "d3_probe_allowed": true
+}

@@ -1,0 +1,838 @@
+accession,withdrawn,first_seen_scale,train_subjects_747h,train_subjects_22373h,resting_state_label_present,holdout_b31_subjects,in_primary21
+ds000001,False,1520h,0,11,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000003,False,2984h,0,9,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000005,False,2984h,0,13,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000006,False,747h,1,11,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000007,False,747h,1,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000008,False,1520h,0,13,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000009,False,747h,1,19,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000011,False,5919h,0,13,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000030,False,747h,7,223,yes,5,True
+ds000051,False,5919h,0,9,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000052,False,1520h,0,11,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000053,False,747h,1,52,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000101,False,2984h,0,21,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000102,False,747h,1,22,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000105,False,1520h,0,4,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000107,False,747h,2,40,no rest-labelled run (other labels' paradigms unknown),3,False
+ds000109,False,1520h,0,25,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000110,False,747h,1,15,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000113,False,2984h,0,10,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000114,False,2984h,0,8,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000115,False,747h,5,86,no rest-labelled run (other labels' paradigms unknown),2,False
+ds000116,False,2984h,0,15,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000117,False,747h,2,11,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000119,False,747h,3,58,no rest-labelled run (other labels' paradigms unknown),5,False
+ds000120,False,747h,1,25,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000121,False,747h,1,24,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000133,False,2984h,0,23,yes,1,False
+ds000140,False,747h,3,28,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000144,False,747h,1,38,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000148,False,1520h,0,39,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000149,False,747h,1,12,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000157,False,747h,2,25,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000158,False,747h,10,179,no rest-labelled run (other labels' paradigms unknown),2,False
+ds000164,False,1520h,0,22,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000168,False,747h,2,32,no rest-labelled run (other labels' paradigms unknown),2,False
+ds000171,False,747h,2,27,no rest-labelled run (other labels' paradigms unknown),4,False
+ds000172,False,2984h,0,11,yes,0,False
+ds000200,False,2984h,0,9,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000201,False,747h,2,66,yes,9,True
+ds000203,False,747h,1,21,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000205,False,747h,1,9,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000208,False,747h,1,60,yes,1,False
+ds000210,False,747h,2,26,yes,1,False
+ds000212,False,747h,1,31,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000213,False,747h,1,24,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000214,False,1520h,0,31,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000218,False,747h,2,12,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000219,False,2984h,0,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000220,False,5919h,0,21,yes,2,False
+ds000221,False,747h,10,265,yes,8,True
+ds000223,False,1520h,0,5,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000224,False,747h,1,9,yes,1,False
+ds000228,False,747h,4,132,no rest-labelled run (other labels' paradigms unknown),5,False
+ds000229,False,1520h,0,11,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000231,False,1520h,0,8,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000232,False,11837h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000233,False,2984h,0,11,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000237,False,1520h,0,12,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000238,False,747h,1,30,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000241,False,2984h,0,10,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000243,False,747h,6,102,yes,3,False
+ds000244,False,747h,1,10,no rest-labelled run (other labels' paradigms unknown),1,False
+ds000245,False,1520h,0,40,yes,0,False
+ds000249,False,747h,1,22,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000253,False,747h,1,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000254,False,747h,1,9,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000255,False,2984h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000256,False,747h,1,21,no rest-labelled run (other labels' paradigms unknown),0,False
+ds000258,False,747h,1,71,yes,2,False
+ds001019,True,747h,3,24,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001021,False,11837h,0,1,yes,0,False
+ds001105,False,2984h,0,22,no rest-labelled run (other labels' paradigms unknown),2,False
+ds001110,False,747h,4,29,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001131,False,747h,2,43,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001132,False,11837h,0,16,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001145,False,1520h,0,19,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001167,True,2984h,0,30,no rest-labelled run (other labels' paradigms unknown),4,False
+ds001168,False,747h,1,18,yes,1,False
+ds001218,False,747h,1,27,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001226,False,747h,2,30,yes,1,False
+ds001228,False,2984h,0,18,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001229,False,2984h,0,20,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001232,False,747h,1,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001233,False,2984h,0,14,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001235,False,747h,1,11,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001241,False,2984h,0,19,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001247,False,747h,1,38,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001297,False,747h,1,27,no rest-labelled run (other labels' paradigms unknown),2,False
+ds001299,False,747h,1,14,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001302,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001306,False,747h,1,15,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001338,False,747h,1,19,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001339,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001344,False,1520h,0,13,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001345,False,5919h,0,12,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001348,True,747h,3,23,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001353,False,747h,2,27,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001354,True,1520h,0,21,yes,1,False
+ds001357,False,747h,2,12,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001371,False,747h,2,40,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001379,False,11837h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001386,False,747h,1,32,yes,2,False
+ds001399,False,2984h,0,6,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001408,False,747h,1,42,yes,0,False
+ds001415,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001417,False,1520h,0,30,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001419,False,11837h,0,1,yes,0,False
+ds001430,False,2984h,0,24,no rest-labelled run (other labels' paradigms unknown),2,False
+ds001439,False,5919h,0,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001454,False,1520h,0,20,yes,0,False
+ds001482,True,747h,2,25,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001486,False,747h,2,102,no rest-labelled run (other labels' paradigms unknown),2,False
+ds001491,False,747h,2,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001497,False,5919h,0,8,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001499,False,11837h,0,4,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001506,False,747h,1,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001510,False,2984h,0,22,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001511,False,2984h,0,10,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001517,False,2984h,0,20,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001521,False,747h,1,33,no rest-labelled run (other labels' paradigms unknown),3,False
+ds001525,False,747h,1,13,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001534,False,747h,2,36,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001545,False,747h,3,25,no rest-labelled run (other labels' paradigms unknown),2,False
+ds001551,False,2984h,0,26,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001553,False,5919h,0,2,yes,0,False
+ds001554,False,747h,1,19,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001555,False,11837h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001566,False,22373h,0,1,yes,0,False
+ds001576,False,2984h,0,29,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001583,True,747h,1,20,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001590,False,2984h,0,27,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001595,False,22373h,0,1,yes,0,False
+ds001597,False,747h,1,15,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001607,False,1520h,0,22,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001608,False,1520h,0,19,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001612,False,1520h,0,19,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001614,False,747h,1,25,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001619,True,747h,1,9,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001621,False,1520h,0,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001634,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001635,False,1520h,0,14,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001715,False,1520h,0,24,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001722,False,1520h,0,15,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001728,False,22373h,0,1,yes,0,False
+ds001734,False,747h,3,90,no rest-labelled run (other labels' paradigms unknown),2,False
+ds001740,False,747h,2,19,no rest-labelled run (other labels' paradigms unknown),2,False
+ds001745,False,2984h,0,21,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001747,False,747h,2,75,yes,1,False
+ds001748,False,747h,2,51,no rest-labelled run (other labels' paradigms unknown),3,False
+ds001761,False,22373h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001762,False,747h,1,28,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001771,False,747h,1,34,yes,0,False
+ds001775,False,1520h,0,21,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001796,False,747h,2,50,yes,0,False
+ds001814,False,1520h,0,29,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001818,False,2984h,0,40,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001832,False,747h,1,12,yes,1,False
+ds001838,False,1520h,0,42,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001839,False,11837h,0,3,yes,0,False
+ds001840,False,747h,1,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001847,False,747h,1,25,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001848,False,747h,2,45,no rest-labelled run (other labels' paradigms unknown),2,False
+ds001882,False,2984h,0,15,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001883,False,747h,2,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001894,False,747h,5,147,no rest-labelled run (other labels' paradigms unknown),6,False
+ds001907,False,2984h,0,8,yes,0,False
+ds001921,False,1520h,0,12,no rest-labelled run (other labels' paradigms unknown),2,False
+ds001923,False,5919h,0,12,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001926,False,5919h,0,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds001927,False,747h,1,20,yes,1,False
+ds001928,False,747h,1,32,yes,1,False
+ds001946,False,747h,1,13,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001966,True,747h,2,25,no rest-labelled run (other labels' paradigms unknown),0,False
+ds001978,False,5919h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002000,False,747h,1,17,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002006,False,1520h,0,20,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002011,False,747h,2,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002013,False,5919h,0,4,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002033,False,747h,2,40,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002041,False,1520h,0,18,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002076,False,1520h,0,12,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002080,False,747h,2,24,yes,1,False
+ds002105,False,747h,1,17,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002116,False,747h,1,44,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002149,False,1520h,0,17,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002153,False,2984h,0,1,yes,0,False
+ds002155,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002156,False,1520h,0,1,yes,0,False
+ds002158,False,2984h,0,16,yes,0,False
+ds002168,False,747h,1,42,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002169,False,1520h,0,23,no rest-labelled run (other labels' paradigms unknown),4,False
+ds002219,False,1520h,0,20,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002232,False,2984h,0,4,yes,0,False
+ds002236,False,747h,5,77,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002237,False,5919h,0,8,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002241,False,747h,2,28,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002242,False,747h,1,26,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002250,False,1520h,0,16,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002270,False,747h,1,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002278,False,11837h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002294,False,1520h,0,35,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002306,False,747h,1,6,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002311,False,1520h,0,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002316,False,747h,1,31,yes,0,False
+ds002320,False,747h,1,69,no rest-labelled run (other labels' paradigms unknown),4,False
+ds002322,False,747h,1,23,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002330,False,1520h,0,49,yes,1,False
+ds002336,False,2984h,0,7,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002345,False,747h,5,273,no rest-labelled run (other labels' paradigms unknown),12,False
+ds002351,True,747h,1,19,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002355,True,1520h,0,19,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002363,False,747h,1,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002366,False,747h,1,25,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002382,False,747h,2,47,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002411,False,747h,1,26,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002419,False,747h,1,39,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002422,False,2984h,0,39,yes,1,False
+ds002424,False,747h,2,65,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002425,False,5919h,0,5,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002513,False,747h,2,52,no rest-labelled run (other labels' paradigms unknown),4,False
+ds002522,False,1520h,0,41,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002543,False,747h,2,37,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002547,False,747h,1,24,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002549,False,22373h,0,1,yes,0,False
+ds002574,False,11837h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002596,False,1520h,0,14,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002603,False,747h,3,20,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002606,False,1520h,0,10,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002608,False,747h,2,31,yes,1,False
+ds002609,False,1520h,0,41,yes,1,False
+ds002614,False,747h,1,1,yes,0,False
+ds002620,False,747h,4,66,no rest-labelled run (other labels' paradigms unknown),5,False
+ds002634,False,2984h,0,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002643,False,747h,2,61,yes,2,False
+ds002647,False,1520h,0,74,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002655,False,1520h,0,27,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002672,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002674,False,22373h,0,1,yes,0,False
+ds002685,False,747h,1,11,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002687,False,2984h,0,17,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002702,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002711,False,2984h,0,11,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002715,False,747h,1,8,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002717,False,747h,2,38,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002725,False,747h,1,20,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002727,False,5919h,0,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002731,False,1520h,0,50,no rest-labelled run (other labels' paradigms unknown),4,False
+ds002732,False,747h,3,25,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002733,False,2984h,0,1,yes,0,False
+ds002734,False,22373h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002735,False,1520h,0,10,yes,0,False
+ds002737,False,11837h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002738,False,1520h,0,28,yes,4,False
+ds002741,False,747h,1,23,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002748,False,1520h,0,64,yes,3,False
+ds002749,True,747h,1,14,yes,1,False
+ds002750,False,1520h,0,3,yes,0,False
+ds002766,False,22373h,0,2,yes,0,False
+ds002770,False,747h,1,17,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002773,False,1520h,0,16,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002776,False,747h,1,20,no rest-labelled run (other labels' paradigms unknown),3,False
+ds002785,False,747h,3,177,yes,8,True
+ds002790,False,747h,8,177,yes,5,True
+ds002793,False,747h,1,23,no rest-labelled run (other labels' paradigms unknown),3,False
+ds002797,False,2984h,0,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002799,False,747h,1,22,yes,0,False
+ds002809,True,1520h,0,13,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002813,False,747h,2,28,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002814,False,1520h,0,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002835,False,2984h,0,23,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002837,False,747h,2,68,no rest-labelled run (other labels' paradigms unknown),3,False
+ds002841,False,5919h,0,23,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002842,False,747h,1,19,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002843,False,747h,2,137,yes,6,True
+ds002848,False,11837h,0,3,yes,1,False
+ds002862,True,747h,1,61,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002872,False,1520h,0,33,yes,0,False
+ds002878,False,747h,1,30,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002879,False,747h,4,24,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002886,False,747h,2,46,no rest-labelled run (other labels' paradigms unknown),2,False
+ds002894,True,1520h,0,9,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002896,False,747h,1,31,yes,0,False
+ds002898,False,747h,2,21,yes,1,False
+ds002905,False,2984h,0,15,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002938,False,747h,2,25,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002940,False,747h,1,18,yes,1,False
+ds002941,True,747h,1,21,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002979,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds002989,False,1520h,0,30,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002994,False,747h,1,47,no rest-labelled run (other labels' paradigms unknown),1,False
+ds002995,False,11837h,0,13,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003007,False,747h,1,24,yes,0,False
+ds003011,False,11837h,0,3,yes,0,False
+ds003012,False,747h,1,24,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003017,False,1520h,0,22,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003020,False,2984h,0,8,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003028,True,747h,1,19,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003037,False,747h,2,36,yes,2,False
+ds003076,False,747h,1,15,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003083,False,747h,1,18,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003085,False,747h,4,29,yes,0,False
+ds003089,False,747h,1,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003094,False,2984h,0,14,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003095,False,747h,1,33,no rest-labelled run (other labels' paradigms unknown),2,False
+ds003096,False,1520h,0,24,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003097,False,747h,20,736,no rest-labelled run (other labels' paradigms unknown),18,False
+ds003103,False,747h,1,24,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003114,False,747h,2,36,yes,2,False
+ds003126,False,747h,6,47,no rest-labelled run (other labels' paradigms unknown),5,False
+ds003136,False,747h,2,21,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003145,False,747h,4,121,no rest-labelled run (other labels' paradigms unknown),3,False
+ds003146,False,747h,2,26,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003148,False,747h,2,51,no rest-labelled run (other labels' paradigms unknown),4,False
+ds003170,False,2984h,0,14,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003171,False,2984h,0,15,yes,1,False
+ds003176,False,747h,3,27,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003192,False,5919h,0,4,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003216,False,11837h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003233,False,1520h,0,19,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003242,False,747h,4,83,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003338,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),2,False
+ds003340,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003342,False,747h,2,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003345,False,747h,4,65,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003346,False,747h,4,116,yes,5,True
+ds003354,False,747h,1,9,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003357,False,2984h,0,27,yes,1,False
+ds003358,False,747h,1,30,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003381,False,5919h,0,15,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003382,False,11837h,0,9,yes,0,False
+ds003397,False,2984h,0,10,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003401,False,747h,2,26,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003404,False,2984h,0,8,yes,1,False
+ds003424,False,747h,1,26,yes,0,False
+ds003425,False,11837h,0,9,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003430,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003433,False,1520h,0,12,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003434,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003436,False,747h,1,47,no rest-labelled run (other labels' paradigms unknown),2,False
+ds003437,False,2984h,0,10,yes,0,False
+ds003439,False,5919h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003440,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003441,False,22373h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003443,False,1520h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003444,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003452,False,1520h,0,12,yes,0,False
+ds003453,False,747h,2,32,yes,4,False
+ds003454,False,747h,1,19,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003455,False,5919h,0,1,yes,0,False
+ds003459,False,747h,1,28,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003465,False,747h,2,48,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003466,False,747h,1,18,yes,0,False
+ds003469,False,747h,4,65,yes,1,False
+ds003470,False,5919h,0,19,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003481,False,747h,2,119,yes,4,False
+ds003495,False,1520h,0,19,yes,0,False
+ds003499,False,747h,2,72,no rest-labelled run (other labels' paradigms unknown),3,False
+ds003500,False,747h,1,31,no rest-labelled run (other labels' paradigms unknown),3,False
+ds003507,False,1520h,0,20,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003511,False,747h,2,36,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003521,False,747h,1,28,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003540,False,2984h,0,26,yes,1,False
+ds003542,False,747h,1,27,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003545,False,747h,1,22,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003548,False,11837h,0,13,yes,1,False
+ds003550,False,747h,2,33,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003553,False,2984h,0,15,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003554,False,747h,1,33,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003569,False,747h,1,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003574,False,2984h,0,5,yes,0,False
+ds003592,False,747h,6,236,yes,6,True
+ds003604,False,747h,7,264,no rest-labelled run (other labels' paradigms unknown),5,False
+ds003606,False,747h,1,24,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003612,False,747h,1,40,no rest-labelled run (other labels' paradigms unknown),2,False
+ds003643,False,747h,5,87,no rest-labelled run (other labels' paradigms unknown),4,False
+ds003659,False,2984h,0,3,yes,0,False
+ds003661,False,5919h,0,5,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003669,False,747h,1,38,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003673,False,1520h,0,19,yes,0,False
+ds003684,False,747h,1,20,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003688,False,747h,2,26,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003696,False,747h,1,26,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003701,False,747h,5,82,yes,1,False
+ds003707,False,747h,1,30,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003709,False,1520h,0,43,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003715,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003717,False,747h,1,48,no rest-labelled run (other labels' paradigms unknown),2,False
+ds003720,False,747h,1,4,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003721,False,747h,3,28,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003745,False,747h,1,38,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003752,False,11837h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003763,False,1520h,0,21,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003764,False,747h,1,50,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003768,False,1520h,0,26,yes,1,False
+ds003770,False,2984h,0,6,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003772,False,1520h,0,22,no rest-labelled run (other labels' paradigms unknown),3,False
+ds003777,False,5919h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003778,False,747h,1,26,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003782,False,747h,2,33,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003787,False,747h,3,39,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003789,False,747h,1,22,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003791,False,747h,1,45,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003798,False,747h,2,95,yes,1,False
+ds003814,False,11837h,0,9,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003823,False,22373h,0,1,yes,0,False
+ds003831,False,747h,4,52,yes,2,False
+ds003834,False,2984h,0,12,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003835,False,1520h,0,22,yes,2,False
+ds003836,False,747h,2,33,no rest-labelled run (other labels' paradigms unknown),1,False
+ds003849,False,747h,1,77,yes,3,False
+ds003851,False,747h,1,31,no rest-labelled run (other labels' paradigms unknown),3,False
+ds003858,False,5919h,0,9,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003871,False,747h,2,57,yes,1,False
+ds003927,False,2984h,0,4,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003950,False,747h,2,36,no rest-labelled run (other labels' paradigms unknown),2,False
+ds003965,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003972,False,747h,1,8,no rest-labelled run (other labels' paradigms unknown),0,False
+ds003974,False,747h,1,42,yes,3,False
+ds003988,False,747h,1,45,yes,1,False
+ds003999,False,1520h,0,22,yes,0,False
+ds004006,False,747h,1,33,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004007,False,747h,1,23,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004009,False,747h,2,27,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004021,False,747h,2,26,yes,0,False
+ds004024,False,1520h,0,7,yes,1,False
+ds004042,False,2984h,0,17,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004044,False,747h,4,54,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004056,False,1520h,0,23,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004065,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004073,False,747h,1,41,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004078,False,2984h,0,9,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004081,False,1520h,0,25,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004086,False,747h,2,44,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004091,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004094,False,747h,1,28,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004097,False,1520h,0,7,yes,0,False
+ds004101,False,1520h,0,8,yes,1,False
+ds004102,False,1520h,0,22,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004103,False,1520h,0,53,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004109,False,1520h,0,24,yes,1,False
+ds004128,False,2984h,0,25,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004134,False,2984h,0,28,yes,3,False
+ds004141,False,747h,3,13,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004142,False,5919h,0,5,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004144,False,1520h,0,49,yes,3,False
+ds004158,False,1520h,0,16,yes,1,False
+ds004169,False,747h,34,983,yes,32,True
+ds004174,True,5919h,0,7,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004182,False,747h,2,45,yes,1,False
+ds004187,False,5919h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004192,False,2984h,0,3,yes,0,False
+ds004196,False,1520h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004213,False,5919h,0,5,yes,0,False
+ds004217,False,747h,2,41,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004219,False,2984h,0,8,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004226,False,747h,1,23,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004228,False,1520h,0,56,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004259,False,747h,3,50,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004261,False,747h,1,47,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004271,False,22373h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004274,False,747h,2,29,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004280,False,22373h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004283,False,2984h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004285,False,747h,1,59,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004286,False,2984h,0,17,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004299,False,747h,2,101,yes,0,False
+ds004301,False,747h,1,10,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004302,False,747h,2,60,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004312,False,1520h,0,14,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004323,False,1520h,0,29,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004327,False,747h,1,40,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004331,False,747h,1,26,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004341,False,747h,1,21,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004349,False,2984h,0,49,yes,2,False
+ds004359,False,747h,1,27,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004392,False,1520h,0,50,yes,1,False
+ds004400,False,1520h,0,19,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004407,False,747h,1,24,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004440,False,1520h,0,6,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004443,False,2984h,0,4,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004450,False,747h,1,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004455,False,747h,1,75,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004456,False,747h,1,33,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004466,False,747h,1,113,yes,1,False
+ds004467,False,1520h,0,12,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004469,False,747h,1,59,yes,0,False
+ds004478,False,11837h,0,6,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004482,False,1520h,0,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004488,False,2984h,0,24,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004489,False,1520h,0,14,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004493,False,5919h,0,12,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004496,False,747h,1,24,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004499,False,747h,4,43,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004513,False,5919h,0,18,yes,0,False
+ds004516,False,747h,2,38,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004529,False,747h,1,27,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004542,False,5919h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004544,False,5919h,0,30,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004553,False,747h,1,43,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004556,False,1520h,0,41,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004557,False,2984h,0,29,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004562,False,2984h,0,19,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004564,False,22373h,0,1,yes,1,False
+ds004589,False,747h,6,82,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004590,False,5919h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004592,False,747h,1,23,yes,0,False
+ds004594,False,2984h,0,13,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004597,False,2984h,0,24,yes,1,False
+ds004604,False,747h,1,40,no rest-labelled run (other labels' paradigms unknown),3,False
+ds004627,False,747h,1,108,yes,2,False
+ds004630,False,1520h,0,45,yes,1,False
+ds004631,False,2984h,0,31,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004636,False,747h,2,91,yes,3,False
+ds004639,False,747h,1,73,yes,2,False
+ds004647,False,747h,3,37,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004648,False,1520h,0,75,yes,3,False
+ds004656,False,747h,1,12,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004662,False,747h,1,7,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004663,False,747h,2,15,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004669,False,5919h,0,7,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004670,False,5919h,0,6,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004692,False,747h,2,23,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004693,False,747h,2,24,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004697,False,747h,4,63,yes,3,False
+ds004698,False,1520h,0,10,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004711,False,747h,3,163,no rest-labelled run (other labels' paradigms unknown),4,False
+ds004712,False,747h,2,17,yes,0,False
+ds004715,False,1520h,0,7,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004718,False,747h,1,38,yes,5,True
+ds004720,False,22373h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004725,False,747h,4,69,yes,2,False
+ds004737,False,2984h,0,15,yes,0,False
+ds004743,False,5919h,0,14,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004746,False,747h,14,311,no rest-labelled run (other labels' paradigms unknown),10,False
+ds004765,False,747h,3,58,yes,3,False
+ds004775,False,747h,2,20,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004783,False,747h,1,21,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004786,False,747h,3,36,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004787,False,11837h,0,4,yes,0,False
+ds004791,False,1520h,0,53,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004798,False,747h,1,14,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004808,False,747h,1,21,no rest-labelled run (other labels' paradigms unknown),1,False
+ds004829,False,747h,1,29,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004848,False,1520h,0,53,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004856,False,747h,15,364,yes,20,True
+ds004866,False,11837h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004873,False,747h,1,35,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004884,False,747h,7,180,yes,7,True
+ds004892,False,747h,2,26,yes,2,False
+ds004894,False,747h,2,38,no rest-labelled run (other labels' paradigms unknown),3,False
+ds004909,False,747h,2,23,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004920,False,747h,1,51,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004928,False,5919h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004934,False,747h,3,37,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004935,True,747h,3,105,yes,1,False
+ds004946,False,747h,5,78,no rest-labelled run (other labels' paradigms unknown),2,False
+ds004956,False,747h,1,14,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004957,False,11837h,0,13,no rest-labelled run (other labels' paradigms unknown),0,False
+ds004958,False,747h,2,26,yes,1,False
+ds004965,False,747h,5,114,yes,3,False
+ds004996,False,747h,1,27,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005003,False,1520h,0,37,yes,0,False
+ds005009,False,11837h,0,13,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005012,False,747h,2,46,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005016,False,747h,4,116,yes,4,False
+ds005017,False,1520h,0,34,yes,0,False
+ds005026,False,747h,3,69,yes,4,False
+ds005027,False,747h,2,67,no rest-labelled run (other labels' paradigms unknown),6,False
+ds005032,True,5919h,0,10,yes,0,False
+ds005038,False,747h,1,48,yes,2,False
+ds005040,False,747h,1,46,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005047,False,11837h,0,5,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005050,False,747h,1,36,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005069,False,22373h,0,1,yes,0,False
+ds005072,False,22373h,0,1,yes,0,False
+ds005073,False,1520h,0,23,yes,2,False
+ds005075,False,747h,1,27,yes,0,False
+ds005085,False,22373h,0,6,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005088,False,5919h,0,22,yes,2,False
+ds005115,False,22373h,0,1,yes,0,False
+ds005118,False,22373h,0,1,yes,0,False
+ds005123,False,747h,2,91,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005125,False,1520h,0,27,no rest-labelled run (other labels' paradigms unknown),2,False
+ds005126,False,747h,1,26,no rest-labelled run (other labels' paradigms unknown),2,False
+ds005127,False,1520h,0,12,yes,0,False
+ds005128,False,747h,1,37,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005134,False,22373h,0,1,yes,0,False
+ds005139,False,747h,1,18,no rest-labelled run (other labels' paradigms unknown),4,False
+ds005148,False,747h,1,13,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005165,False,11837h,0,6,yes,1,False
+ds005166,False,747h,1,34,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005191,False,5919h,0,5,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005194,False,747h,1,6,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005203,False,2984h,0,18,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005215,False,747h,1,51,no rest-labelled run (other labels' paradigms unknown),4,False
+ds005226,False,747h,1,53,yes,3,False
+ds005230,False,747h,1,37,yes,1,False
+ds005237,False,747h,5,198,yes,8,True
+ds005239,False,11837h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005256,False,747h,5,99,no rest-labelled run (other labels' paradigms unknown),2,False
+ds005267,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005270,False,747h,6,134,yes,6,True
+ds005295,False,747h,1,14,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005304,False,747h,1,32,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005329,False,747h,1,23,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005339,False,747h,3,172,yes,5,False
+ds005341,False,747h,3,41,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005345,False,1520h,0,23,yes,0,False
+ds005346,False,747h,1,27,yes,1,False
+ds005354,False,747h,1,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005355,False,2984h,0,11,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005357,False,747h,1,35,no rest-labelled run (other labels' paradigms unknown),3,False
+ds005365,False,22373h,0,1,yes,0,False
+ds005366,False,747h,4,128,no rest-labelled run (other labels' paradigms unknown),3,False
+ds005374,False,747h,2,37,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005375,False,1520h,0,46,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005381,False,747h,4,39,yes,2,False
+ds005386,False,747h,2,37,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005405,False,747h,7,82,yes,5,False
+ds005413,False,747h,1,35,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005418,False,1520h,0,34,yes,0,False
+ds005427,False,747h,1,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005449,False,747h,3,90,yes,2,False
+ds005454,False,747h,1,5,yes,0,False
+ds005455,False,1520h,0,57,no rest-labelled run (other labels' paradigms unknown),3,False
+ds005464,False,747h,1,25,yes,1,False
+ds005469,False,747h,1,36,yes,1,False
+ds005479,False,747h,1,32,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005492,False,747h,2,24,no rest-labelled run (other labels' paradigms unknown),3,False
+ds005498,False,747h,2,113,yes,4,False
+ds005503,False,1520h,0,4,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005504,False,747h,1,51,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005518,False,747h,3,42,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005525,False,5919h,0,7,yes,1,False
+ds005530,False,747h,1,15,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005531,False,5919h,0,4,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005533,False,5919h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005551,False,747h,1,38,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005559,False,747h,2,35,yes,0,False
+ds005562,False,2984h,0,18,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005573,False,1520h,0,16,yes,0,False
+ds005577,False,747h,3,56,no rest-labelled run (other labels' paradigms unknown),3,False
+ds005581,False,2984h,0,22,yes,1,False
+ds005588,False,747h,2,31,no rest-labelled run (other labels' paradigms unknown),2,False
+ds005596,False,747h,1,8,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005597,False,22373h,0,3,yes,0,False
+ds005598,False,747h,1,37,yes,2,False
+ds005600,False,747h,4,48,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005603,False,5919h,0,7,yes,1,False
+ds005604,False,1520h,0,42,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005613,False,747h,2,81,yes,6,True
+ds005623,False,747h,1,58,yes,3,False
+ds005625,False,5919h,0,1,yes,0,False
+ds005639,False,747h,1,38,no rest-labelled run (other labels' paradigms unknown),3,False
+ds005658,False,1520h,0,30,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005684,False,1520h,0,31,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005699,False,11837h,0,2,yes,0,False
+ds005704,False,747h,1,20,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005713,False,747h,3,175,yes,5,True
+ds005731,False,747h,3,94,no rest-labelled run (other labels' paradigms unknown),3,False
+ds005733,False,747h,1,27,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005747,False,747h,2,74,yes,3,False
+ds005752,False,747h,5,184,yes,3,False
+ds005754,False,747h,7,96,yes,3,False
+ds005783,False,5919h,0,13,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005795,False,747h,2,29,yes,1,False
+ds005849,False,2984h,0,12,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005850,False,747h,1,54,yes,3,False
+ds005874,False,1520h,0,41,yes,3,False
+ds005875,False,747h,1,26,yes,2,False
+ds005882,False,1520h,0,19,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005883,False,747h,1,36,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005884,False,747h,2,20,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005891,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005892,False,747h,3,44,yes,1,False
+ds005894,False,747h,1,20,no rest-labelled run (other labels' paradigms unknown),2,False
+ds005896,False,747h,5,210,yes,9,False
+ds005901,False,747h,1,92,yes,6,False
+ds005903,False,2984h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds005917,False,747h,2,51,yes,2,False
+ds005920,False,747h,1,26,no rest-labelled run (other labels' paradigms unknown),1,False
+ds005933,False,2984h,0,24,no rest-labelled run (other labels' paradigms unknown),2,False
+ds005947,False,747h,1,35,no rest-labelled run (other labels' paradigms unknown),3,False
+ds006010,False,747h,4,33,no rest-labelled run (other labels' paradigms unknown),3,False
+ds006021,False,1520h,0,23,no rest-labelled run (other labels' paradigms unknown),1,False
+ds006033,False,22373h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006039,False,747h,1,25,no rest-labelled run (other labels' paradigms unknown),2,False
+ds006040,False,1520h,0,25,no rest-labelled run (other labels' paradigms unknown),1,False
+ds006045,False,747h,5,75,yes,0,False
+ds006072,False,2984h,0,6,yes,1,False
+ds006092,False,1520h,0,47,no rest-labelled run (other labels' paradigms unknown),3,False
+ds006105,False,747h,2,61,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006110,False,747h,3,60,yes,0,False
+ds006131,False,747h,2,41,yes,0,False
+ds006148,False,747h,3,207,yes,10,True
+ds006156,False,747h,1,43,yes,1,False
+ds006179,False,5919h,0,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006185,False,747h,3,44,yes,1,False
+ds006193,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006206,False,5919h,0,4,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006209,False,2984h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006211,False,747h,1,22,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006240,False,2984h,0,42,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006266,False,5919h,0,17,no rest-labelled run (other labels' paradigms unknown),1,False
+ds006303,False,747h,1,123,yes,6,True
+ds006319,False,5919h,0,5,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006395,False,747h,2,75,yes,0,False
+ds006401,False,747h,1,11,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006472,False,747h,2,32,no rest-labelled run (other labels' paradigms unknown),1,False
+ds006483,False,2984h,0,12,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006503,True,11837h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006506,False,747h,1,23,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006512,False,1520h,0,5,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006515,False,747h,3,55,yes,2,False
+ds006550,False,5919h,0,8,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006559,False,747h,1,31,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006564,False,747h,1,35,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006566,False,1520h,0,18,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006568,False,747h,1,30,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006572,False,2984h,0,20,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006576,False,747h,3,61,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006577,False,747h,3,83,no rest-labelled run (other labels' paradigms unknown),4,False
+ds006583,False,747h,1,30,no rest-labelled run (other labels' paradigms unknown),2,False
+ds006592,False,22373h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006594,False,1520h,0,19,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006598,False,5919h,0,9,yes,1,False
+ds006601,False,2984h,0,24,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006623,False,1520h,0,23,yes,1,False
+ds006628,False,1520h,0,40,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006636,False,747h,6,148,no rest-labelled run (other labels' paradigms unknown),2,False
+ds006642,False,747h,1,30,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006644,False,1520h,0,27,yes,2,False
+ds006654,False,11837h,0,4,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006683,False,747h,1,50,yes,2,False
+ds006686,False,747h,2,50,yes,3,False
+ds006693,False,747h,2,36,yes,2,False
+ds006707,False,2984h,0,4,yes,0,False
+ds006729,False,2984h,0,20,no rest-labelled run (other labels' paradigms unknown),3,False
+ds006731,False,747h,2,33,yes,3,False
+ds006798,False,2984h,0,5,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006805,False,747h,1,22,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006815,False,747h,1,3,yes,0,False
+ds006821,False,747h,1,30,no rest-labelled run (other labels' paradigms unknown),2,False
+ds006826,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds006833,False,1520h,0,10,no rest-labelled run (other labels' paradigms unknown),2,False
+ds006844,False,747h,1,37,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006893,False,747h,1,12,yes,1,False
+ds006905,False,1520h,0,69,no rest-labelled run (other labels' paradigms unknown),2,False
+ds006926,False,1520h,0,72,no rest-labelled run (other labels' paradigms unknown),1,False
+ds006933,False,747h,1,25,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006943,False,5919h,0,2,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006944,False,11837h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006945,False,2984h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds006948,False,747h,2,63,yes,2,False
+ds006952,False,747h,2,26,yes,2,False
+ds007026,False,747h,2,44,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007036,False,5919h,0,27,yes,1,False
+ds007046,False,747h,2,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007063,False,747h,2,42,yes,2,False
+ds007070,False,747h,4,101,no rest-labelled run (other labels' paradigms unknown),2,False
+ds007082,True,11837h,0,9,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007115,False,747h,2,31,no rest-labelled run (other labels' paradigms unknown),2,False
+ds007116,False,747h,1,104,yes,4,False
+ds007126,False,747h,1,30,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007127,False,747h,2,29,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007135,False,747h,2,21,yes,0,False
+ds007156,False,2984h,0,12,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007179,False,1520h,0,41,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007181,False,747h,2,46,yes,0,False
+ds007182,False,747h,1,2,yes,0,False
+ds007185,False,747h,1,15,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007231,False,747h,1,18,yes,0,False
+ds007267,False,747h,1,26,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007272,False,2984h,0,5,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007275,False,2984h,0,25,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007283,False,747h,2,45,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007286,False,747h,8,340,yes,18,True
+ds007305,False,1520h,0,10,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007313,False,11837h,0,1,yes,0,False
+ds007318,False,747h,2,32,no rest-labelled run (other labels' paradigms unknown),2,False
+ds007328,False,11837h,0,1,yes,0,False
+ds007329,False,1520h,0,18,no rest-labelled run (other labels' paradigms unknown),2,False
+ds007335,False,747h,2,34,no rest-labelled run (other labels' paradigms unknown),4,False
+ds007342,False,1520h,0,23,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007345,False,1520h,0,47,yes,1,False
+ds007354,False,747h,1,16,yes,0,False
+ds007368,False,747h,1,25,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007369,False,2984h,0,10,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007376,False,747h,1,17,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007384,False,747h,1,13,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007386,False,1520h,0,25,yes,0,False
+ds007387,False,1520h,0,18,no rest-labelled run (other labels' paradigms unknown),2,False
+ds007388,False,747h,3,26,yes,0,False
+ds007391,False,747h,4,53,no rest-labelled run (other labels' paradigms unknown),2,False
+ds007393,False,747h,1,35,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007394,False,1520h,0,18,no rest-labelled run (other labels' paradigms unknown),2,False
+ds007396,False,11837h,0,2,yes,0,False
+ds007407,False,2984h,0,29,no rest-labelled run (other labels' paradigms unknown),2,False
+ds007408,False,1520h,0,6,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007436,False,747h,2,45,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007441,False,1520h,0,28,no rest-labelled run (other labels' paradigms unknown),2,False
+ds007442,False,1520h,0,21,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007446,False,747h,7,97,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007463,False,747h,1,8,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007468,False,747h,1,16,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007474,False,747h,5,141,no rest-labelled run (other labels' paradigms unknown),3,False
+ds007486,False,11837h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007508,False,747h,3,22,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007522,False,747h,21,778,yes,28,True
+ds007532,False,1520h,0,27,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007534,False,747h,1,27,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007575,False,1520h,0,23,no rest-labelled run (other labels' paradigms unknown),2,False
+ds007626,False,2984h,0,21,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007637,False,1520h,0,8,yes,0,False
+ds007645,False,1520h,0,21,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007661,False,2984h,0,8,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007690,False,1520h,0,33,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007694,False,747h,2,122,yes,1,False
+ds007752,False,2984h,0,29,no rest-labelled run (other labels' paradigms unknown),3,False
+ds007761,False,747h,1,14,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007792,False,5919h,0,3,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007799,False,2984h,0,1,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007806,False,747h,2,34,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007816,False,22373h,0,4,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007819,False,2984h,0,15,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007831,False,747h,2,93,no rest-labelled run (other labels' paradigms unknown),1,False
+ds007847,False,2984h,0,12,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007908,False,2984h,0,25,yes,1,False
+ds007942,False,1520h,0,21,no rest-labelled run (other labels' paradigms unknown),0,False
+ds007946,False,22373h,0,4,no rest-labelled run (other labels' paradigms unknown),0,False
+ds008022,False,747h,3,58,no rest-labelled run (other labels' paradigms unknown),2,False
+ds008055,False,22373h,0,87,yes,3,False
+ds008064,False,747h,1,22,yes,0,False
+ds008066,False,747h,3,32,no rest-labelled run (other labels' paradigms unknown),0,False
+ds008110,False,747h,1,43,yes,2,False
+ds008159,False,11837h,0,23,no rest-labelled run (other labels' paradigms unknown),0,False
+ds008162,False,747h,1,57,yes,5,True

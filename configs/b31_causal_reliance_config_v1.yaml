@@ -1,0 +1,74 @@
+# Causal-reliance v1 (instruction v2, sections E-S). Draft for freeze review; NOT frozen, NOT executable now:
+# the sex-balanced causal cohort is NO-GO (b31_causal_sex_cohort_feasibility_v1.json).
+plan_id: b31-causal-reliance-v1
+status: draft (no tag); cohort NO-GO; nothing executed on real data
+question: >-
+  how much a linear sex predictor trained on the frozen CortexMAE representation depends on the linearly
+  identifiable study/provenance component, in a cohort where study and sex are independent by design
+not_claimed: [CortexMAE causally depends on study, scanner effect, site causal effect, biological causal effect]
+targets: {primary: sex, age: not used in v1}
+cohort:
+  rule: b31_causal_sex_cohort_plan_v1.md (tiers A+ -> A -> B -> NO-GO, rank sha256(study|subject|sex|b31-causal-sex-v1))
+  decision: NO-GO
+folds:
+  tier_A_plus: {n_folds: 5, rule: "per study and sex, hash rank r -> fold r mod 5; test fold = 2F + 2M per study"}
+  tier_A: {n_folds: 5, rule: "per study and sex, 5 by hash -> folds 0..4; test fold = 1F + 1M per study"}
+  tier_B: {n_folds: 4, rule: "as tier A with 4"}
+  shared_by: [f_Y, study eraser, controls, completeness probe]
+representation: {name: mean1024_K18, checkpoints: [readyneuro-747h/seed42, readyneuro-22373h/seed42]}
+f_Y:
+  estimator: Pipeline(StandardScaler, LogisticRegression(C, l1_ratio=0.0, lbfgs, max_iter=10000, tol=1e-6, random_state=0))
+  C_grid: numpy.logspace(-4, 4, 10)
+  inner_cv: remaining outer folds (study x sex stratified by construction)
+  selection: minimum mean inner log loss; ties within 1e-12 -> smallest C
+  test_rows_never_used_for: [scaler fit, C selection]
+floor_gate: {pooled_balanced_accuracy_min: 0.60, mean_per_study_balanced_accuracy_min: 0.60,
+             fail_label: "DOWNSTREAM SEX SIGNAL FLOOR = FAIL"}
+eraser:
+  method: LEACE r(x) = x - W+ P W (x - mu)
+  fit_rows: outer training only (features centred on training only; test study labels never used)
+  covariance: Ledoit-Wolf (sklearn), float64; cross-covariance empirical
+  eigenvalue_floor: 1e-8 * largest eigenvalue
+  rank_tol: 1e-10 * largest singular value of W Sigma_XZ
+  record: [numerical rank, condition number]
+  no_pca_dimension_selection: true
+controls:
+  pseudo_study: {per_fold: 100, seed: 424242, seed_derivation: "SeedSequence([424242, fold, index])",
+                 rule: "permute study labels within sex strata of outer training rows; same LEACE", primary: true}
+  random_rank_matched: {per_fold: 100, seed: 515151, seed_derivation: "SeedSequence([515151, fold, index])",
+                        subspace: "Haar-uniform rank-r basis in the whitened training-row space (r = LEACE rank)",
+                        scale: "uncapped; matches training RMS L2 displacement of LEACE; scale>1 flagged",
+                        descriptive_variant: "scale capped at 1 (pure removal), not used in decisions"}
+estimand:
+  loss: binary cross-entropy (log loss) per test subject
+  delta_study: "Loss(f_Y(E_study(Z)), Y) - Loss(f_Y(Z), Y)"
+  excess_reliance: "delta_study - mean over 100 pseudo-study controls"
+  report: [pooled mean over subjects, unweighted mean of per-study means]
+  secondary: [balanced accuracy change, mean predicted probability of the true class change,
+              random-control-adjusted effect (delta_study - mean delta_random)]
+decision_rules:
+  sign_never_used: true
+  L_ref: ln 2
+  S0: "ln 2 - L0 (L0 = pooled OOF log loss of the original head)"
+  skill_absent: "S0 <= 0 -> LOG-LOSS SKILL = ABSENT (reported, not interpreted)"
+  material: "pooled Excess/S0 >= 0.50 AND per-study-mean Excess/S0 >= 0.50"
+  labels: {material: "material fixed-head reliance on the study component", other: "no material reliance at this sample size"}
+  random_control: "same 0.50 rule on the random-adjusted effect; disagreement -> control-dependent"
+  incomplete_removal: "material -> lower bound; no material -> inconclusive due to incomplete removal"
+  ci_used_for_decision: false
+completeness_gate:
+  features: out-of-fold erased (each subject erased by the eraser fitted without its fold; eraser not refit)
+  probe: same family as the primary decodability probe, same fold structure, C chosen on the probe training side
+  criterion: "held-out study BAcc <= 1/n_studies + 0.05 AND <= 95th percentile of permutation null"
+  permutation: {n: 100, seed: 626262, strata: "fold x sex", features_fixed: true}
+  fail_label: "REMOVAL COMPLETENESS = INCOMPLETE"
+  rejected_original_method: "probe fit on erased outer-training -> constant predictor, always chance (synthetic record)"
+  limitation: "the erasers that produced the probe-training features saw the probe-test subjects; may underestimate residual study information"
+qc: [L2 displacement, relative L2, norm before/after, Mahalanobis (Ledoit-Wolf on training), nearest-neighbour distance]
+qc_thresholds: none (descriptive, compared across study LEACE / pseudo / random distributions)
+recoverability: "secondary only: refit head on erased training, evaluate on erased test; 'recoverability after study-information erasure'"
+ci: {type: study cluster bootstrap, n: 10000, seed: 161803, descriptive_only: true,
+     excludes: [pretrained seed, eraser refit, full training pipeline]}
+compute: {cpu_threads_max: 8}
+code: {library: scripts/b31_causal_lib.py, runner_skeleton: scripts/b31_run_causal_reliance.py,
+       tests: research_tests/test_b31_causal_design.py}

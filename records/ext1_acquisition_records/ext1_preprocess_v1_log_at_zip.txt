@@ -1,0 +1,4 @@
+[ext1-preprocess] cohort 681 subjects; raw /data1/test/readyneuro/ext1/raw/openneuro.org; output /data1/test/readyneuro/ext1/build; processes 10 x 1 thread
+[ext1-preprocess] waiting for the v1 fetch to finish (FETCH_COMPLETE.json absent) 15:55:59
+[ext1-preprocess] cohort 681 subjects; raw /data1/test/readyneuro/ext1/raw/openneuro.org; output /data1/test/readyneuro/ext1/build; processes 12 x 1 thread
+[ext1-preprocess] waiting for the v1 fetch to finish (FETCH_COMPLETE.json absent) 15:57:10

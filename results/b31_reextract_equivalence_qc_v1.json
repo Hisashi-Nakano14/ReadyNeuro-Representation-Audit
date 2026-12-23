@@ -1,0 +1,100 @@
+{
+ "summary": {
+  "verdict": "RE-EXTRACTION EQUIVALENCE: PASS (bitwise)",
+  "files_compared": 216,
+  "arrays_compared": 1686,
+  "arrays_equal": 1686,
+  "arrays_differing": 0,
+  "files_missing_in_new": 0,
+  "files_extra_in_new": 0,
+  "arrays_missing": 0
+ },
+ "per_checkpoint": {
+  "readyneuro-747h/seed42": {
+   "files_compared": 108,
+   "files_missing_in_new": [],
+   "files_extra_in_new": [],
+   "arrays_compared": 843,
+   "arrays_equal": 843,
+   "arrays_missing": [],
+   "differing": [],
+   "all_bitwise": true
+  },
+  "readyneuro-22373h/seed42": {
+   "files_compared": 108,
+   "files_missing_in_new": [],
+   "files_extra_in_new": [],
+   "arrays_compared": 843,
+   "arrays_equal": 843,
+   "arrays_missing": [],
+   "differing": [],
+   "all_bitwise": true
+  }
+ },
+ "timing": {
+  "readyneuro-747h/seed42": {
+   "pilot_runtime_seconds": 3720.283695459366,
+   "pilot_started": "2026-11-27T10:17:14.506799+09:00",
+   "reextract_runtime_seconds": 540.7516076564789,
+   "reextract_started": "2026-11-30T15:51:20.624541+09:00",
+   "reextract_wall_seconds": 543.9093244075775,
+   "reextract_determinism_all_bitwise": true,
+   "environment_pilot": {
+    "python": "3.14.8",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "CUDA_VISIBLE_DEVICES": "1",
+    "torch_threads": 8,
+    "OMP_NUM_THREADS": "8",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "git_commit": "09ab6bb0209e6b74c86fca265510b3c034fe9e19"
+   },
+   "environment_reextract": {
+    "python": "3.14.8",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "CUDA_VISIBLE_DEVICES": "1",
+    "torch_threads": 8,
+    "OMP_NUM_THREADS": "8",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "git_commit": "c074b84d5f76737918dcac552882872f659f34e1"
+   }
+  },
+  "readyneuro-22373h/seed42": {
+   "pilot_runtime_seconds": 3565.953822374344,
+   "pilot_started": "2026-11-27T11:19:19.979672+09:00",
+   "reextract_runtime_seconds": 547.1653699874878,
+   "reextract_started": "2026-11-30T16:00:26.704891+09:00",
+   "reextract_wall_seconds": 550.3087153434753,
+   "reextract_determinism_all_bitwise": true,
+   "environment_pilot": {
+    "python": "3.14.8",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "CUDA_VISIBLE_DEVICES": "1",
+    "torch_threads": 8,
+    "OMP_NUM_THREADS": "8",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "git_commit": "09ab6bb0209e6b74c86fca265510b3c034fe9e19"
+   },
+   "environment_reextract": {
+    "python": "3.14.8",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "CUDA_VISIBLE_DEVICES": "1",
+    "torch_threads": 8,
+    "OMP_NUM_THREADS": "8",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "git_commit": "c074b84d5f76737918dcac552882872f659f34e1"
+   }
+  }
+ },
+ "frozen_root_read_only": "/data1/test/readyneuro/embeddings/b31_primary_v1",
+ "reextract_root": "/data1/test/readyneuro/embeddings/b31_reextract_qc_v1",
+ "criterion": "bitwise equality (dtype, shape, bytes) of every array in clips/*.npz and qa_tokens/*.npy",
+ "created": "2026-11-30T16:11:01.849185+09:00"
+}

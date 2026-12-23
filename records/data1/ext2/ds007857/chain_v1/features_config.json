@@ -1,0 +1,9 @@
+{
+ "features_dir": "/data1/test/readyneuro/ext2/ds007857/chain_v1/features",
+ "cohort_ids": "/data1/test/readyneuro/ext2/ds007857/chain_v1/select/eligible_keys.txt",
+ "A_sel": "/data1/test/readyneuro/ext2/ds007857/chain_v1/select/A",
+ "A_shards": "/data1/test/readyneuro/ext2/ds007857/build_affine/affine/shards/train/MNI152NLin2009cAsym_affine",
+ "build_root": "/data1/test/readyneuro/ext2/ds007857/build_affine",
+ "ext1_sel": "/data1/test/readyneuro/ext2/ds007857/chain_v1/select/R",
+ "ext1_shards": "/data1/test/readyneuro/ext2/ds007857/build_rigid/rigid_regress/shards/train/native"
+}

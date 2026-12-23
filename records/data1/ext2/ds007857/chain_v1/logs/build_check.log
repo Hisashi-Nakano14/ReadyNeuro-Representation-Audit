@@ -1,0 +1,2 @@
+=== 2026-12-13T08:06:21+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_ds007857_chain_v1.py _stage build_check --config /data1/test/readyneuro/ext2/ds007857/chain_v1/ds_chain_config.json
+[build_check] R {'E1': 3, 'E3': 0, 'E4': 0}; A {'E1': 3, 'E3': 0, 'E4': 0}; problems []

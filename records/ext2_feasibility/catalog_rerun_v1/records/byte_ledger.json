@@ -1,0 +1,11 @@
+{
+ "total_bytes": 126968210,
+ "by_kind": {
+  "graphql": 2054604,
+  "s3_list": 123360934,
+  "participants": 331859,
+  "description": 62418,
+  "sidecar": 370032,
+  "description_used": 788363
+ }
+}

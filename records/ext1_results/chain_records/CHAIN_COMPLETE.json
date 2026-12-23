@@ -1,0 +1,10 @@
+{
+ "finished": "2026-12-08T08:48:02+09:00",
+ "labels": {
+  "H1": "H1 NOT CONFIRMED",
+  "H2": "H2 CONFIRMED",
+  "ASYMMETRY": "ASYMMETRY NOT CONFIRMED"
+ },
+ "results": "/home/test/CortexMAE-ReadyNeuro/artifacts/ext1_results/ext1_results_v1.json",
+ "status_file": "/data1/test/readyneuro/ext1/CHAIN_STATUS.json"
+}

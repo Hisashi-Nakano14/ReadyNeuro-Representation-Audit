@@ -1,0 +1,30 @@
+{
+ "started": "2026-12-08T16:29:50+09:00",
+ "run_id": "ecd670b39877458fa6df1f2f9d517bfe",
+ "status": "complete",
+ "this_launch_started": "2026-12-08T16:29:50+09:00",
+ "launches": [
+  {
+   "started": "2026-12-08T16:29:50+09:00",
+   "run_id": "ecd670b39877458fa6df1f2f9d517bfe",
+   "pid": 2885404
+  }
+ ],
+ "scope_unit": "ext2-build-affine-20261208T162950085",
+ "scope_record": "/data1/test/readyneuro/ext2/build_affine_v1/scopes/ext2-build-affine-20261208T162950085.json",
+ "updated": "2026-12-11T15:39:32+09:00",
+ "n_cohort": 648,
+ "done": 648,
+ "failed": 0,
+ "failed_E1": 0,
+ "running": [],
+ "remaining": 0,
+ "canary": {
+  "state": "passed",
+  "checked": "9/9",
+  "mismatch": [],
+  "canary_E1": []
+ },
+ "free_gb": 517.6,
+ "completed": "2026-12-11T15:39:32+09:00"
+}

@@ -1,0 +1,1229 @@
+{
+ "created": "2026-12-08T16:14:52+09:00",
+ "synthetic_only": true,
+ "guard_flag_used": false,
+ "scratch": "/data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1",
+ "gpu_processes_before": "2732014, /usr/libexec/gnome-remote-desktop-daemon, 558 MiB",
+ "setup": {
+  "synthetic_raw_rc": 0,
+  "standin_build_rc": {
+   "standin_ext1/noise_floor/dsSYN01__01": 0,
+   "standin_ext1/noise_floor/dsSYN02__01": 0,
+   "standin_ext1/noise_floor/dsSYN03__01": 0,
+   "pilot_ref/affine/dsSYN01__01": 0,
+   "pilot_ref/affine/dsSYN02__01": 0,
+   "pilot_ref_perturbed/affine/dsSYN02__01": 0
+  },
+  "seconds": 106.8,
+  "perturbed_ref_differs": true
+ },
+ "cases": {
+  "1_normal": {
+   "ok": true,
+   "checks": {
+    "rc": 0,
+    "complete": true,
+    "done": 3,
+    "canary": {
+     "state": "passed",
+     "checked": "2/2",
+     "mismatch": [],
+     "canary_E1": []
+    },
+    "canary_json": true,
+    "canary_file_sha_equal": {
+     "dsSYN01__01": true,
+     "dsSYN02__01": true
+    },
+    "scratch_existed_during_build": {
+     "dsSYN01__01": 800319356,
+     "dsSYN02__01": 802934817,
+     "dsSYN03__01": 805685886
+    },
+    "scratch_left": [],
+    "transforms": {
+     "dsSYN01__01": [
+      "epi2t1_00.lta",
+      "epi2t1_00.mat",
+      "mni_to_mean_run-00_ras.txt",
+      "mni_to_t1_ras.txt",
+      "run-00.json",
+      "t1_to_mni.json",
+      "t1_to_mni.lta",
+      "t1_to_mni.mat"
+     ],
+     "dsSYN02__01": [
+      "epi2t1_00.lta",
+      "epi2t1_00.mat",
+      "mni_to_mean_run-00_ras.txt",
+      "mni_to_t1_ras.txt",
+      "run-00.json",
+      "t1_to_mni.json",
+      "t1_to_mni.lta",
+      "t1_to_mni.mat"
+     ],
+     "dsSYN03__01": [
+      "epi2t1_00.lta",
+      "epi2t1_00.mat",
+      "mni_to_mean_run-00_ras.txt",
+      "mni_to_t1_ras.txt",
+      "run-00.json",
+      "t1_to_mni.json",
+      "t1_to_mni.lta",
+      "t1_to_mni.mat"
+     ]
+    },
+    "qc_fields": {
+     "dsSYN01__01": [
+      "attempt",
+      "build",
+      "created",
+      "flags",
+      "geometry",
+      "key",
+      "notes",
+      "plan",
+      "shard",
+      "transforms"
+     ],
+     "dsSYN02__01": [
+      "attempt",
+      "build",
+      "created",
+      "flags",
+      "geometry",
+      "key",
+      "notes",
+      "plan",
+      "shard",
+      "transforms"
+     ],
+     "dsSYN03__01": [
+      "attempt",
+      "build",
+      "created",
+      "flags",
+      "geometry",
+      "key",
+      "notes",
+      "plan",
+      "shard",
+      "transforms"
+     ]
+    },
+    "qc_geometry_example": {
+     "key": "dsSYN03__01",
+     "created": "2026-12-08T16:18:21+09:00",
+     "det_T1_to_template": 1.093751961440349,
+     "singular_values_T1_to_template": [
+      1.129106768583096,
+      1.048738479370595,
+      0.9236695589498977
+     ],
+     "det_from_lta": 1.093752,
+     "lta_type": 1,
+     "V_out_mm3": 883792.0,
+     "V_native_mm3": 807408.8175001144,
+     "volume_ratio_minus_1": 0.0007779620682346611,
+     "runs": {
+      "00": {
+       "otsu_tau": 142.81951822796043,
+       "n_signal": 123672,
+       "n_brain_func": 110520,
+       "dice": 0.9384778301564528,
+       "coverage": 1.0,
+       "in_shard": true
+      }
+     },
+     "ok": true
+    },
+    "qc_n_patches": {
+     "dsSYN01__01": 328,
+     "dsSYN02__01": 387,
+     "dsSYN03__01": 461
+    },
+    "qc_runs_in_shard": {
+     "dsSYN01__01": {
+      "00": true
+     },
+     "dsSYN02__01": {
+      "00": true
+     },
+     "dsSYN03__01": {
+      "00": true
+     }
+    },
+    "qc_build_seconds_and_rss": {
+     "dsSYN01__01": [
+      45.1,
+      1.611
+     ],
+     "dsSYN02__01": [
+      45.9,
+      1.61
+     ],
+     "dsSYN03__01": [
+      47.0,
+      1.611
+     ]
+    },
+    "det_error_vs_fake": {
+     "dsSYN01__01": 3.85596512497699e-08,
+     "dsSYN02__01": 3.85596512497699e-08,
+     "dsSYN03__01": 3.85596512497699e-08
+    },
+    "singular_value_error_vs_fake": {
+     "dsSYN01__01": 4.433240996526422e-08,
+     "dsSYN02__01": 4.433240996526422e-08,
+     "dsSYN03__01": 4.433240996526422e-08
+    },
+    "start_checks": [
+     [
+      "tag ext2-processing-plan-v1",
+      true,
+      ""
+     ],
+     [
+      "tag ext2-builder-patch-v1",
+      true,
+      ""
+     ],
+     [
+      "changed builder at the tagged commit",
+      true,
+      "30808f39c433790f678a596236b33842b9c1fbf5"
+     ],
+     [
+      "kernel sha256 (new)",
+      true,
+      "efbb9a325f16"
+     ],
+     [
+      "kernel sha256 (orig)",
+      true,
+      "fe16ba0f33ea"
+     ],
+     [
+      "cohort list sha256 == recorded",
+      true,
+      "cb76d5db26bc"
+     ],
+     [
+      "cohort has 3 unique subjects",
+      true,
+      "3"
+     ],
+     [
+      "raw of the 3 present",
+      true,
+      ""
+     ],
+     [
+      "ext1 shards of the 3 present (schema reference)",
+      true,
+      ""
+     ],
+     [
+      "canary: 2 subjects, all in the cohort",
+      true,
+      "dsSYN01__01,dsSYN02__01"
+     ],
+     [
+      "pilot v2 affine shards of the canary present",
+      true,
+      ""
+     ],
+     [
+      "/data1 free >= 1 GB (first launch)",
+      true,
+      "1106 GB"
+     ],
+     [
+      "python /data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python",
+      true,
+      ""
+     ],
+     [
+      "python /home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+      true,
+      ""
+     ],
+     [
+      "no ext2-build-affine scope running",
+      true,
+      ""
+     ],
+     [
+      "build env (threads, device, tools) == ext1 subject_env()",
+      false,
+      "{\"PATH\": [\"/data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/fake_bin:/usr/local/bin:/usr/bin:/bin\", \"/data1/test/readyneuro/tools/ext1/bin:/usr/local/bin:/usr/bin:/bin\"]}"
+     ],
+     [
+      "no BUILD_ABORTED.json (rename it to resume after a stop)",
+      true,
+      ""
+     ]
+    ],
+    "scope_record": [
+     {
+      "command": [
+       "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+       "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_build_affine_v1.py",
+       "_run",
+       "--config",
+       "/data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/1_normal/build_config.json"
+      ],
+      "return_code": 0,
+      "seconds": 104.6,
+      "ended": "2026-12-08T16:18:24+09:00",
+      "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-build-affine-20261208T161639965.scope",
+      "memory.peak": "3616325632",
+      "memory.max": "25769803776",
+      "memory.swap.max": "0",
+      "memory.events": {
+       "low": 0,
+       "high": 0,
+       "max": 0,
+       "oom": 0,
+       "oom_kill": 0,
+       "oom_group_kill": 0
+      }
+     }
+    ],
+    "seconds": 104.9
+   },
+   "summary": {
+    "status": "complete",
+    "done": 3,
+    "failed": 0,
+    "failed_E1": 0,
+    "remaining": 0,
+    "canary": {
+     "state": "passed",
+     "checked": "2/2",
+     "mismatch": [],
+     "canary_E1": []
+    },
+    "complete": {
+     "completed": "2026-12-08T16:18:24+09:00",
+     "run_id": "5aa5dd013f2a4c2ba0e9d5145c7209d4",
+     "n_cohort": 3,
+     "done": 3,
+     "failed_E1": 0,
+     "failed_list": [],
+     "canary": {
+      "state": "passed",
+      "checked": "2/2",
+      "mismatch": [],
+      "canary_E1": []
+     },
+     "qc_flags": {
+      "E3_det_out_of_range": [],
+      "E4_volume_mismatch": []
+     },
+     "note": "E2 and E5 are counted at the select stage (notes 4); E3 / E4 here are QC flags of done subjects"
+    },
+    "aborted": null,
+    "attempts": {
+     "dsSYN01__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ],
+     "dsSYN02__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ],
+     "dsSYN03__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ]
+    },
+    "scratch_left": [],
+    "done_marks": [
+     "dsSYN01__01",
+     "dsSYN02__01",
+     "dsSYN03__01"
+    ]
+   }
+  },
+  "2_canary_mismatch": {
+   "ok": true,
+   "rc": 2,
+   "summary": {
+    "status": "aborted",
+    "done": 1,
+    "failed": 0,
+    "failed_E1": 0,
+    "remaining": 2,
+    "canary": {
+     "state": "failed",
+     "checked": "1/2",
+     "mismatch": [
+      "dsSYN02__01"
+     ],
+     "canary_E1": []
+    },
+    "complete": null,
+    "aborted": {
+     "aborted": "2026-12-08T16:19:16+09:00",
+     "run_id": "4be90db402f74e0b9867bd2301e0f609",
+     "reason": "canary mismatch: dsSYN02__01 is not bitwise equal to its pilot v2 affine shard",
+     "done": 1,
+     "failed_E1": [],
+     "failed_pending_retry": [],
+     "canary": {
+      "state": "failed",
+      "checked": "1/2",
+      "mismatch": [
+       "dsSYN02__01"
+      ],
+      "canary_E1": []
+     },
+     "free_gb": 1105.9
+    },
+    "attempts": {
+     "dsSYN02__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ]
+    },
+    "scratch_left": [],
+    "done_marks": [
+     "dsSYN02__01"
+    ]
+   },
+   "builds_started": [
+    [
+     "2026-12-08T16:18:25+09:00",
+     "dsSYN02__01: attempt 1 start"
+    ]
+   ],
+   "relaunch_rc": 2,
+   "relaunch_output": "[ext2-build] refusing: /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/2_canary_mismatch/BUILD_ABORTED.json exists (the build stopped; see its reason). Rename it to resume after the cause is dealt with.\n",
+   "seconds": 52.4
+  },
+  "3a_fail_once_retry_same_run": {
+   "ok": true,
+   "rc": 0,
+   "summary": {
+    "status": "complete",
+    "done": 2,
+    "failed": 0,
+    "failed_E1": 0,
+    "remaining": 0,
+    "canary": {
+     "state": "passed",
+     "checked": "1/1",
+     "mismatch": [],
+     "canary_E1": []
+    },
+    "complete": {
+     "completed": "2026-12-08T16:20:58+09:00",
+     "run_id": "375ec63010f74ed08dd9a6e79cb50759",
+     "n_cohort": 2,
+     "done": 2,
+     "failed_E1": 0,
+     "failed_list": [],
+     "canary": {
+      "state": "passed",
+      "checked": "1/1",
+      "mismatch": [],
+      "canary_E1": []
+     },
+     "qc_flags": {
+      "E3_det_out_of_range": [],
+      "E4_volume_mismatch": []
+     },
+     "note": "E2 and E5 are counted at the select stage (notes 4); E3 / E4 here are QC flags of done subjects"
+    },
+    "aborted": null,
+    "attempts": {
+     "dsSYN01__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ],
+     "dsSYN03__01": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build"
+      },
+      {
+       "n": 2,
+       "result": "ok",
+       "step": null
+      }
+     ]
+    },
+    "scratch_left": [],
+    "done_marks": [
+     "dsSYN01__01",
+     "dsSYN03__01"
+    ]
+   },
+   "first_attempt": {
+    "n": 1,
+    "started": "2026-12-08T16:19:17+09:00",
+    "result": "failed",
+    "run_id": "375ec63010f74ed08dd9a6e79cb50759",
+    "ended": "2026-12-08T16:20:05+09:00",
+    "seconds": 47.7,
+    "step_seconds": {
+     "build": 47.7
+    },
+    "step": "build",
+    "error": "2026-12-08 16:20:04,893 INFO readyneuro.builder.driver: dsSYN03__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight] | 2026-12-08 16:20:04,893 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed | RESULT {\"status\": \"failed (shipped=1, failed=rehearsal fault injected after the build)\", \"seconds\": 47.3}",
+    "scratch_deleted": [
+     "/data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3a_fail_once_retry/affine/hold/dsSYN03__01",
+     "/data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3a_fail_once_retry/affine/work/dsSYN03__01/scratch"
+    ],
+    "moved_aside": [
+     "/data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3a_fail_once_retry/affine/shards/train/MNI152NLin2009cAsym_affine/dsSYN03__01.tar",
+     "/data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3a_fail_once_retry/affine/shards/train/MNI152NLin2009cAsym_affine/dsSYN03__01.tar.done",
+     "/data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3a_fail_once_retry/affine/transforms/dsSYN03__01"
+    ]
+   },
+   "incomplete_dirs": [
+    "dsSYN03__01.20261208T162005147"
+   ],
+   "seconds": 101.2
+  },
+  "3b_fail_once_restart": {
+   "ok": true,
+   "run1_rc": 2,
+   "run1": {
+    "status": "aborted",
+    "done": 1,
+    "failed": 1,
+    "failed_E1": 0,
+    "remaining": 1,
+    "canary": {
+     "state": "passed",
+     "checked": "1/1",
+     "mismatch": [],
+     "canary_E1": []
+    },
+    "complete": null,
+    "aborted": {
+     "aborted": "2026-12-08T16:21:49+09:00",
+     "run_id": "87a473fc6a774b42abb71ade3c4b44a2",
+     "reason": "failed subjects reached 1 (limit 1): ['dsSYN03__01']",
+     "done": 1,
+     "failed_E1": [],
+     "failed_pending_retry": [
+      "dsSYN03__01"
+     ],
+     "canary": {
+      "state": "passed",
+      "checked": "1/1",
+      "mismatch": [],
+      "canary_E1": []
+     },
+     "free_gb": 1105.7
+    },
+    "attempts": {
+     "dsSYN01__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ],
+     "dsSYN03__01": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build"
+      }
+     ]
+    },
+    "scratch_left": [],
+    "done_marks": [
+     "dsSYN01__01"
+    ]
+   },
+   "run2_rc": 0,
+   "run2": {
+    "status": "complete",
+    "done": 2,
+    "failed": 0,
+    "failed_E1": 0,
+    "remaining": 0,
+    "canary": {
+     "state": "passed",
+     "checked": "1/1",
+     "mismatch": [],
+     "canary_E1": []
+    },
+    "complete": {
+     "completed": "2026-12-08T16:22:43+09:00",
+     "run_id": "e7b142d8456a492cb5150ca7f8d5d60c",
+     "n_cohort": 2,
+     "done": 2,
+     "failed_E1": 0,
+     "failed_list": [],
+     "canary": {
+      "state": "passed",
+      "checked": "1/1",
+      "mismatch": [],
+      "canary_E1": []
+     },
+     "qc_flags": {
+      "E3_det_out_of_range": [],
+      "E4_volume_mismatch": []
+     },
+     "note": "E2 and E5 are counted at the select stage (notes 4); E3 / E4 here are QC flags of done subjects"
+    },
+    "aborted": null,
+    "attempts": {
+     "dsSYN01__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ],
+     "dsSYN03__01": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build"
+      },
+      {
+       "n": 2,
+       "result": "ok",
+       "step": null
+      }
+     ]
+    },
+    "scratch_left": [],
+    "done_marks": [
+     "dsSYN01__01",
+     "dsSYN03__01"
+    ]
+   },
+   "seconds": 105.1
+  },
+  "4_fail_twice_E1": {
+   "ok": true,
+   "rc": 0,
+   "summary": {
+    "status": "complete",
+    "done": 0,
+    "failed": 1,
+    "failed_E1": 1,
+    "remaining": 0,
+    "canary": {
+     "state": "passed",
+     "checked": "0/0",
+     "mismatch": [],
+     "canary_E1": []
+    },
+    "complete": {
+     "completed": "2026-12-08T16:22:43+09:00",
+     "run_id": "716d70b999e04fbc88800e67eb5e388d",
+     "n_cohort": 1,
+     "done": 0,
+     "failed_E1": 1,
+     "failed_list": [
+      {
+       "key": "dsSYN03__01",
+       "attempts": [
+        {
+         "n": 1,
+         "result": "failed",
+         "step": "build",
+         "error": "rehearsal fault injected before the build"
+        },
+        {
+         "n": 2,
+         "result": "failed",
+         "step": "build",
+         "error": "rehearsal fault injected before the build"
+        }
+       ]
+      }
+     ],
+     "canary": {
+      "state": "passed",
+      "checked": "0/0",
+      "mismatch": [],
+      "canary_E1": []
+     },
+     "qc_flags": {
+      "E3_det_out_of_range": [],
+      "E4_volume_mismatch": []
+     },
+     "note": "E2 and E5 are counted at the select stage (notes 4); E3 / E4 here are QC flags of done subjects"
+    },
+    "aborted": null,
+    "attempts": {
+     "dsSYN03__01": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build"
+      },
+      {
+       "n": 2,
+       "result": "failed",
+       "step": "build"
+      }
+     ]
+    },
+    "scratch_left": [],
+    "done_marks": []
+   },
+   "restart_rc": 0,
+   "attempts_after_restart": {
+    "dsSYN03__01": [
+     {
+      "n": 1,
+      "result": "failed",
+      "step": "build"
+     },
+     {
+      "n": 2,
+      "result": "failed",
+      "step": "build"
+     }
+    ]
+   },
+   "seconds": 0.7
+  },
+  "5_kill_resume": {
+   "ok": true,
+   "kill": {
+    "killpg": "ok",
+    "scope_kill_rc": 0,
+    "scope_after": "inactive"
+   },
+   "after_kill": {
+    "status": "running",
+    "done": 2,
+    "failed": 0,
+    "failed_E1": 0,
+    "remaining": 1,
+    "canary": {
+     "state": "passed",
+     "checked": "2/2",
+     "mismatch": [],
+     "canary_E1": []
+    },
+    "complete": null,
+    "aborted": null,
+    "attempts": {
+     "dsSYN01__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ],
+     "dsSYN02__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ],
+     "dsSYN03__01": [
+      {
+       "n": 1,
+       "result": "running",
+       "step": null
+      }
+     ]
+    },
+    "scratch_left": [
+     "work/dsSYN03__01/scratch"
+    ],
+    "done_marks": [
+     "dsSYN01__01",
+     "dsSYN02__01"
+    ]
+   },
+   "done_before_kill": [
+    "dsSYN01__01",
+    "dsSYN02__01"
+   ],
+   "resume_rc": 0,
+   "after_resume": {
+    "status": "complete",
+    "done": 3,
+    "failed": 0,
+    "failed_E1": 0,
+    "remaining": 0,
+    "canary": {
+     "state": "passed",
+     "checked": "2/2",
+     "mismatch": [],
+     "canary_E1": []
+    },
+    "complete": {
+     "completed": "2026-12-08T16:24:37+09:00",
+     "run_id": "c66f672eae4849adb68930bb88cb7ecf",
+     "n_cohort": 3,
+     "done": 3,
+     "failed_E1": 0,
+     "failed_list": [],
+     "canary": {
+      "state": "passed",
+      "checked": "2/2",
+      "mismatch": [],
+      "canary_E1": []
+     },
+     "qc_flags": {
+      "E3_det_out_of_range": [],
+      "E4_volume_mismatch": []
+     },
+     "note": "E2 and E5 are counted at the select stage (notes 4); E3 / E4 here are QC flags of done subjects"
+    },
+    "aborted": null,
+    "attempts": {
+     "dsSYN01__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ],
+     "dsSYN02__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ],
+     "dsSYN03__01": [
+      {
+       "n": 1,
+       "result": "interrupted",
+       "step": null
+      },
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ]
+    },
+    "scratch_left": [],
+    "done_marks": [
+     "dsSYN01__01",
+     "dsSYN02__01",
+     "dsSYN03__01"
+    ]
+   },
+   "attempt_results": {
+    "dsSYN01__01": [
+     "ok"
+    ],
+    "dsSYN02__01": [
+     "ok"
+    ],
+    "dsSYN03__01": [
+     "interrupted",
+     "ok"
+    ]
+   },
+   "shards_bitwise_equal_to_case1": {
+    "dsSYN01__01": true,
+    "dsSYN02__01": true,
+    "dsSYN03__01": true
+   },
+   "seconds": 113.9
+  },
+  "6_free_space": {
+   "ok": true,
+   "rc": 2,
+   "summary": {
+    "status": "aborted",
+    "done": 1,
+    "failed": 0,
+    "failed_E1": 0,
+    "remaining": 2,
+    "canary": {
+     "state": "passed",
+     "checked": "1/1",
+     "mismatch": [],
+     "canary_E1": []
+    },
+    "complete": null,
+    "aborted": {
+     "aborted": "2026-12-08T16:25:29+09:00",
+     "run_id": "a393ae4768734a938317e43c4a62123b",
+     "reason": "/data1 free 50.0 GB < 100 GB",
+     "done": 1,
+     "failed_E1": [],
+     "failed_pending_retry": [],
+     "canary": {
+      "state": "passed",
+      "checked": "1/1",
+      "mismatch": [],
+      "canary_E1": []
+     },
+     "free_gb": 1105.5
+    },
+    "attempts": {
+     "dsSYN01__01": [
+      {
+       "n": 1,
+       "result": "ok",
+       "step": null
+      }
+     ]
+    },
+    "scratch_left": [],
+    "done_marks": [
+     "dsSYN01__01"
+    ]
+   },
+   "builds_started": [
+    [
+     "2026-12-08T16:24:38+09:00",
+     "dsSYN01__01: attempt 1 start"
+    ]
+   ],
+   "seconds": 51.2
+  },
+  "7_fail_limit": {
+   "ok": true,
+   "rc": 2,
+   "summary": {
+    "status": "aborted",
+    "done": 0,
+    "failed": 2,
+    "failed_E1": 1,
+    "remaining": 1,
+    "canary": {
+     "state": "passed",
+     "checked": "0/0",
+     "mismatch": [],
+     "canary_E1": []
+    },
+    "complete": null,
+    "aborted": {
+     "aborted": "2026-12-08T16:25:29+09:00",
+     "run_id": "02c830c72437481e95390143f62ee80f",
+     "reason": "failed subjects reached 2 (limit 2): ['dsSYN02__01', 'dsSYN03__01']",
+     "done": 0,
+     "failed_E1": [
+      "dsSYN02__01"
+     ],
+     "failed_pending_retry": [
+      "dsSYN03__01"
+     ],
+     "canary": {
+      "state": "passed",
+      "checked": "0/0",
+      "mismatch": [],
+      "canary_E1": []
+     },
+     "free_gb": 1105.5
+    },
+    "attempts": {
+     "dsSYN02__01": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build"
+      },
+      {
+       "n": 2,
+       "result": "failed",
+       "step": "build"
+      }
+     ],
+     "dsSYN03__01": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build"
+      }
+     ]
+    },
+    "scratch_left": [],
+    "done_marks": []
+   },
+   "seconds": 0.4
+  }
+ },
+ "whole_run": {
+  "label_value_hits_in_case_outputs": [],
+  "logs_mentioning_cuda": [],
+  "gpu_processes_after": "2732014, /usr/libexec/gnome-remote-desktop-daemon, 558 MiB",
+  "case_ok": {
+   "1": true,
+   "2": true,
+   "3a": true,
+   "3b": true,
+   "4": true,
+   "5": true,
+   "6": true,
+   "7": true
+  }
+ },
+ "all_ok": true,
+ "seconds_total": 637.0,
+ "log": [
+  "2026-12-08T16:16:39+09:00 set-up {'synthetic_raw_rc': 0, 'standin_build_rc': {'standin_ext1/noise_floor/dsSYN01__01': 0, 'standin_ext1/noise_floor/dsSYN02__01': 0, 'standin_ext1/noise_floor/dsSYN03__01': 0, 'pilot_ref/affine/dsSYN01__01': 0, 'pilot_ref/affine/dsSYN02__01': 0, 'pilot_ref_perturbed/affine/dsSYN02__01': 0}, 'seconds': 106.8, 'perturbed_ref_differs': True}",
+  "2026-12-08T16:18:24+09:00 case 1 ok=True rc=0 complete done=3 canary=passed scratch_left=[]",
+  "2026-12-08T16:19:17+09:00 case 2 ok=True rc=2 reason=canary mismatch: dsSYN02__01 is not bitwise equal to its pilot v2 affine shard",
+  "2026-12-08T16:20:58+09:00 case 3a ok=True attempts=[{'n': 1, 'result': 'failed', 'step': 'build'}, {'n': 2, 'result': 'ok', 'step': None}]",
+  "2026-12-08T16:22:43+09:00 case 3b ok=True run1 aborted run2 complete attempts=[{'n': 1, 'result': 'failed', 'step': 'build'}, {'n': 2, 'result': 'ok', 'step': None}]",
+  "2026-12-08T16:22:44+09:00 case 4 ok=True E1=1 attempts=[{'n': 1, 'result': 'failed', 'step': 'build'}, {'n': 2, 'result': 'failed', 'step': 'build'}]",
+  "2026-12-08T16:24:38+09:00 case 5 ok=True done_before=['dsSYN01__01', 'dsSYN02__01'] resume=complete attempts={'dsSYN01__01': ['ok'], 'dsSYN02__01': ['ok'], 'dsSYN03__01': ['interrupted', 'ok']}",
+  "2026-12-08T16:25:29+09:00 case 6 ok=True reason=/data1 free 50.0 GB < 100 GB",
+  "2026-12-08T16:25:29+09:00 case 7 ok=True reason=failed subjects reached 2 (limit 2): ['dsSYN02__01', 'dsSYN03__01']"
+ ],
+ "log_tails": {
+  "cases/1_normal/logs/build_affine_v1.log": [
+   "2026-12-08T16:16:40+09:00 run 5aa5dd013f2a4c2ba0e9d5145c7209d4: 3 to build (0 done or E1), 2 in parallel; first: ['dsSYN02__01', 'dsSYN01__01', 'dsSYN03__01']",
+   "2026-12-08T16:16:40+09:00 dsSYN02__01: attempt 1 start",
+   "2026-12-08T16:16:40+09:00 dsSYN01__01: attempt 1 start",
+   "2026-12-08T16:17:31+09:00 dsSYN01__01: attempt 1 ok; canary bitwise=True",
+   "2026-12-08T16:17:31+09:00 dsSYN03__01: attempt 1 start",
+   "2026-12-08T16:17:32+09:00 dsSYN02__01: attempt 1 ok; canary bitwise=True",
+   "2026-12-08T16:18:24+09:00 dsSYN03__01: attempt 1 ok",
+   "2026-12-08T16:18:24+09:00 COMPLETE: 3 done, 0 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/1_normal/BUILD_COMPLETE.json"
+  ],
+  "cases/2_canary_mismatch/logs/build_affine_v1.log": [
+   "2026-12-08T16:18:25+09:00 run 4be90db402f74e0b9867bd2301e0f609: 3 to build (0 done or E1), 1 in parallel; first: ['dsSYN02__01', 'dsSYN01__01', 'dsSYN03__01']",
+   "2026-12-08T16:18:25+09:00 dsSYN02__01: attempt 1 start",
+   "2026-12-08T16:19:16+09:00 STOP condition: canary mismatch: dsSYN02__01 is not bitwise equal to its pilot v2 affine shard; no new build is started",
+   "2026-12-08T16:19:16+09:00 dsSYN02__01: attempt 1 ok; canary bitwise=False",
+   "2026-12-08T16:19:16+09:00 ABORTED: canary mismatch: dsSYN02__01 is not bitwise equal to its pilot v2 affine shard"
+  ],
+  "cases/3a_fail_once_retry/logs/build_affine_v1.log": [
+   "2026-12-08T16:19:17+09:00 run 375ec63010f74ed08dd9a6e79cb50759: 2 to build (0 done or E1), 2 in parallel; first: ['dsSYN01__01', 'dsSYN03__01']",
+   "2026-12-08T16:19:17+09:00 dsSYN01__01: attempt 1 start",
+   "2026-12-08T16:19:17+09:00 dsSYN03__01: attempt 1 start",
+   "2026-12-08T16:20:05+09:00 dsSYN03__01: attempt 1 failed at build: 2026-12-08 16:20:04,893 INFO readyneuro.builder.driver: dsSYN03__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight] | 2026-12-08 16:20:04,893 INFO readyneuro.builder.driver: openneuro: 1 shippe",
+   "2026-12-08T16:20:05+09:00 dsSYN03__01: attempt 2 start",
+   "2026-12-08T16:20:08+09:00 dsSYN01__01: attempt 1 ok; canary bitwise=True",
+   "2026-12-08T16:20:58+09:00 dsSYN03__01: attempt 2 ok",
+   "2026-12-08T16:20:58+09:00 COMPLETE: 2 done, 0 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3a_fail_once_retry/BUILD_COMPLETE.json"
+  ],
+  "cases/3b_fail_once_restart/logs/build_affine_v1.log": [
+   "2026-12-08T16:20:58+09:00 run 87a473fc6a774b42abb71ade3c4b44a2: 2 to build (0 done or E1), 1 in parallel; first: ['dsSYN01__01', 'dsSYN03__01']",
+   "2026-12-08T16:20:58+09:00 dsSYN01__01: attempt 1 start",
+   "2026-12-08T16:21:49+09:00 dsSYN01__01: attempt 1 ok; canary bitwise=True",
+   "2026-12-08T16:21:49+09:00 dsSYN03__01: attempt 1 start",
+   "2026-12-08T16:21:49+09:00 dsSYN03__01: attempt 1 failed at build: rehearsal fault injected before the build",
+   "2026-12-08T16:21:49+09:00 STOP condition: failed subjects reached 1 (limit 1): ['dsSYN03__01']; no new build is started",
+   "2026-12-08T16:21:49+09:00 ABORTED: failed subjects reached 1 (limit 1): ['dsSYN03__01']",
+   "2026-12-08T16:21:50+09:00 run e7b142d8456a492cb5150ca7f8d5d60c: 1 to build (1 done or E1), 1 in parallel; first: ['dsSYN03__01']",
+   "2026-12-08T16:21:50+09:00 dsSYN03__01: attempt 2 start",
+   "2026-12-08T16:22:43+09:00 dsSYN03__01: attempt 2 ok",
+   "2026-12-08T16:22:43+09:00 COMPLETE: 2 done, 0 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3b_fail_once_restart/BUILD_COMPLETE.json"
+  ],
+  "cases/4_fail_twice/logs/build_affine_v1.log": [
+   "2026-12-08T16:22:43+09:00 run 716d70b999e04fbc88800e67eb5e388d: 1 to build (0 done or E1), 2 in parallel; first: ['dsSYN03__01']",
+   "2026-12-08T16:22:43+09:00 dsSYN03__01: attempt 1 start",
+   "2026-12-08T16:22:43+09:00 dsSYN03__01: attempt 1 failed at build: rehearsal fault injected before the build",
+   "2026-12-08T16:22:43+09:00 dsSYN03__01: attempt 2 start",
+   "2026-12-08T16:22:43+09:00 dsSYN03__01: attempt 2 failed at build: rehearsal fault injected before the build",
+   "2026-12-08T16:22:43+09:00 COMPLETE: 0 done, 1 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/4_fail_twice/BUILD_COMPLETE.json",
+   "2026-12-08T16:22:44+09:00 run e9c62c579d5a49e7beefd1a5c2ffd9c7: 0 to build (1 done or E1), 2 in parallel; first: []",
+   "2026-12-08T16:22:44+09:00 COMPLETE: 0 done, 1 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/4_fail_twice/BUILD_COMPLETE.json"
+  ],
+  "cases/5_kill_resume/logs/build_affine_v1.log": [
+   "2026-12-08T16:22:44+09:00 run 7e50b11a6ec14929aa8ccd6fd4d0e65b: 3 to build (0 done or E1), 2 in parallel; first: ['dsSYN02__01', 'dsSYN01__01', 'dsSYN03__01']",
+   "2026-12-08T16:22:44+09:00 dsSYN02__01: attempt 1 start",
+   "2026-12-08T16:22:44+09:00 dsSYN01__01: attempt 1 start",
+   "2026-12-08T16:23:35+09:00 dsSYN01__01: attempt 1 ok; canary bitwise=True",
+   "2026-12-08T16:23:35+09:00 dsSYN03__01: attempt 1 start",
+   "2026-12-08T16:23:36+09:00 dsSYN02__01: attempt 1 ok; canary bitwise=True",
+   "2026-12-08T16:23:44+09:00 run c66f672eae4849adb68930bb88cb7ecf: 1 to build (2 done or E1), 2 in parallel; first: ['dsSYN03__01']",
+   "2026-12-08T16:23:44+09:00 dsSYN03__01: attempt 1 start",
+   "2026-12-08T16:24:37+09:00 dsSYN03__01: attempt 1 ok",
+   "2026-12-08T16:24:37+09:00 COMPLETE: 3 done, 0 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/5_kill_resume/BUILD_COMPLETE.json"
+  ],
+  "cases/6_free_space/logs/build_affine_v1.log": [
+   "2026-12-08T16:24:38+09:00 run a393ae4768734a938317e43c4a62123b: 3 to build (0 done or E1), 1 in parallel; first: ['dsSYN01__01', 'dsSYN02__01', 'dsSYN03__01']",
+   "2026-12-08T16:24:38+09:00 dsSYN01__01: attempt 1 start",
+   "2026-12-08T16:25:29+09:00 dsSYN01__01: attempt 1 ok; canary bitwise=True",
+   "2026-12-08T16:25:29+09:00 STOP condition: /data1 free 50.0 GB < 100 GB; no new build is started",
+   "2026-12-08T16:25:29+09:00 ABORTED: /data1 free 50.0 GB < 100 GB"
+  ],
+  "cases/7_fail_limit/logs/build_affine_v1.log": [
+   "2026-12-08T16:25:29+09:00 run 02c830c72437481e95390143f62ee80f: 2 to build (0 done or E1), 1 in parallel; first: ['dsSYN02__01', 'dsSYN03__01']",
+   "2026-12-08T16:25:29+09:00 dsSYN02__01: attempt 1 start",
+   "2026-12-08T16:25:29+09:00 dsSYN02__01: attempt 1 failed at build: rehearsal fault injected before the build",
+   "2026-12-08T16:25:29+09:00 dsSYN02__01: attempt 2 start",
+   "2026-12-08T16:25:29+09:00 dsSYN02__01: attempt 2 failed at build: rehearsal fault injected before the build",
+   "2026-12-08T16:25:29+09:00 dsSYN03__01: attempt 1 start",
+   "2026-12-08T16:25:29+09:00 dsSYN03__01: attempt 1 failed at build: rehearsal fault injected before the build",
+   "2026-12-08T16:25:29+09:00 STOP condition: failed subjects reached 2 (limit 2): ['dsSYN02__01', 'dsSYN03__01']; no new build is started",
+   "2026-12-08T16:25:29+09:00 ABORTED: failed subjects reached 2 (limit 2): ['dsSYN02__01', 'dsSYN03__01']"
+  ],
+  "logs/case1.log": [
+   "[ext2-build] start: run 5aa5dd013f2a4c2ba0e9d5145c7209d4; scope ext2-build-affine-20261208T161639965 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/1_normal",
+   "[ext2-build] run 5aa5dd013f2a4c2ba0e9d5145c7209d4: 3 to build (0 done or E1), 2 in parallel; first: ['dsSYN02__01', 'dsSYN01__01', 'dsSYN03__01']",
+   "[ext2-build] dsSYN02__01: attempt 1 start",
+   "[ext2-build] dsSYN01__01: attempt 1 start",
+   "[ext2-build] dsSYN01__01: attempt 1 ok; canary bitwise=True",
+   "[ext2-build] dsSYN03__01: attempt 1 start",
+   "[ext2-build] dsSYN02__01: attempt 1 ok; canary bitwise=True",
+   "[ext2-build] dsSYN03__01: attempt 1 ok",
+   "[ext2-build] COMPLETE: 3 done, 0 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/1_normal/BUILD_COMPLETE.json",
+   "[ext2-build] COMPLETE -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/1_normal/BUILD_COMPLETE.json"
+  ],
+  "logs/case2.log": [
+   "[ext2-build] start: run 4be90db402f74e0b9867bd2301e0f609; scope ext2-build-affine-20261208T161824880 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/2_canary_mismatch",
+   "[ext2-build] run 4be90db402f74e0b9867bd2301e0f609: 3 to build (0 done or E1), 1 in parallel; first: ['dsSYN02__01', 'dsSYN01__01', 'dsSYN03__01']",
+   "[ext2-build] dsSYN02__01: attempt 1 start",
+   "[ext2-build] STOP condition: canary mismatch: dsSYN02__01 is not bitwise equal to its pilot v2 affine shard; no new build is started",
+   "[ext2-build] dsSYN02__01: attempt 1 ok; canary bitwise=False",
+   "[ext2-build] ABORTED: canary mismatch: dsSYN02__01 is not bitwise equal to its pilot v2 affine shard",
+   "[ext2-build] STOPPED -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/2_canary_mismatch/BUILD_ABORTED.json"
+  ],
+  "logs/case2_relaunch.log": [
+   "[ext2-build] refusing: /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/2_canary_mismatch/BUILD_ABORTED.json exists (the build stopped; see its reason). Rename it to resume after the cause is dealt with."
+  ],
+  "logs/case3a.log": [
+   "[ext2-build] start: run 375ec63010f74ed08dd9a6e79cb50759; scope ext2-build-affine-20261208T161917285 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3a_fail_once_retry",
+   "[ext2-build] run 375ec63010f74ed08dd9a6e79cb50759: 2 to build (0 done or E1), 2 in parallel; first: ['dsSYN01__01', 'dsSYN03__01']",
+   "[ext2-build] dsSYN01__01: attempt 1 start",
+   "[ext2-build] dsSYN03__01: attempt 1 start",
+   "[ext2-build] dsSYN03__01: attempt 1 failed at build: 2026-12-08 16:20:04,893 INFO readyneuro.builder.driver: dsSYN03__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight] | 2026-12-08 16:20:04,893 INFO readyneuro.builder.driver: openneuro: 1 shippe",
+   "[ext2-build] dsSYN03__01: attempt 2 start",
+   "[ext2-build] dsSYN01__01: attempt 1 ok; canary bitwise=True",
+   "[ext2-build] dsSYN03__01: attempt 2 ok",
+   "[ext2-build] COMPLETE: 2 done, 0 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3a_fail_once_retry/BUILD_COMPLETE.json",
+   "[ext2-build] COMPLETE -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3a_fail_once_retry/BUILD_COMPLETE.json"
+  ],
+  "logs/case3b_run1.log": [
+   "[ext2-build] start: run 87a473fc6a774b42abb71ade3c4b44a2; scope ext2-build-affine-20261208T162058530 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3b_fail_once_restart",
+   "[ext2-build] run 87a473fc6a774b42abb71ade3c4b44a2: 2 to build (0 done or E1), 1 in parallel; first: ['dsSYN01__01', 'dsSYN03__01']",
+   "[ext2-build] dsSYN01__01: attempt 1 start",
+   "[ext2-build] dsSYN01__01: attempt 1 ok; canary bitwise=True",
+   "[ext2-build] dsSYN03__01: attempt 1 start",
+   "[ext2-build] dsSYN03__01: attempt 1 failed at build: rehearsal fault injected before the build",
+   "[ext2-build] STOP condition: failed subjects reached 1 (limit 1): ['dsSYN03__01']; no new build is started",
+   "[ext2-build] ABORTED: failed subjects reached 1 (limit 1): ['dsSYN03__01']",
+   "[ext2-build] STOPPED -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3b_fail_once_restart/BUILD_ABORTED.json"
+  ],
+  "logs/case3b_run2.log": [
+   "[ext2-build] start: run e7b142d8456a492cb5150ca7f8d5d60c; scope ext2-build-affine-20261208T162149949 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3b_fail_once_restart",
+   "[ext2-build] run e7b142d8456a492cb5150ca7f8d5d60c: 1 to build (1 done or E1), 1 in parallel; first: ['dsSYN03__01']",
+   "[ext2-build] dsSYN03__01: attempt 2 start",
+   "[ext2-build] dsSYN03__01: attempt 2 ok",
+   "[ext2-build] COMPLETE: 2 done, 0 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3b_fail_once_restart/BUILD_COMPLETE.json",
+   "[ext2-build] COMPLETE -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/3b_fail_once_restart/BUILD_COMPLETE.json"
+  ],
+  "logs/case4.log": [
+   "[ext2-build] start: run 716d70b999e04fbc88800e67eb5e388d; scope ext2-build-affine-20261208T162243631 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/4_fail_twice",
+   "[ext2-build] run 716d70b999e04fbc88800e67eb5e388d: 1 to build (0 done or E1), 2 in parallel; first: ['dsSYN03__01']",
+   "[ext2-build] dsSYN03__01: attempt 1 start",
+   "[ext2-build] dsSYN03__01: attempt 1 failed at build: rehearsal fault injected before the build",
+   "[ext2-build] dsSYN03__01: attempt 2 start",
+   "[ext2-build] dsSYN03__01: attempt 2 failed at build: rehearsal fault injected before the build",
+   "[ext2-build] COMPLETE: 0 done, 1 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/4_fail_twice/BUILD_COMPLETE.json",
+   "[ext2-build] COMPLETE -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/4_fail_twice/BUILD_COMPLETE.json"
+  ],
+  "logs/case4_restart.log": [
+   "[ext2-build] start: run e9c62c579d5a49e7beefd1a5c2ffd9c7; scope ext2-build-affine-20261208T162243996 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/4_fail_twice",
+   "[ext2-build] run e9c62c579d5a49e7beefd1a5c2ffd9c7: 0 to build (1 done or E1), 2 in parallel; first: []",
+   "[ext2-build] COMPLETE: 0 done, 1 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/4_fail_twice/BUILD_COMPLETE.json",
+   "[ext2-build] COMPLETE -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/4_fail_twice/BUILD_COMPLETE.json"
+  ],
+  "logs/case5_run1.log": [
+   "[ext2-build] start: run 7e50b11a6ec14929aa8ccd6fd4d0e65b; scope ext2-build-affine-20261208T162244365 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/5_kill_resume",
+   "[ext2-build] run 7e50b11a6ec14929aa8ccd6fd4d0e65b: 3 to build (0 done or E1), 2 in parallel; first: ['dsSYN02__01', 'dsSYN01__01', 'dsSYN03__01']",
+   "[ext2-build] dsSYN02__01: attempt 1 start",
+   "[ext2-build] dsSYN01__01: attempt 1 start",
+   "[ext2-build] dsSYN01__01: attempt 1 ok; canary bitwise=True",
+   "[ext2-build] dsSYN03__01: attempt 1 start",
+   "[ext2-build] dsSYN02__01: attempt 1 ok; canary bitwise=True"
+  ],
+  "logs/case5_run2.log": [
+   "[ext2-build] start: run c66f672eae4849adb68930bb88cb7ecf; scope ext2-build-affine-20261208T162344396 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/5_kill_resume",
+   "[ext2-build] run c66f672eae4849adb68930bb88cb7ecf: 1 to build (2 done or E1), 2 in parallel; first: ['dsSYN03__01']",
+   "[ext2-build] dsSYN03__01: attempt 1 start",
+   "[ext2-build] dsSYN03__01: attempt 1 ok",
+   "[ext2-build] COMPLETE: 3 done, 0 E1 -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/5_kill_resume/BUILD_COMPLETE.json",
+   "[ext2-build] COMPLETE -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/5_kill_resume/BUILD_COMPLETE.json"
+  ],
+  "logs/case6.log": [
+   "[ext2-build] start: run a393ae4768734a938317e43c4a62123b; scope ext2-build-affine-20261208T162438293 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/6_free_space",
+   "[ext2-build] run a393ae4768734a938317e43c4a62123b: 3 to build (0 done or E1), 1 in parallel; first: ['dsSYN01__01', 'dsSYN02__01', 'dsSYN03__01']",
+   "[ext2-build] dsSYN01__01: attempt 1 start",
+   "[ext2-build] dsSYN01__01: attempt 1 ok; canary bitwise=True",
+   "[ext2-build] STOP condition: /data1 free 50.0 GB < 100 GB; no new build is started",
+   "[ext2-build] ABORTED: /data1 free 50.0 GB < 100 GB",
+   "[ext2-build] STOPPED -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/6_free_space/BUILD_ABORTED.json"
+  ],
+  "logs/case7.log": [
+   "[ext2-build] start: run 02c830c72437481e95390143f62ee80f; scope ext2-build-affine-20261208T162529542 (MemoryMax 24 GiB, no swap); root /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/7_fail_limit",
+   "[ext2-build] run 02c830c72437481e95390143f62ee80f: 2 to build (0 done or E1), 1 in parallel; first: ['dsSYN02__01', 'dsSYN03__01']",
+   "[ext2-build] dsSYN02__01: attempt 1 start",
+   "[ext2-build] dsSYN02__01: attempt 1 failed at build: rehearsal fault injected before the build",
+   "[ext2-build] dsSYN02__01: attempt 2 start",
+   "[ext2-build] dsSYN02__01: attempt 2 failed at build: rehearsal fault injected before the build",
+   "[ext2-build] dsSYN03__01: attempt 1 start",
+   "[ext2-build] dsSYN03__01: attempt 1 failed at build: rehearsal fault injected before the build",
+   "[ext2-build] STOP condition: failed subjects reached 2 (limit 2): ['dsSYN02__01', 'dsSYN03__01']; no new build is started",
+   "[ext2-build] ABORTED: failed subjects reached 2 (limit 2): ['dsSYN02__01', 'dsSYN03__01']",
+   "[ext2-build] STOPPED -> /data1/test/readyneuro/ext2/scratch/build_affine_rehearsal_v1/cases/7_fail_limit/BUILD_ABORTED.json"
+  ],
+  "logs/standin_pilot_ref_affine_dsSYN01__01.log": [
+   "2026-12-08 16:15:50,625 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 16:16:33,397 INFO readyneuro.builder.finalize: dsSYN01__01/MNI152NLin2009cAsym_affine: func gm=39219 brain=72521 -> ship",
+   "2026-12-08 16:16:34,987 INFO readyneuro.builder.driver: dsSYN01__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 16:16:34,988 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 45.4}"
+  ],
+  "logs/standin_pilot_ref_affine_dsSYN02__01.log": [
+   "2026-12-08 16:15:52,599 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 16:16:36,176 INFO readyneuro.builder.finalize: dsSYN02__01/MNI152NLin2009cAsym_affine: func gm=48499 brain=90151 -> ship",
+   "2026-12-08 16:16:38,039 INFO readyneuro.builder.driver: dsSYN02__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 16:16:38,040 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 46.4}"
+  ],
+  "logs/standin_pilot_ref_perturbed_affine_dsSYN02__01.log": [
+   "2026-12-08 16:15:52,599 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 16:16:36,127 INFO readyneuro.builder.finalize: dsSYN02__01/MNI152NLin2009cAsym_affine: func gm=48499 brain=90151 -> ship",
+   "2026-12-08 16:16:38,101 INFO readyneuro.builder.driver: dsSYN02__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 16:16:38,101 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 46.5}"
+  ],
+  "logs/standin_standin_ext1_noise_floor_dsSYN01__01.log": [
+   "2026-12-08 16:15:04,555 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 16:15:47,265 INFO readyneuro.builder.finalize: dsSYN01__01/native: func gm=35882 brain=66326 -> ship",
+   "2026-12-08 16:15:48,582 INFO readyneuro.builder.driver: dsSYN01__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 16:15:48,583 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 45.0}"
+  ],
+  "logs/standin_standin_ext1_noise_floor_dsSYN02__01.log": [
+   "2026-12-08 16:15:04,554 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 16:15:47,991 INFO readyneuro.builder.finalize: dsSYN02__01/native: func gm=44307 brain=82419 -> ship",
+   "2026-12-08 16:15:49,797 INFO readyneuro.builder.driver: dsSYN02__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 16:15:49,798 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 46.2}"
+  ],
+  "logs/standin_standin_ext1_noise_floor_dsSYN03__01.log": [
+   "2026-12-08 16:15:04,556 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 16:15:48,798 INFO readyneuro.builder.finalize: dsSYN03__01/native: func gm=54034 brain=100919 -> ship",
+   "2026-12-08 16:15:50,853 INFO readyneuro.builder.driver: dsSYN03__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 16:15:50,854 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 47.3}"
+  ]
+ }
+}

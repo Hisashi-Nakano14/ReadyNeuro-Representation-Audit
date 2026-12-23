@@ -1,0 +1,4 @@
+=== 2026-12-09T11:28:27+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage A_select --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[select] 9/9 59s peak_rss=3.91GiB shards_released=8
+[select] page cache released for 9 of 9 shards streamed
+[select_A] included 9; E2 0, E5 0; union E1-E5 0; time selection differs 0

@@ -1,0 +1,2 @@
+=== 2026-12-09T11:38:30+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage B_prepare --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[B_prepare] fetch: 2686 files, 61.7 GB, 299 subjects, verified 2026-12-09T11:21:16+0900; subjects ['ds007857__mindo356', 'ds007857__mindm428'] ([150, 151] of 299)

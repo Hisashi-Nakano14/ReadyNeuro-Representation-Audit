@@ -1,0 +1,456 @@
+{
+ "targets": {
+  "ds000221": "Siemens",
+  "ds002785": "Philips",
+  "ds002790": "Philips",
+  "ds002843": "Siemens",
+  "ds003346": "Philips",
+  "ds004169": "Siemens",
+  "ds004856": "Philips",
+  "ds004884": "Siemens",
+  "ds005237": "Siemens",
+  "ds005270": "Siemens",
+  "ds005613": "Siemens",
+  "ds005713": "Philips",
+  "ds006148": "Siemens",
+  "ds007286": "Siemens",
+  "ds007522": "Siemens",
+  "ds008162": "Siemens"
+ },
+ "per_feature_set": {
+  "readyneuro-747h/seed42": {
+   "balanced_accuracy": 0.6799999999999999,
+   "accuracy": 0.65,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.76
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.6
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.11688311688311688,
+   "null_mean": 0.48844181818181814,
+   "reading": "not shown at this sample size"
+  },
+  "readyneuro-747h/seed43": {
+   "balanced_accuracy": 0.6890909090909091,
+   "accuracy": 0.6625,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.76
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.6181818181818182
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.0959040959040959,
+   "null_mean": 0.4877945454545454,
+   "reading": "not shown at this sample size"
+  },
+  "readyneuro-1520h/seed42": {
+   "balanced_accuracy": 0.8709090909090909,
+   "accuracy": 0.8375,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.96
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.7818181818181819
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.002997002997002997,
+   "null_mean": 0.49204181818181814,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "readyneuro-1520h/seed43": {
+   "balanced_accuracy": 0.7872727272727273,
+   "accuracy": 0.7375,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.92
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.6545454545454545
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.016983016983016984,
+   "null_mean": 0.4910945454545455,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "readyneuro-2984h/seed42": {
+   "balanced_accuracy": 0.8145454545454546,
+   "accuracy": 0.775,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.92
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.7090909090909091
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.013986013986013986,
+   "null_mean": 0.4896672727272727,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "readyneuro-2984h/seed43": {
+   "balanced_accuracy": 0.8890909090909092,
+   "accuracy": 0.8625,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.96
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.8181818181818182
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.001998001998001998,
+   "null_mean": 0.4883963636363637,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "readyneuro-5919h/seed42": {
+   "balanced_accuracy": 0.7981818181818181,
+   "accuracy": 0.7375,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.96
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.6363636363636364
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.017982017982017984,
+   "null_mean": 0.49111636363636363,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "readyneuro-5919h/seed43": {
+   "balanced_accuracy": 0.8636363636363636,
+   "accuracy": 0.8125,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 1.0
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.7272727272727273
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.002997002997002997,
+   "null_mean": 0.4907072727272727,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "readyneuro-11837h/seed42": {
+   "balanced_accuracy": 0.8436363636363636,
+   "accuracy": 0.8,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.96
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.7272727272727273
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.004995004995004995,
+   "null_mean": 0.49034727272727274,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "readyneuro-11837h/seed43": {
+   "balanced_accuracy": 0.8981818181818182,
+   "accuracy": 0.875,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.96
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.8363636363636363
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.001998001998001998,
+   "null_mean": 0.49172,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "readyneuro-22373h/seed42": {
+   "balanced_accuracy": 0.8981818181818182,
+   "accuracy": 0.875,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.96
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.8363636363636363
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.001998001998001998,
+   "null_mean": 0.49222909090909095,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "readyneuro-22373h/seed43": {
+   "balanced_accuracy": 0.9090909090909092,
+   "accuracy": 0.875,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 1.0
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.8181818181818182
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.001998001998001998,
+   "null_mean": 0.4899927272727273,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "readyneuro-22373h/seed44": {
+   "balanced_accuracy": 0.8436363636363636,
+   "accuracy": 0.8,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.96
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.7272727272727273
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.004995004995004995,
+   "null_mean": 0.49264363636363634,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "random_init/seed101": {
+   "balanced_accuracy": 0.8163636363636364,
+   "accuracy": 0.7625,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.96
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.6727272727272727
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.017982017982017984,
+   "null_mean": 0.5015490909090909,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "random_init/seed202": {
+   "balanced_accuracy": 0.7945454545454546,
+   "accuracy": 0.7625,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.88
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.7090909090909091
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.025974025974025976,
+   "null_mean": 0.5025927272727273,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "random_init/seed303": {
+   "balanced_accuracy": 0.7636363636363637,
+   "accuracy": 0.75,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.8
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.7272727272727273
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.04595404595404595,
+   "null_mean": 0.4996927272727273,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "random_init/seed404": {
+   "balanced_accuracy": 0.8345454545454545,
+   "accuracy": 0.7875,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.96
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.7090909090909091
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.013986013986013986,
+   "null_mean": 0.49954363636363636,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "random_init/seed505": {
+   "balanced_accuracy": 0.7945454545454546,
+   "accuracy": 0.7625,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.88
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.7090909090909091
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.023976023976023976,
+   "null_mean": 0.5019872727272727,
+   "reading": "manufacturer decodable in unseen studies"
+  },
+  "D2": {
+   "balanced_accuracy": 0.5345454545454545,
+   "accuracy": 0.525,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.56
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.509090909090909
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.42657342657342656,
+   "null_mean": 0.4970927272727273,
+   "reading": "not shown at this sample size"
+  },
+  "Q1_absolute": {
+   "balanced_accuracy": 0.45454545454545453,
+   "accuracy": 0.475,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.4
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.509090909090909
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.6493506493506493,
+   "null_mean": 0.4944181818181818,
+   "reading": "not shown at this sample size"
+  },
+  "Q1_normalized": {
+   "balanced_accuracy": 0.4363636363636364,
+   "accuracy": 0.45,
+   "recall_by_manufacturer": {
+    "Philips": {
+     "n": 25,
+     "recall": 0.4
+    },
+    "Siemens": {
+     "n": 55,
+     "recall": 0.4727272727272727
+    }
+   },
+   "n_studies": 16,
+   "n_classes": 2,
+   "n_subjects": 80,
+   "p_permutation": 0.7262737262737263,
+   "null_mean": 0.49733272727272726,
+   "reading": "not shown at this sample size"
+  }
+ },
+ "seed": 31004,
+ "n_permutations": 1000,
+ "count_pretrained": 11,
+ "count_random_init": 5,
+ "scale_seed_mean_balanced_accuracy": {
+  "747": 0.6845454545454546,
+  "1520": 0.8290909090909091,
+  "2984": 0.8518181818181818,
+  "5919": 0.8309090909090908,
+  "11837": 0.8709090909090909,
+  "22373": 0.8836363636363637
+ },
+ "random_init_mean_balanced_accuracy": 0.8007272727272727,
+ "multiplicity": "no correction (descriptive)"
+}

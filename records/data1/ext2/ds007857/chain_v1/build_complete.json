@@ -1,0 +1,154 @@
+{
+ "completed": "2026-12-13T08:06:21+09:00",
+ "run_id": "68fec0aa0ad9401ba686c362294b7216",
+ "n_subjects": 299,
+ "levels": {
+  "R": {
+   "done": 296,
+   "failed_E1": 3,
+   "failed_list": [
+    {
+     "key": "ds007857__mindb232",
+     "attempts": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 03:46:14,389 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 722.4}"
+      },
+      {
+       "n": 2,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 03:46:14,389 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 722.4} | 2026-12-13 03:58:16,044 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 721.2}"
+      }
+     ]
+    },
+    {
+     "key": "ds007857__mindo107",
+     "attempts": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 07:54:54,992 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 620.6}"
+      },
+      {
+       "n": 2,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 07:54:54,992 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 620.6} | 2026-12-13 08:05:12,149 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 616.7}"
+      }
+     ]
+    },
+    {
+     "key": "ds007857__mindo418",
+     "attempts": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 01:14:20,778 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 734.5}"
+      },
+      {
+       "n": 2,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 01:14:20,778 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 734.5} | 2026-12-13 01:26:34,210 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 732.9}"
+      }
+     ]
+    }
+   ],
+   "qc_flags": null
+  },
+  "A": {
+   "done": 296,
+   "failed_E1": 3,
+   "failed_list": [
+    {
+     "key": "ds007857__mindb232",
+     "attempts": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 03:46:35,915 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 724.7}"
+      },
+      {
+       "n": 2,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 03:46:35,915 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 724.7} | 2026-12-13 03:58:39,306 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 722.9}"
+      }
+     ]
+    },
+    {
+     "key": "ds007857__mindo107",
+     "attempts": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 07:56:01,145 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 621.4}"
+      },
+      {
+       "n": 2,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 07:56:01,145 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 621.4} | 2026-12-13 08:06:21,412 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 619.9}"
+      }
+     ]
+    },
+    {
+     "key": "ds007857__mindo418",
+     "attempts": [
+      {
+       "n": 1,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 01:15:16,627 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 733.0}"
+      },
+      {
+       "n": 2,
+       "result": "failed",
+       "step": "build",
+       "error": "2026-12-13 01:15:16,627 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 733.0} | 2026-12-13 01:27:33,010 INFO readyneuro.builder.driver: openneuro: 0 shipped, 1 failed | RESULT {\"status\": \"failed (shipped=0, failed=1)\", \"seconds\": 735.9}"
+      }
+     ]
+    }
+   ],
+   "qc_flags": {
+    "E3_det_out_of_range": [],
+    "E4_volume_mismatch": []
+   }
+  }
+ },
+ "first_check": {
+  "R": {
+   "first_finished": [
+    "ds007857__mindo144",
+    "ds007857__mindo142",
+    "ds007857__mindo139",
+    "ds007857__mindo141",
+    "ds007857__mindo129",
+    "ds007857__mindo132",
+    "ds007857__mindo133",
+    "ds007857__mindo149"
+   ],
+   "hits": []
+  },
+  "A": {
+   "first_finished": [
+    "ds007857__mindo139",
+    "ds007857__mindo142",
+    "ds007857__mindo144",
+    "ds007857__mindo141",
+    "ds007857__mindo132",
+    "ds007857__mindo129",
+    "ds007857__mindo133",
+    "ds007857__mindo149"
+   ],
+   "hits": []
+  }
+ }
+}

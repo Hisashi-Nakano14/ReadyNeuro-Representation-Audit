@@ -1,0 +1,48 @@
+spec_id: b31-posthoc-q1-v1
+status: post hoc
+created: "2026-12-01"
+source_instruction: CC_instruction_b31_posthoc_q1_run_q5_prep_v1.md (section A)
+draft_kept_unchanged: artifacts/b31_posthoc_spatial_baseline_spec_draft_v1.md
+freeze_tag: b31-posthoc-q1-freeze-v1
+runs: once, after the freeze tag
+code: scripts/b31_posthoc_q1_v1.py
+tests: research_tests/test_b31_posthoc_q1.py
+input:
+  subjects: 105 primary (frozen cohort order study, subject)
+  clips: frozen K=18 (artifacts/b31_primary_v1_final_clips.csv)
+  generator: scripts/b31_run_posthoc_baselines.py subjects_and_inputs() (frozen D2 path, unchanged)
+  x: "[16, N, 216] float32, per-frame standardised, clipped at +-3, out-of-mask voxels inside a patch = 0"
+  coord: "[N, 3] world mm, patch centres"
+  arithmetic: float64
+features_per_clip:
+  patch_values: "per voxel temporal mean and SD (ddof=0) over 16 frames, then averaged over all 216 voxels of the patch (padding zeros included) -> mu_p, sigma_p"
+  cell_rule: "floor((v - min) / width) per axis; half-open [a, b); the maximum goes to the last cell (5); g = 36*ix + 6*iy + iz"
+  variants:
+    absolute:
+      range_mm: {x: [-77, 67], y: [-115, 77], z: [-49, 71]}
+      width_mm: {x: 24, y: 32, z: 20}
+      misalignment_with_12mm_lattice: kept as is
+      out_of_range: stop
+    normalized:
+      rule: "per subject and axis, floor(6 * (v - min_s) / (max_s - min_s)), max -> cell 5"
+      zero_range_axis: "normalised value 0 (all patches in the first cell)"
+  cell_values:
+    f1: mean of mu_p over the patches in the cell
+    f2: mean of sigma_p over the patches in the cell
+    f3: "patches in the cell / total patches of the subject (sums to 1 over cells)"
+    empty_cell: all three 0
+  layout: "[f1(216), f2(216), f3(216)] = 648"
+subject_feature: arithmetic mean of the 18 clip features (float64)
+feature_dir: /data1/test/readyneuro/baselines/b31_posthoc_q1_v1
+descriptions:
+  f1: "spatial pattern of within-frame relative values (input standardised per frame); not raw signal intensity"
+  normalized_f3: "distribution of patches inside the normalised box"
+probe: "frozen b31_probe_lib.nested_cv + metrics (frozen outer folds, frozen inner folds, StandardScaler, same logistic regression, same C grid), b31-probe venv, label = study"
+reading:
+  material: 0.095238 (10/105)
+  tolerance: 1.0e-12
+  pretrained_source: artifacts/b31_13ckpt/summary_v1.json mean1024_K18
+  random_init_source: artifacts/b31_13ckpt/baseline_random_init_v1.json
+  per_checkpoint: {lt_material: "no material separation at this sample size", else: "spatial statistics below pretrained; not interpreted"}
+  vs_random_init: {ge_material: "spatial statistics above random-init", else: "not materially separated from random-init"}
+outputs: [artifacts/b31_posthoc_q1_results_v1.md, artifacts/b31_posthoc_q1_results_v1.json]

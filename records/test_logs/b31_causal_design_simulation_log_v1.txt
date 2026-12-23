@@ -1,0 +1,32 @@
+{'gamma': 2, 'config_a_a0_mean_ba': 0.2, 'config_a_a1_mean_ba': 0.16499999999999998, 'config_b_a0_mean_ba': 0.175, 'config_b_a1_mean_ba': 0.11500000000000002, 'all_ge_0.90': False}
+{'gamma': 3, 'config_a_a0_mean_ba': 0.3525, 'config_a_a1_mean_ba': 0.22000000000000003, 'config_b_a0_mean_ba': 0.31833333333333336, 'config_b_a1_mean_ba': 0.18500000000000003, 'all_ge_0.90': False}
+{'gamma': 4, 'config_a_a0_mean_ba': 0.545, 'config_a_a1_mean_ba': 0.2875, 'config_b_a0_mean_ba': 0.5875000000000001, 'config_b_a1_mean_ba': 0.29416666666666663, 'all_ge_0.90': False}
+{'gamma': 5, 'config_a_a0_mean_ba': 0.765, 'config_a_a1_mean_ba': 0.39749999999999996, 'config_b_a0_mean_ba': 0.8391666666666666, 'config_b_a1_mean_ba': 0.4425, 'all_ge_0.90': False}
+{'gamma': 6, 'config_a_a0_mean_ba': 0.9324999999999999, 'config_a_a1_mean_ba': 0.49499999999999994, 'config_b_a0_mean_ba': 0.9666666666666666, 'config_b_a1_mean_ba': 0.5900000000000001, 'all_ge_0.90': False}
+{'gamma': 8, 'config_a_a0_mean_ba': 1.0, 'config_a_a1_mean_ba': 0.7275, 'config_b_a0_mean_ba': 1.0, 'config_b_a1_mean_ba': 0.8400000000000001, 'all_ge_0.90': False}
+{'gamma': 10, 'config_a_a0_mean_ba': 1.0, 'config_a_a1_mean_ba': 0.8899999999999999, 'config_b_a0_mean_ba': 1.0, 'config_b_a1_mean_ba': 0.9633333333333333, 'all_ge_0.90': False}
+{'gamma': 12, 'config_a_a0_mean_ba': 1.0, 'config_a_a1_mean_ba': 0.9550000000000001, 'config_b_a0_mean_ba': 1.0, 'config_b_a1_mean_ba': 0.9941666666666666, 'all_ge_0.90': True}
+selected gamma: 12 budget used s: 37
+{
+ "config_a_seconds_per_replicate": [
+  22.17714548110962,
+  22.363030672073364,
+  22.057741403579712,
+  22.094709873199463,
+  22.251465559005737
+ ],
+ "config_b_seconds_per_replicate": [
+  29.15928888320923,
+  29.094508409500122,
+  29.143621683120728,
+  29.12112021446228,
+  29.282691955566406
+ ],
+ "wall_seconds": 51.83639717102051,
+ "budget_used_seconds": 88.52872967720032
+}
+finished 168 replicates this chunk; remaining in plan 552; budget used 592s / 3600
+finished 152 replicates this chunk; remaining in plan 400; budget used 1096s / 3600
+finished 176 replicates this chunk; remaining in plan 224; budget used 1585s / 3600
+finished 160 replicates this chunk; remaining in plan 64; budget used 2091s / 3600
+finished 64 replicates this chunk; remaining in plan 0; budget used 2307s / 3600

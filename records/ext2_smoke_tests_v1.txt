@@ -1,0 +1,25 @@
+# EXT2 smoke v1 — test record (K4; synthetic only; no GPU, no real data, no label; CPU 4 threads; systemd scope MemoryMax=16G)
+# run: 2026-12-09 11:16:48–11:16:51 JST, .venv/bin/python -m pytest -p no:cacheprovider research_tests/test_ext2_smoke_v1.py -v -rA
+# sha256 of the files tested:
+#   b63bca2a8469640a7da1457fd570d3d08aa5d7bd94e5fb8de6fb7058d75a6271  scripts/ext2_smoke_v1.py
+#   150c41ca840f4f29e34a07ce7d66b1393c3f8c0b6ef46fd49d2c584cc2276afd  research_tests/test_ext2_smoke_v1.py
+#   dd1e4e0a3c3197891876f12080d0684e16bcf1e3eb44086daf4a77c84e2bb702  scripts/ext2_chain_v1.py
+#   75b4cdae85a10bc52fcb15acb5b8830bef3984688c647cbd6ddaffcb40d78580  scripts/ext2_ds007857_chain_v1.py
+
+research_tests/test_ext2_smoke_v1.py::test_01_all_pass PASSED            [  6%]
+research_tests/test_ext2_smoke_v1.py::test_02_A_failure_does_not_stop_B PASSED [ 12%]
+research_tests/test_ext2_smoke_v1.py::test_03_no_fetch_B_not_run PASSED  [ 18%]
+research_tests/test_ext2_smoke_v1.py::test_04_build_failure_from_the_data_is_marked PASSED [ 25%]
+research_tests/test_ext2_smoke_v1.py::test_05_single_check_fails[A_K16_differs-A2] PASSED [ 31%]
+research_tests/test_ext2_smoke_v1.py::test_05_single_check_fails[A_D2_off-A6] PASSED [ 37%]
+research_tests/test_ext2_smoke_v1.py::test_05_single_check_fails[B_det-B2] PASSED [ 43%]
+research_tests/test_ext2_smoke_v1.py::test_05_single_check_fails[B_nan-B4] PASSED [ 50%]
+research_tests/test_ext2_smoke_v1.py::test_06_pick_two PASSED            [ 56%]
+research_tests/test_ext2_smoke_v1.py::test_07_output_roots_guard PASSED  [ 62%]
+research_tests/test_ext2_smoke_v1.py::test_08_configs_change_only_subjects_roots_models PASSED [ 68%]
+research_tests/test_ext2_smoke_v1.py::test_09_no_flag_writes_nothing PASSED [ 75%]
+research_tests/test_ext2_smoke_v1.py::test_10_stage_refuses_outside_the_smoke PASSED [ 81%]
+research_tests/test_ext2_smoke_v1.py::test_11_A_prepare_and_build_check_real_bodies[None] PASSED [ 87%]
+research_tests/test_ext2_smoke_v1.py::test_11_A_prepare_and_build_check_real_bodies[ds008579__20461] PASSED [ 93%]
+research_tests/test_ext2_smoke_v1.py::test_12_B_prepare_real_body PASSED [100%]
+============================== 16 passed in 2.66s ==============================

@@ -1,0 +1,4 @@
+=== 2026-12-08T15:26:06+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage select_affine --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json
+[select] 9/9 51s peak_rss=3.92GiB shards_released=8
+[select] page cache released for 9 of 9 shards streamed
+[select_affine] included 9 of 9; excluded []

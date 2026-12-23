@@ -1,0 +1,33 @@
+{
+ "stages": {
+  "wait_preprocess": {
+   "resources_estimate": "none (sleeps; the preprocessing uses its own 12 processes)",
+   "started": "2026-12-02T08:46:27+09:00",
+   "ended": "2026-12-04T00:31:27+09:00",
+   "result": "ok"
+  },
+  "record_preprocess": {
+   "resources_estimate": "1 core, < 1 GB",
+   "result": "ok",
+   "ended": "2026-12-04T00:31:27+09:00",
+   "n_ok": 648,
+   "n_failed": 33,
+   "n_not_verified": 0,
+   "summary": "/data1/test/readyneuro/ext1/chain/preprocess_summary.json"
+  },
+  "select": {
+   "resources_estimate": "8 threads (1 process), about 2-4 GB",
+   "started": "2026-12-04T00:31:27+09:00",
+   "command": "env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v2.py select",
+   "log": "/data1/test/readyneuro/ext1/logs/ext1_select_v1.log"
+  }
+ },
+ "events": [],
+ "status": "running",
+ "started": "2026-12-02T08:46:27+09:00",
+ "gpus": [
+  0,
+  1
+ ],
+ "restarted": null
+}

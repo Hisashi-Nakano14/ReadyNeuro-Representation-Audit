@@ -1,0 +1,34 @@
+{
+ "model": "ckpt:hcpya-mni/seed42",
+ "compared": "2026-12-11T22:40:43+09:00",
+ "all_bitwise": true,
+ "subjects": {
+  "ds004665__1031": {
+   "bitwise": true
+  },
+  "ds008507__12": {
+   "bitwise": true
+  },
+  "ds008557__21": {
+   "bitwise": true
+  },
+  "ds008579__20461": {
+   "bitwise": true
+  },
+  "ds008765__YA005": {
+   "bitwise": true
+  },
+  "ds008844__9045": {
+   "bitwise": true
+  },
+  "ds008919__037": {
+   "bitwise": true
+  },
+  "ds008985__9059": {
+   "bitwise": true
+  },
+  "ds009062__027": {
+   "bitwise": true
+  }
+ }
+}

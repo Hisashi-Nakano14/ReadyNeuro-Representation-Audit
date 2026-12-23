@@ -1,0 +1,377 @@
+{
+ "checks": [
+  [
+   "readyneuro-747h/seed42: 105 npz + 105 qc json, exactly the primary cohort",
+   true,
+   "105 npz / 105 qc"
+  ],
+  [
+   "readyneuro-747h/seed42: every subject has 18 K18 + 16 K16 clips with 1024/4096/2048 float32 vectors, identities match",
+   true,
+   {
+    "K18": 1890,
+    "K16": 1680
+   }
+  ],
+  [
+   "readyneuro-747h/seed42: no NaN/Inf in tokens or pooled vectors",
+   true,
+   {
+    "nan": 0,
+    "inf": 0
+   }
+  ],
+  [
+   "readyneuro-747h/seed42: determinism clips bitwise identical (>= 3)",
+   true,
+   [
+    {
+     "shard": "ds000030__11104",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "shard": "ds000201__9094",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "shard": "ds000221__010284",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  ],
+  [
+   "readyneuro-747h/seed42: checkpoint unchanged after extraction (sha256 re-verified)",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-747h/seed42: subject-level shapes",
+   true,
+   {
+    "mean1024_K18": [
+     105,
+     1024
+    ],
+    "temporal4096_K18": [
+     105,
+     4096
+    ],
+    "meansd2048_K18": [
+     105,
+     2048
+    ],
+    "mean1024_K16": [
+     105,
+     1024
+    ]
+   }
+  ],
+  [
+   "readyneuro-22373h/seed42: 105 npz + 105 qc json, exactly the primary cohort",
+   true,
+   "105 npz / 105 qc"
+  ],
+  [
+   "readyneuro-22373h/seed42: every subject has 18 K18 + 16 K16 clips with 1024/4096/2048 float32 vectors, identities match",
+   true,
+   {
+    "K18": 1890,
+    "K16": 1680
+   }
+  ],
+  [
+   "readyneuro-22373h/seed42: no NaN/Inf in tokens or pooled vectors",
+   true,
+   {
+    "nan": 0,
+    "inf": 0
+   }
+  ],
+  [
+   "readyneuro-22373h/seed42: determinism clips bitwise identical (>= 3)",
+   true,
+   [
+    {
+     "shard": "ds000030__11104",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "shard": "ds000201__9094",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "shard": "ds000221__010284",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ]
+  ],
+  [
+   "readyneuro-22373h/seed42: checkpoint unchanged after extraction (sha256 re-verified)",
+   true,
+   ""
+  ],
+  [
+   "readyneuro-22373h/seed42: subject-level shapes",
+   true,
+   {
+    "mean1024_K18": [
+     105,
+     1024
+    ],
+    "temporal4096_K18": [
+     105,
+     4096
+    ],
+    "meansd2048_K18": [
+     105,
+     2048
+    ],
+    "mean1024_K16": [
+     105,
+     1024
+    ]
+   }
+  ],
+  [
+   "raw tars of the primary cohort: sha256 == freeze record",
+   true,
+   105
+  ],
+  [
+   "all 110 raw tars still read-only",
+   true,
+   ""
+  ],
+  [
+   "committed artifacts/scripts unchanged (git: no modified tracked files)",
+   true,
+   ""
+  ],
+  [
+   "no embedding file tracked by git",
+   true,
+   ""
+  ]
+ ],
+ "summary": {
+  "readyneuro-747h/seed42": {
+   "verification": {
+    "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+    "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+    "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+    "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+    "n_tensors": 196,
+    "safetensors_metadata": {
+     "artifact": "fmrifm-encoder",
+     "step": "200000",
+     "format": "pt"
+    }
+   },
+   "subjects": 105,
+   "clips": {
+    "K18": 1890,
+    "K16": 1680
+   },
+   "forwards": 2582,
+   "runtime_seconds": 3720.283695459366,
+   "peak_vram_gib": 1.4713397026062012,
+   "determinism": [
+    {
+     "shard": "ds000030__11104",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "shard": "ds000201__9094",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "shard": "ds000221__010284",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ],
+   "environment": {
+    "python": "3.14.8",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "CUDA_VISIBLE_DEVICES": "1",
+    "torch_threads": 8,
+    "OMP_NUM_THREADS": "8",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "git_commit": "09ab6bb0209e6b74c86fca265510b3c034fe9e19"
+   },
+   "global_clip_vector_stats": {
+    "mean1024": {
+     "n_clip_vectors": 2582,
+     "mean": -0.003038058623794171,
+     "std": 0.2941168922715029,
+     "min": -5.957818984985352,
+     "max": 5.298630714416504
+    },
+    "temporal4096": {
+     "n_clip_vectors": 2582,
+     "mean": -0.0030380586196690576,
+     "std": 0.3304925216659996,
+     "min": -6.126628875732422,
+     "max": 5.555845260620117
+    },
+    "meansd2048": {
+     "n_clip_vectors": 2582,
+     "mean": 0.3126065101742992,
+     "std": 0.3813752948564997,
+     "min": -5.957818984985352,
+     "max": 5.298630714416504
+    }
+   },
+   "token_stats_over_clips": {
+    "mean_of_means": -0.003038058620186802,
+    "mean_of_stds": 0.6973637142480485,
+    "min": -8.2578125,
+    "max": 8.46875
+   },
+   "subject_level_shapes": {
+    "mean1024_K18": [
+     105,
+     1024
+    ],
+    "temporal4096_K18": [
+     105,
+     4096
+    ],
+    "meansd2048_K18": [
+     105,
+     2048
+    ],
+    "mean1024_K16": [
+     105,
+     1024
+    ]
+   },
+   "disk_bytes": 95958203
+  },
+  "readyneuro-22373h/seed42": {
+   "verification": {
+    "weights_sha256": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+    "weights_sha256_expected": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+    "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+    "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+    "n_tensors": 196,
+    "safetensors_metadata": {
+     "step": "200000",
+     "format": "pt",
+     "artifact": "fmrifm-encoder"
+    }
+   },
+   "subjects": 105,
+   "clips": {
+    "K18": 1890,
+    "K16": 1680
+   },
+   "forwards": 2582,
+   "runtime_seconds": 3565.953822374344,
+   "peak_vram_gib": 1.4713397026062012,
+   "determinism": [
+    {
+     "shard": "ds000030__11104",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "shard": "ds000201__9094",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "shard": "ds000221__010284",
+     "block_index": 0,
+     "bitwise_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ],
+   "environment": {
+    "python": "3.14.8",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "CUDA_VISIBLE_DEVICES": "1",
+    "torch_threads": 8,
+    "OMP_NUM_THREADS": "8",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "git_commit": "09ab6bb0209e6b74c86fca265510b3c034fe9e19"
+   },
+   "global_clip_vector_stats": {
+    "mean1024": {
+     "n_clip_vectors": 2582,
+     "mean": -0.006433006636256502,
+     "std": 0.2787838914739124,
+     "min": -6.550806045532227,
+     "max": 4.434638500213623
+    },
+    "temporal4096": {
+     "n_clip_vectors": 2582,
+     "mean": -0.006433006639682858,
+     "std": 0.3228472965936178,
+     "min": -6.945699214935303,
+     "max": 4.673476696014404
+    },
+    "meansd2048": {
+     "n_clip_vectors": 2582,
+     "mean": 0.31397467254386013,
+     "std": 0.3803317065670398,
+     "min": -6.550806045532227,
+     "max": 4.434638500213623
+    }
+   },
+   "token_stats_over_clips": {
+    "mean_of_means": -0.006433006639878295,
+    "mean_of_stds": 0.6974327469137072,
+    "min": -9.6328125,
+    "max": 8.03125
+   },
+   "subject_level_shapes": {
+    "mean1024_K18": [
+     105,
+     1024
+    ],
+    "temporal4096_K18": [
+     105,
+     4096
+    ],
+    "meansd2048_K18": [
+     105,
+     2048
+    ],
+    "mean1024_K16": [
+     105,
+     1024
+    ]
+   },
+   "disk_bytes": 95957601
+  }
+ },
+ "embedding_root": "/data1/test/readyneuro/embeddings/b31_primary_v1",
+ "embedding_root_disk_bytes": 191915804,
+ "manifest_sha256": "333ddec67244fb8c77e7b321ecb5b2e20407a59eeaa6ae1d4c1980b71b1e4f41",
+ "config_sha256": "a2fdca4062b2fad3ac439629c9dff4ff7d75277ed057e5966e03366283dbbc7e",
+ "note": "no study labels used; no classifier, accuracy, bootstrap or permutation run"
+}

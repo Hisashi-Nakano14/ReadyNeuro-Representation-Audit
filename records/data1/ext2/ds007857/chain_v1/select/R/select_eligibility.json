@@ -1,0 +1,31 @@
+{
+ "created": "2026-12-13T08:17:21+09:00",
+ "level": "R",
+ "E1": [
+  "ds007857__mindb232",
+  "ds007857__mindo107",
+  "ds007857__mindo418"
+ ],
+ "E2": [],
+ "E3": [],
+ "E4": [],
+ "E5": [
+  "ds007857__mindo169",
+  "ds007857__mindo227"
+ ],
+ "coverage_selected_run": {},
+ "E2_note": "E2 is a template-space coverage (A QC); not defined at R",
+ "counts": {
+  "E1": 3,
+  "E2": 0,
+  "E3": 0,
+  "E4": 0,
+  "E5": 2,
+  "union": 5
+ },
+ "E5_reasons": {
+  "ds007857__mindo169": "qc_subject: no stored plain-rest run",
+  "ds007857__mindo227": "qc_subject: no stored plain-rest run"
+ },
+ "unexpected_E1_reasons": []
+}

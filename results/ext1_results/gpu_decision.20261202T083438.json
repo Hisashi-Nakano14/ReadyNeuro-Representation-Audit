@@ -1,0 +1,30 @@
+{
+ "gpu0_all_bitwise": true,
+ "gpu1_all_bitwise": true,
+ "decision": "use both GPUs (0 and 1)",
+ "reports": {
+  "0": "gpu_equivalence_gpu0.20261202T083438.json",
+  "1": "gpu_equivalence_gpu1.20261202T083438.json"
+ },
+ "gpus": {
+  "0": {
+   "physical_gpu_index": 0,
+   "device_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+   "nvidia_smi_uuid": "GPU-ee22e908-33ed-e9d6-c3e8-7b4379a7b7c3",
+   "pci_bus_id": "00000000:16:00.0",
+   "cuda_visible_devices_at_launch": "0",
+   "post_run_torch_uuid": "GPU-ee22e908-33ed-e9d6-c3e8-7b4379a7b7c3",
+   "same_gpu_after_run": true
+  },
+  "1": {
+   "physical_gpu_index": 1,
+   "device_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+   "nvidia_smi_uuid": "GPU-5c3b6eec-f879-df99-1d13-3ef96b79d58b",
+   "pci_bus_id": "00000000:70:00.0",
+   "cuda_visible_devices_at_launch": "1",
+   "post_run_torch_uuid": "GPU-5c3b6eec-f879-df99-1d13-3ef96b79d58b",
+   "same_gpu_after_run": true
+  }
+ },
+ "created": "2026-12-02T08:34:38.419784+09:00"
+}

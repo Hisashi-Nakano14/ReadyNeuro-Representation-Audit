@@ -1,0 +1,21 @@
+{
+ "created": "2026-12-11T15:40:45+09:00",
+ "n_cohort": 648,
+ "n_done": 648,
+ "E1": [],
+ "E3": [],
+ "E4": [],
+ "counts": {
+  "E1": 0,
+  "E3": 0,
+  "E4": 0,
+  "union": 0
+ },
+ "problems": [],
+ "build_canary": {
+  "state": "passed",
+  "checked": "9/9",
+  "mismatch": [],
+  "canary_E1": []
+ }
+}

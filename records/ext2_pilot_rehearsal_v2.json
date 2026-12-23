@@ -1,0 +1,1515 @@
+{
+ "created": "2026-12-08T12:55:36+09:00",
+ "synthetic_only": true,
+ "guard_flag_used": false,
+ "scratch": "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2",
+ "gpu_processes_before": "2732014, /usr/libexec/gnome-remote-desktop-daemon, 558 MiB",
+ "steps": {
+  "1_synthetic_raw": {
+   "rc": 0,
+   "seconds": 7.2
+  },
+  "2_stand_in_inputs": {
+   "build_rc": {
+    "dsSYN01__01": 0,
+    "dsSYN02__01": 0
+   },
+   "selection": {
+    "included": [
+     "dsSYN01__01",
+     "dsSYN02__01"
+    ],
+    "excluded": [],
+    "patches": {
+     "dsSYN01__01": 300,
+     "dsSYN02__01": 358
+    },
+    "frames": {
+     "dsSYN01__01": 339,
+     "dsSYN02__01": 339
+    }
+   },
+   "extract_rc": 0,
+   "label_keys_added_to_stand_in_existing": [
+    "age",
+    "sex"
+   ],
+   "perturbed_subject": "dsSYN02",
+   "seconds": 108.7
+  },
+  "3_read_only_checks_on_rehearsal_cfg": [
+   [
+    "tag ext2-pilot-criteria-v2",
+    true,
+    ""
+   ],
+   [
+    "tag ext2-builder-patch-v1",
+    true,
+    ""
+   ],
+   [
+    "tag ext2-pilot-prep-v2",
+    false,
+    ""
+   ],
+   [
+    "changed builder at the tagged commit",
+    true,
+    "30808f39c433790f678a596236b33842b9c1fbf5"
+   ],
+   [
+    "kernel sha256 (new)",
+    true,
+    "efbb9a325f16"
+   ],
+   [
+    "kernel sha256 (orig)",
+    true,
+    "fe16ba0f33ea"
+   ],
+   [
+    "9 pilot subjects",
+    false,
+    "dsSYN01__01,dsSYN02__01"
+   ],
+   [
+    "ext1 shards of the 9 present",
+    true,
+    ""
+   ],
+   [
+    "ext1 raw of the 9 present",
+    true,
+    ""
+   ],
+   [
+    "weights hcpya-native/seed42",
+    true,
+    ""
+   ],
+   [
+    "weights hcpya-mni/seed42",
+    true,
+    ""
+   ],
+   [
+    "weights readyneuro-22373h/seed42",
+    true,
+    ""
+   ],
+   [
+    "weights readyneuro-747h/seed42",
+    true,
+    ""
+   ],
+   [
+    "/data1 free >= 400 GB",
+    true,
+    "1122 GB"
+   ],
+   [
+    "python /data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python",
+    true,
+    ""
+   ],
+   [
+    "python /home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+    true,
+    ""
+   ],
+   [
+    "no ext2-pilot scope running",
+    true,
+    ""
+   ],
+   [
+    "build env (threads, device, tools) == ext1 subject_env()",
+    false,
+    "{\"PATH\": [\"/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/fake_bin:/usr/local/bin:/usr/bin:/bin\", \"/data1/test/readyneuro/tools/ext1/bin:/usr/local/bin:/usr/bin:/bin\"]}"
+   ]
+  ],
+  "3_pilot": {
+   "rc": 0,
+   "status": "complete",
+   "seconds": 470.9,
+   "stages": {
+    "build_rigid_regress": {
+     "result": "ok",
+     "seconds": 92.1,
+     "memory_limit_gib": 24,
+     "memory_peak_bytes": "5149188096",
+     "oom_kill": 0,
+     "scope_unit": "ext2-pilot-build-rigid-regress-20261208T125732",
+     "command": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py build-stage --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json --levels rigid_regress,affine"
+    },
+    "build_affine": {
+     "result": "ok",
+     "seconds": null,
+     "memory_limit_gib": null,
+     "memory_peak_bytes": null,
+     "oom_kill": null,
+     "scope_unit": null,
+     "command": null
+    },
+    "noise_floor": {
+     "result": "ok",
+     "seconds": 46.4,
+     "memory_limit_gib": 16,
+     "memory_peak_bytes": "1823182848",
+     "oom_kill": 0,
+     "scope_unit": "ext2-pilot-noise-floor-20261208T125904",
+     "command": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py noise-floor --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+    },
+    "select_affine": {
+     "result": "ok",
+     "seconds": 2.3,
+     "memory_limit_gib": 8,
+     "memory_peak_bytes": "647188480",
+     "oom_kill": 0,
+     "scope_unit": "ext2-pilot-select-affine-20261208T125951",
+     "command": "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage select_affine --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+    },
+    "extract": {
+     "result": "ok",
+     "seconds": 313.7,
+     "memory_limit_gib": 24,
+     "memory_peak_bytes": "2637119488",
+     "oom_kill": 0,
+     "scope_unit": "ext2-pilot-extract-20261208T125953",
+     "command": "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage extract --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+    },
+    "features": {
+     "result": "ok",
+     "seconds": 6.9,
+     "memory_limit_gib": 8,
+     "memory_peak_bytes": "1003839488",
+     "oom_kill": 0,
+     "scope_unit": "ext2-pilot-features-20261208T130507",
+     "command": "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage features --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+    },
+    "verify": {
+     "result": "ok",
+     "seconds": 9.5,
+     "memory_limit_gib": 12,
+     "memory_peak_bytes": "897921024",
+     "oom_kill": 0,
+     "scope_unit": "ext2-pilot-verify-20261208T130514",
+     "command": "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage verify --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+    }
+   },
+   "complete_file": true,
+   "gpu_processes_after": "2732014, /usr/libexec/gnome-remote-desktop-daemon, 558 MiB"
+  },
+  "4_stop_and_resume": {
+   "stop_rc": 2,
+   "stop_status": "stopped",
+   "stopped_at_stage": "extract",
+   "stop_reason": "rc=1 inner=1; log /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/logs/extract.log; Traceback (most recent call last): | [extract] FAILED affine:ckpt:readyneuro-nonexistent/seed0; stopping the stage",
+   "resume_rc": 0,
+   "resume_status": "complete",
+   "launches": 3,
+   "skipped_complete_lines_in_extract_log": 10,
+   "features_moved_aside": [
+    "features.incomplete_20261208T130547"
+   ],
+   "complete_file": true,
+   "seconds": 40.1
+  },
+  "5_checks": {
+   "all_stages_ok": true,
+   "metrics_differences_vs_first_run_excluding_timing_and_K6": [],
+   "det_T1_to_template_error_vs_fake_transform": {
+    "dsSYN01__01": {
+     "affine": 3.85596512497699e-08,
+     "rigid": 2.182428682218074e-09
+    },
+    "dsSYN02__01": {
+     "affine": 3.85596512497699e-08,
+     "rigid": 2.182428682218074e-09
+    }
+   },
+   "det_ok": true,
+   "no_cuda_initialised": true,
+   "overlays_written": [
+    "dsSYN01__01_rigid_top_affine_bottom.png",
+    "dsSYN02__01_rigid_top_affine_bottom.png"
+   ],
+   "overlays_are_png": true,
+   "label_value_hits_in_outputs": [],
+   "label_keys_as_dict_keys_in_metrics": [],
+   "gpu_processes_after": "2732014, /usr/libexec/gnome-remote-desktop-daemon, 558 MiB"
+  }
+ },
+ "extract_runs": {
+  "affine/hcpya-mni/seed42": {
+   "cuda_initialized_in_rehearsal": false,
+   "result": {
+    "checkpoint": "hcpya-mni/seed42",
+    "status": "skipped (complete)"
+   },
+   "wall_seconds": 1.4
+  },
+  "affine/hcpya-native/seed42": {
+   "cuda_initialized_in_rehearsal": false,
+   "result": {
+    "checkpoint": "hcpya-native/seed42",
+    "status": "skipped (complete)"
+   },
+   "wall_seconds": 1.4
+  },
+  "affine/readyneuro-22373h/seed42": {
+   "cuda_initialized_in_rehearsal": false,
+   "result": {
+    "checkpoint": "readyneuro-22373h/seed42",
+    "status": "skipped (complete)"
+   },
+   "wall_seconds": 1.4
+  },
+  "affine_random_init/seed101/readyneuro-747h/seed42": {
+   "cuda_initialized_in_rehearsal": false,
+   "result": {
+    "seed": 101,
+    "status": "skipped (complete)"
+   },
+   "wall_seconds": 3.1
+  },
+  "rigid_regress/readyneuro-22373h/seed42": {
+   "cuda_initialized_in_rehearsal": false,
+   "result": {
+    "checkpoint": "readyneuro-22373h/seed42",
+    "status": "skipped (complete)"
+   },
+   "wall_seconds": 1.4
+  }
+ },
+ "pilot_metrics_synthetic": {
+  "created": "2026-12-08T13:05:58+09:00",
+  "definitions": "artifacts/ext2_pilot_metric_definitions_v2.md",
+  "subjects": [
+   "dsSYN01__01",
+   "dsSYN02__01"
+  ],
+  "K1": {
+   "definition": "artifacts/ext2_pilot_metric_definitions_v2.md 1-1, 1-2",
+   "n_bitwise": 1,
+   "n_subjects": 2,
+   "mismatching": [
+    "dsSYN02__01"
+   ],
+   "bitwise_1_1": {
+    "dsSYN01__01": {
+     "bitwise": true,
+     "member_names_equal": true,
+     "differing_members": [],
+     "bundle_json": {
+      "label_keys_removed_from_existing": [
+       "age",
+       "sex"
+      ],
+      "label_keys_in_new": [],
+      "equal_after_removal": true,
+      "differing_keys": [],
+      "key_order_equal": true
+     },
+     "new_sha256": "4be0f38a42f705098f3f85b82c57dfdbfa064b42601cd6b94a931f3825781a8b",
+     "existing_sha256": "8fbbc25a0077014b573619900883a168de902f110367518cc61724e87c0dd662",
+     "error": null
+    },
+    "dsSYN02__01": {
+     "bitwise": false,
+     "member_names_equal": true,
+     "differing_members": [
+      "dsSYN02__01__func_rest_0.values.npy",
+      "dsSYN02__01__func_rest_0.mean.npy",
+      "dsSYN02__01__func_rest_0.std.npy",
+      "dsSYN02__01__func_rest_0.json"
+     ],
+     "bundle_json": {
+      "label_keys_removed_from_existing": [
+       "age",
+       "sex"
+      ],
+      "label_keys_in_new": [],
+      "equal_after_removal": true,
+      "differing_keys": [],
+      "key_order_equal": true
+     },
+     "new_sha256": "236dc668132a2b31078b0089f681769edcef617c74676d4c214a88892c034d6a",
+     "existing_sha256": "478ba39b416d7207df1d14066e2fd140d63fc54244c57496506194a4765a4b94",
+     "error": null
+    }
+   },
+   "rebuilt": [
+    "dsSYN02__01"
+   ],
+   "per_subject": {
+    "dsSYN02__01": {
+     "rebuilt": true,
+     "D": 0.962890625,
+     "P_D": 0,
+     "jaccard": 1.0,
+     "n_patches_new": 358,
+     "n_patches_existing": 358,
+     "n_common": 358,
+     "jaccard_ok": true,
+     "F": 0.962890625,
+     "P_F": 0,
+     "jaccard_rerun_existing": 1.0,
+     "b1_new_vs_rerun_bitwise": true,
+     "new_vs_rerun_differing_members": [],
+     "new_vs_rerun_max_abs": 0.0,
+     "new_vs_rerun_P": 0,
+     "b2": true,
+     "satisfied_by": "b1"
+    }
+   },
+   "i_all_rebuilt_b1_or_b2": true,
+   "ii_all_mismatching_jaccard_ge_0.99": true,
+   "result": "b",
+   "missing_rerun": []
+  },
+  "K2": {
+   "per_subject": {
+    "dsSYN01__01": {
+     "det_T1_to_template": 1.093751961440349,
+     "det_from_lta": 1.093752,
+     "lta_type": 1,
+     "V_out_mm3": 580083.0,
+     "V_native_mm3": 530631.2115011215,
+     "volume_ratio_minus_1": -0.0005098882236229674,
+     "dice_affine": 0.9296306316752342,
+     "dice_rigid": 0.929729272777226,
+     "otsu_tau_affine": 142.57765225653858,
+     "otsu_tau_rigid": 142.57765225653858,
+     "ok_affine": true,
+     "ok_rigid": true,
+     "error": null
+    },
+    "dsSYN02__01": {
+     "det_T1_to_template": 1.093751961440349,
+     "det_from_lta": 1.093752,
+     "lta_type": 1,
+     "V_out_mm3": 721463.0,
+     "V_native_mm3": 659454.4142932892,
+     "volume_ratio_minus_1": 0.0002543270274342202,
+     "dice_affine": 0.9355821817726381,
+     "dice_rigid": 0.9356760519978543,
+     "otsu_tau_affine": 142.71017782958552,
+     "otsu_tau_rigid": 142.71017782958552,
+     "ok_affine": true,
+     "ok_rigid": true,
+     "error": null
+    }
+   },
+   "rigid_det_T1_to_template": {
+    "dsSYN01__01": 1.0000000021824287,
+    "dsSYN02__01": 1.0000000021824287
+   },
+   "V_out_rigid_mm3": {
+    "dsSYN01__01": 530705.0,
+    "dsSYN02__01": 659414.0
+   },
+   "CV_V_out_affine": 0.15361847637218212,
+   "CV_V_out_rigid": 0.1529443806875436
+  },
+  "K5": {
+   "coverage_selected_run_affine": {
+    "dsSYN01__01": 1.0,
+    "dsSYN02__01": 1.0
+   },
+   "coverage_selected_run_rigid": {
+    "dsSYN01__01": 1.0,
+    "dsSYN02__01": 1.0
+   },
+   "coverage_all_runs_affine": {
+    "dsSYN01__01": {
+     "0": 1.0
+    },
+    "dsSYN02__01": {
+     "0": 1.0
+    }
+   },
+   "coverage_all_runs_rigid": {
+    "dsSYN01__01": {
+     "0": 1.0
+    },
+    "dsSYN02__01": {
+     "0": 1.0
+    }
+   },
+   "n_failing_affine": 0
+  },
+  "K3": {
+   "a_schema": {
+    "dsSYN01__01": {
+     "key": "dsSYN01__01",
+     "done": true,
+     "decoded_samples": 2,
+     "first_is_bundle": true,
+     "schema_version": 3,
+     "space": "MNI152NLin2009cAsym_affine",
+     "bold_shape": [
+      97,
+      115,
+      97
+     ],
+     "label_keys_present": [],
+     "bundle_member_suffixes_equal_ext1": true,
+     "run_member_suffixes_equal_ext1": true,
+     "ext1_schema_version": 3,
+     "ok": true
+    },
+    "dsSYN02__01": {
+     "key": "dsSYN02__01",
+     "done": true,
+     "decoded_samples": 2,
+     "first_is_bundle": true,
+     "schema_version": 3,
+     "space": "MNI152NLin2009cAsym_affine",
+     "bold_shape": [
+      97,
+      115,
+      97
+     ],
+     "label_keys_present": [],
+     "bundle_member_suffixes_equal_ext1": true,
+     "run_member_suffixes_equal_ext1": true,
+     "ext1_schema_version": 3,
+     "ok": true
+    }
+   },
+   "b_select": {
+    "n_included": 2,
+    "n_excluded": 0,
+    "excluded": []
+   },
+   "c_extract": [
+    {
+     "model": "ckpt:readyneuro-22373h/seed42",
+     "dir": "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/embeddings/affine/readyneuro-22373h/seed42",
+     "complete": true,
+     "ok": true,
+     "subjects": {
+      "dsSYN01__01": {
+       "ok": true,
+       "rows": 20,
+       "patches": 328,
+       "shapes_ok": true,
+       "clips_ok": true,
+       "finite": true
+      },
+      "dsSYN02__01": {
+       "ok": true,
+       "rows": 20,
+       "patches": 387,
+       "shapes_ok": true,
+       "clips_ok": true,
+       "finite": true
+      }
+     }
+    },
+    {
+     "model": "random:101",
+     "dir": "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/embeddings/affine_random_init/seed101/readyneuro-747h/seed42",
+     "complete": true,
+     "ok": true,
+     "subjects": {
+      "dsSYN01__01": {
+       "ok": true,
+       "rows": 20,
+       "patches": 328,
+       "shapes_ok": true,
+       "clips_ok": true,
+       "finite": true
+      },
+      "dsSYN02__01": {
+       "ok": true,
+       "rows": 20,
+       "patches": 387,
+       "shapes_ok": true,
+       "clips_ok": true,
+       "finite": true
+      }
+     }
+    },
+    {
+     "model": "ckpt:hcpya-native/seed42",
+     "dir": "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/embeddings/affine/hcpya-native/seed42",
+     "complete": true,
+     "ok": true,
+     "subjects": {
+      "dsSYN01__01": {
+       "ok": true,
+       "rows": 20,
+       "patches": 328,
+       "shapes_ok": true,
+       "clips_ok": true,
+       "finite": true
+      },
+      "dsSYN02__01": {
+       "ok": true,
+       "rows": 20,
+       "patches": 387,
+       "shapes_ok": true,
+       "clips_ok": true,
+       "finite": true
+      }
+     }
+    },
+    {
+     "model": "ckpt:hcpya-mni/seed42",
+     "dir": "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/embeddings/affine/hcpya-mni/seed42",
+     "complete": true,
+     "ok": true,
+     "subjects": {
+      "dsSYN01__01": {
+       "ok": true,
+       "rows": 20,
+       "patches": 328,
+       "shapes_ok": true,
+       "clips_ok": true,
+       "finite": true
+      },
+      "dsSYN02__01": {
+       "ok": true,
+       "rows": 20,
+       "patches": 387,
+       "shapes_ok": true,
+       "clips_ok": true,
+       "finite": true
+      }
+     }
+    }
+   ],
+   "d_rigid_regress_vs_ext1_22373h": {
+    "dsSYN01__01": {
+     "bitwise": true,
+     "max_abs_diff": {}
+    },
+    "dsSYN02__01": {
+     "bitwise": false,
+     "max_abs_diff": {
+      "mean1024": 0.00934600830078125,
+      "temporal4096": 0.01050424575805664,
+      "meansd2048": 0.00934600830078125
+     }
+    }
+   },
+   "rigid_regress_extraction_complete": true
+  },
+  "K4": {
+   "features_affine": {
+    "n_subjects": 2,
+    "patches_out_of_abs_range": [
+     0,
+     0
+    ],
+    "seconds": 4.0,
+    "finite": {
+     "D2": true,
+     "Q1_absolute": true,
+     "Q1_normalized": true
+    },
+    "dense_finite": true,
+    "dense_n_arrays": 12
+   },
+   "features_rigid_existing": {
+    "n_subjects": 2,
+    "patches_out_of_abs_range": [
+     0,
+     0
+    ],
+    "seconds": 2.3,
+    "finite": {
+     "D2": true,
+     "Q1_absolute": true,
+     "Q1_normalized": true
+    },
+    "dense_finite": true,
+    "dense_n_arrays": 12
+   },
+   "transforms_saved": {
+    "dsSYN01__01": true,
+    "dsSYN02__01": true
+   }
+  },
+  "K6": {
+   "a_scopes_before_verify": [
+    {
+     "unit": "ext2-pilot-build-rigid-regress-20261208T125732",
+     "return_code": 0,
+     "memory.peak": "5149188096",
+     "oom_kill": 0,
+     "oom": 0
+    },
+    {
+     "unit": "ext2-pilot-extract-20261208T125953",
+     "return_code": 0,
+     "memory.peak": "2637119488",
+     "oom_kill": 0,
+     "oom": 0
+    },
+    {
+     "unit": "ext2-pilot-extract-20261208T130523",
+     "return_code": 1,
+     "memory.peak": "497242112",
+     "oom_kill": 0,
+     "oom": 0
+    },
+    {
+     "unit": "ext2-pilot-extract-20261208T130536",
+     "return_code": 0,
+     "memory.peak": "497987584",
+     "oom_kill": 0,
+     "oom": 0
+    },
+    {
+     "unit": "ext2-pilot-features-20261208T130507",
+     "return_code": 0,
+     "memory.peak": "1003839488",
+     "oom_kill": 0,
+     "oom": 0
+    },
+    {
+     "unit": "ext2-pilot-features-20261208T130547",
+     "return_code": 0,
+     "memory.peak": "990810112",
+     "oom_kill": 0,
+     "oom": 0
+    },
+    {
+     "unit": "ext2-pilot-noise-floor-20261208T125904",
+     "return_code": 0,
+     "memory.peak": "1823182848",
+     "oom_kill": 0,
+     "oom": 0
+    },
+    {
+     "unit": "ext2-pilot-select-affine-20261208T125951",
+     "return_code": 0,
+     "memory.peak": "647188480",
+     "oom_kill": 0,
+     "oom": 0
+    },
+    {
+     "unit": "ext2-pilot-verify-20261208T130514",
+     "return_code": 0,
+     "memory.peak": "897921024",
+     "oom_kill": 0,
+     "oom": 0
+    }
+   ],
+   "a_journal_oomd": {
+    "readable": true,
+    "n_kill_lines": 0,
+    "kill_lines": [],
+    "note": ""
+   },
+   "b_capacity": {
+    "S_shards_648": 68853760.0,
+    "X_transforms_648": 3368304.0,
+    "E_embeddings": 11956499,
+    "C_total": 84178563.0,
+    "ext1_shards_total": 62965760,
+    "affine_9_shards": 68853760,
+    "ext1_9_shards": 62965760,
+    "free_bytes_at_verify": 1118048305152,
+    "limit_0.8_free": 894438644121.6001
+   }
+  },
+  "report_only": {
+   "patch_counts": {
+    "rigid_ext1": {
+     "dsSYN01__01": 300,
+     "dsSYN02__01": 358
+    },
+    "affine": {
+     "dsSYN01__01": 328,
+     "dsSYN02__01": 387
+    },
+    "cv_rigid": 0.12465712251920898,
+    "cv_affine": 0.11669734290910855
+   },
+   "coordinate_features_D2": {
+    "rows_order": "features/<level>/subject_order.csv",
+    "rigid_existing": {
+     "n_patches": [
+      300.0,
+      358.0
+     ],
+     "coord_mean_x": [
+      1.6400000000000003,
+      2.3072625698324027
+     ],
+     "coord_mean_y": [
+      -2.6000000000000005,
+      -3.346368715083799
+     ],
+     "coord_mean_z": [
+      1.16,
+      2.2513966480446923
+     ],
+     "coord_sd_x": [
+      25.607623864779097,
+      27.420387611269902
+     ],
+     "coord_sd_y": [
+      31.320280969365506,
+      34.129111178443125
+     ],
+     "coord_sd_z": [
+      23.781808173475824,
+      25.6895612944614
+     ]
+    },
+    "affine": {
+     "n_patches": [
+      328.0,
+      387.0
+     ],
+     "coord_mean_x": [
+      1.0365853658536586,
+      0.7984496124031005
+     ],
+     "coord_mean_y": [
+      -1.7682926829268295,
+      -2.1937984496124026
+     ],
+     "coord_mean_z": [
+      3.097560975609755,
+      3.0310077519379846
+     ],
+     "coord_sd_x": [
+      28.851150850762387,
+      30.951670214532335
+     ],
+     "coord_sd_y": [
+      29.960868291696514,
+      31.35940137445273
+     ],
+     "coord_sd_z": [
+      24.754211150043016,
+      26.633294423571666
+     ]
+    },
+    "cv": {
+     "rigid_existing": {
+      "n_patches": 0.12465712251920898,
+      "coord_mean_x": null,
+      "coord_mean_y": null,
+      "coord_mean_z": null,
+      "coord_sd_x": 0.04834492194419678,
+      "coord_sd_y": 0.0606924777408162,
+      "coord_sd_z": 0.05453599458381631
+     },
+     "affine": {
+      "n_patches": 0.11669734290910855,
+      "coord_mean_x": null,
+      "coord_mean_y": null,
+      "coord_mean_z": null,
+      "coord_sd_x": 0.049672957217643345,
+      "coord_sd_y": 0.03225400775028095,
+      "coord_sd_z": 0.051713447083859325
+     }
+    },
+    "sd_across_subjects": {
+     "rigid_existing": {
+      "n_patches": 41.012193308819754,
+      "coord_mean_x": 0.47182588796045394,
+      "coord_mean_y": 0.5277623797012441,
+      "coord_mean_z": 0.7717339707966697,
+      "coord_sd_x": 1.28181753783278,
+      "coord_sd_y": 1.9861428880404128,
+      "coord_sd_z": 1.3489851686787
+     },
+     "affine": {
+      "n_patches": 41.71930009000631,
+      "coord_mean_x": 0.16838740610785738,
+      "coord_mean_y": 0.3008780130573497,
+      "coord_mean_z": 0.04706023576813384,
+      "coord_sd_x": 1.4852914861353825,
+      "coord_sd_y": 0.9889122265306478,
+      "coord_sd_z": 1.3287125251263245
+     }
+    }
+   },
+   "selection_rigid_vs_affine": {
+    "dsSYN01__01": {
+     "run_same": true,
+     "frames": [
+      "339",
+      "339"
+     ],
+     "candidate_blocks_M": [
+      "21",
+      "21"
+     ],
+     "k18_same": true,
+     "k16_same": true,
+     "run_rigid": "func_rest_0",
+     "run_affine": "func_rest_0"
+    },
+    "dsSYN02__01": {
+     "run_same": true,
+     "frames": [
+      "339",
+      "339"
+     ],
+     "candidate_blocks_M": [
+      "21",
+      "21"
+     ],
+     "k18_same": true,
+     "k16_same": true,
+     "run_rigid": "func_rest_0",
+     "run_affine": "func_rest_0"
+    }
+   },
+   "determinants_affine": {
+    "dsSYN01__01": 1.093751961440349,
+    "dsSYN02__01": 1.093751961440349
+   },
+   "build_records": {
+    "rigid_regress": {
+     "dsSYN01__01": {
+      "status": "ok",
+      "seconds": 45.0,
+      "max_child_rss_gib": 1.611,
+      "child_cpu_seconds": 42.0,
+      "bytes": {
+       "shard": 28078080,
+       "transforms": 5183,
+       "scratch_kept": 800147022
+      }
+     },
+     "dsSYN02__01": {
+      "status": "ok",
+      "seconds": 46.0,
+      "max_child_rss_gib": 1.611,
+      "child_cpu_seconds": 42.5,
+      "bytes": {
+       "shard": 34887680,
+       "transforms": 5183,
+       "scratch_kept": 802718047
+      }
+     }
+    },
+    "affine": {
+     "dsSYN01__01": {
+      "status": "ok",
+      "seconds": 45.1,
+      "max_child_rss_gib": 1.61,
+      "child_cpu_seconds": 41.9,
+      "bytes": {
+       "shard": 30699520,
+       "transforms": 5198,
+       "scratch_kept": 800321074
+      }
+     },
+     "dsSYN02__01": {
+      "status": "ok",
+      "seconds": 46.3,
+      "max_child_rss_gib": 1.613,
+      "child_cpu_seconds": 42.6,
+      "bytes": {
+       "shard": 38154240,
+       "transforms": 5198,
+       "scratch_kept": 802931110
+      }
+     }
+    },
+    "noise_floor": {
+     "dsSYN02__01": {
+      "status": "ok",
+      "seconds": 45.7,
+      "max_child_rss_gib": 1.61,
+      "child_cpu_seconds": 42.3,
+      "bytes": {
+       "shard": 34887680,
+       "transforms": 0,
+       "scratch_kept": 802718037
+      }
+     }
+    }
+   },
+   "extrapolation": {
+    "rigid_regress": {
+     "sum_seconds_9": 91.0,
+     "sum_ext1_seconds_9": 300.0,
+     "ratio_to_ext1": 0.30333333333333334,
+     "ext1_total_seconds_648": 300.0,
+     "hours_648_at_8_parallel": 0.003159722222222222,
+     "hours_648_at_12_parallel_ext1_count": 0.0021064814814814813,
+     "max_child_rss_gib": 1.611,
+     "bytes_mean": {
+      "shard": 31482880.0,
+      "transforms": 5183.0,
+      "scratch_kept": 801432534.5
+     }
+    },
+    "affine": {
+     "sum_seconds_9": 91.4,
+     "sum_ext1_seconds_9": 300.0,
+     "ratio_to_ext1": 0.3046666666666667,
+     "ext1_total_seconds_648": 300.0,
+     "hours_648_at_8_parallel": 0.0031736111111111114,
+     "hours_648_at_12_parallel_ext1_count": 0.002115740740740741,
+     "max_child_rss_gib": 1.613,
+     "bytes_mean": {
+      "shard": 34426880.0,
+      "transforms": 5198.0,
+      "scratch_kept": 801626092.0
+     }
+    }
+   },
+   "overlays": [
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/verify/overlays/dsSYN01__01_rigid_top_affine_bottom.png",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/verify/overlays/dsSYN02__01_rigid_top_affine_bottom.png"
+   ],
+   "q1_out_of_range": {
+    "affine": [
+     0,
+     0
+    ],
+    "rigid_existing": [
+     0,
+     0
+    ]
+   }
+  },
+  "evaluation_by_script": {
+   "K1": "b",
+   "K2_per_subject": {
+    "dsSYN01__01": true,
+    "dsSYN02__01": true
+   },
+   "K2": false,
+   "K3": true,
+   "K4": true,
+   "K5": true,
+   "K6a_before_verify": true,
+   "K6b": true,
+   "note": "computed by the script from the definitions; CC checks it in B2 (verify's own scope is in PILOT_COMPLETE.json)"
+  }
+ },
+ "k1_bitwise_synthetic": {
+  "created": "2026-12-08T12:59:05+09:00",
+  "definition": "artifacts/ext2_pilot_metric_definitions_v2.md 1-1, 1-2",
+  "n_bitwise": 1,
+  "n_subjects": 2,
+  "mismatching": [
+   "dsSYN02__01"
+  ],
+  "rebuilt_with_unchanged_builder": [
+   "dsSYN02__01"
+  ],
+  "subjects": [
+   {
+    "key": "dsSYN01__01",
+    "new": "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/rigid_regress/shards/train/native/dsSYN01__01.tar",
+    "existing": "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/pre/rigid_regress/shards/train/native/dsSYN01__01.tar",
+    "new_sha256": "4be0f38a42f705098f3f85b82c57dfdbfa064b42601cd6b94a931f3825781a8b",
+    "existing_sha256": "8fbbc25a0077014b573619900883a168de902f110367518cc61724e87c0dd662",
+    "member_names_equal": true,
+    "n_members": [
+     16,
+     16
+    ],
+    "differing_members": [],
+    "bundle_json": {
+     "label_keys_removed_from_existing": [
+      "age",
+      "sex"
+     ],
+     "label_keys_in_new": [],
+     "equal_after_removal": true,
+     "differing_keys": [],
+     "key_order_equal": true
+    },
+    "bitwise": true
+   },
+   {
+    "key": "dsSYN02__01",
+    "new": "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/rigid_regress/shards/train/native/dsSYN02__01.tar",
+    "existing": "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/pre/rigid_regress/shards/train/native/dsSYN02__01.tar",
+    "new_sha256": "236dc668132a2b31078b0089f681769edcef617c74676d4c214a88892c034d6a",
+    "existing_sha256": "478ba39b416d7207df1d14066e2fd140d63fc54244c57496506194a4765a4b94",
+    "member_names_equal": true,
+    "n_members": [
+     16,
+     16
+    ],
+    "differing_members": [
+     "dsSYN02__01__func_rest_0.values.npy",
+     "dsSYN02__01__func_rest_0.mean.npy",
+     "dsSYN02__01__func_rest_0.std.npy",
+     "dsSYN02__01__func_rest_0.json"
+    ],
+    "bundle_json": {
+     "label_keys_removed_from_existing": [
+      "age",
+      "sex"
+     ],
+     "label_keys_in_new": [],
+     "equal_after_removal": true,
+     "differing_keys": [],
+     "key_order_equal": true
+    },
+    "bitwise": false
+   }
+  ]
+ },
+ "scopes": [
+  {
+   "command": [
+    "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python",
+    "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py",
+    "build-stage",
+    "--config",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json",
+    "--levels",
+    "rigid_regress,affine"
+   ],
+   "return_code": 0,
+   "seconds": 92.0,
+   "ended": "2026-12-08T12:59:04+09:00",
+   "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-build-rigid-regress-20261208T125732.scope",
+   "memory.peak": "5149188096",
+   "memory.max": "25769803776",
+   "memory.swap.max": "0",
+   "memory.events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+   }
+  },
+  {
+   "command": [
+    "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+    "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py",
+    "_stage",
+    "extract",
+    "--config",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+   ],
+   "return_code": 0,
+   "seconds": 313.6,
+   "ended": "2026-12-08T13:05:07+09:00",
+   "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-extract-20261208T125953.scope",
+   "memory.peak": "2637119488",
+   "memory.max": "25769803776",
+   "memory.swap.max": "0",
+   "memory.events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+   }
+  },
+  {
+   "command": [
+    "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+    "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py",
+    "_stage",
+    "extract",
+    "--config",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+   ],
+   "return_code": 1,
+   "seconds": 12.7,
+   "ended": "2026-12-08T13:05:36+09:00",
+   "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-extract-20261208T130523.scope",
+   "memory.peak": "497242112",
+   "memory.max": "25769803776",
+   "memory.swap.max": "0",
+   "memory.events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+   }
+  },
+  {
+   "command": [
+    "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+    "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py",
+    "_stage",
+    "extract",
+    "--config",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+   ],
+   "return_code": 0,
+   "seconds": 10.9,
+   "ended": "2026-12-08T13:05:47+09:00",
+   "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-extract-20261208T130536.scope",
+   "memory.peak": "497987584",
+   "memory.max": "25769803776",
+   "memory.swap.max": "0",
+   "memory.events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+   }
+  },
+  {
+   "command": [
+    "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+    "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py",
+    "_stage",
+    "features",
+    "--config",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+   ],
+   "return_code": 0,
+   "seconds": 6.8,
+   "ended": "2026-12-08T13:05:14+09:00",
+   "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-features-20261208T130507.scope",
+   "memory.peak": "1003839488",
+   "memory.max": "8589934592",
+   "memory.swap.max": "0",
+   "memory.events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+   }
+  },
+  {
+   "command": [
+    "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+    "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py",
+    "_stage",
+    "features",
+    "--config",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+   ],
+   "return_code": 0,
+   "seconds": 6.7,
+   "ended": "2026-12-08T13:05:54+09:00",
+   "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-features-20261208T130547.scope",
+   "memory.peak": "990810112",
+   "memory.max": "8589934592",
+   "memory.swap.max": "0",
+   "memory.events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+   }
+  },
+  {
+   "command": [
+    "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python",
+    "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py",
+    "noise-floor",
+    "--config",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+   ],
+   "return_code": 0,
+   "seconds": 46.3,
+   "ended": "2026-12-08T12:59:51+09:00",
+   "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-noise-floor-20261208T125904.scope",
+   "memory.peak": "1823182848",
+   "memory.max": "17179869184",
+   "memory.swap.max": "0",
+   "memory.events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+   }
+  },
+  {
+   "command": [
+    "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+    "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py",
+    "_stage",
+    "select_affine",
+    "--config",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+   ],
+   "return_code": 0,
+   "seconds": 2.2,
+   "ended": "2026-12-08T12:59:53+09:00",
+   "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-select-affine-20261208T125951.scope",
+   "memory.peak": "647188480",
+   "memory.max": "8589934592",
+   "memory.swap.max": "0",
+   "memory.events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+   }
+  },
+  {
+   "command": [
+    "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+    "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py",
+    "_stage",
+    "verify",
+    "--config",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+   ],
+   "return_code": 0,
+   "seconds": 9.4,
+   "ended": "2026-12-08T13:05:23+09:00",
+   "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-verify-20261208T130514.scope",
+   "memory.peak": "897921024",
+   "memory.max": "12884901888",
+   "memory.swap.max": "0",
+   "memory.events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+   }
+  },
+  {
+   "command": [
+    "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+    "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py",
+    "_stage",
+    "verify",
+    "--config",
+    "/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json"
+   ],
+   "return_code": 0,
+   "seconds": 9.3,
+   "ended": "2026-12-08T13:06:03+09:00",
+   "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-verify-20261208T130554.scope",
+   "memory.peak": "898445312",
+   "memory.max": "12884901888",
+   "memory.swap.max": "0",
+   "memory.events": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+   }
+  }
+ ],
+ "all_ok": true,
+ "seconds_total": 627.0,
+ "log": [
+  "2026-12-08T12:55:43+09:00 1 synthetic raw rc=0",
+  "2026-12-08T12:56:30+09:00 2 stand-in existing shards (unchanged builder) rc={'dsSYN01__01': 0, 'dsSYN02__01': 0}",
+  "2026-12-08T12:56:32+09:00 2 stand-in selection {'included': ['dsSYN01__01', 'dsSYN02__01'], 'excluded': [], 'patches': {'dsSYN01__01': 300, 'dsSYN02__01': 358}, 'frames': {'dsSYN01__01': 339, 'dsSYN02__01': 339}}",
+  "2026-12-08T12:57:32+09:00 2 stand-in existing embeddings rc=0",
+  "2026-12-08T13:05:23+09:00 3 pilot rc=0 status=complete ",
+  "2026-12-08T13:06:03+09:00 4 stop rc=2 at extract; resume rc=0 complete"
+ ],
+ "log_tails": {
+  "logs/pre_build_dsSYN01__01.log": [
+   "2026-12-08 12:55:44,940 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 12:56:27,505 INFO readyneuro.builder.finalize: dsSYN01__01/native: func gm=35882 brain=66326 -> ship",
+   "2026-12-08 12:56:28,923 INFO readyneuro.builder.driver: dsSYN01__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 12:56:28,924 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 44.9}"
+  ],
+  "logs/pre_build_dsSYN02__01.log": [
+   "2026-12-08 12:55:44,943 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 12:56:28,255 INFO readyneuro.builder.finalize: dsSYN02__01/native: func gm=44307 brain=82419 -> ship",
+   "2026-12-08 12:56:30,168 INFO readyneuro.builder.driver: dsSYN02__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 12:56:30,169 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 46.2}"
+  ],
+  "logs/pre_extract.log": [
+   " \"n_tensors\": 196,",
+   " \"problems\": []",
+   "}",
+   "[extract] readyneuro-22373h/seed42 2/2 subjects, 53s",
+   "{",
+   " \"runtime_seconds\": 55.21891140937805,",
+   " \"peak_vram_gib\": 0.0,",
+   " \"determinism\": [",
+   "  {",
+   "   \"shard\": \"dsSYN01__01\",",
+   "   \"block_index\": 0,",
+   "   \"bitwise_identical\": true,",
+   "   \"max_abs_diff\": 0.0",
+   "  },",
+   "  {",
+   "   \"shard\": \"dsSYN02__01\",",
+   "   \"block_index\": 0,",
+   "   \"bitwise_identical\": true,",
+   "   \"max_abs_diff\": 0.0",
+   "  }",
+   " ],",
+   " \"n_subjects\": 2,",
+   " \"n_forwards\": 40",
+   "}",
+   "[extract] rigid_regress ckpt:readyneuro-22373h/seed42 {'checkpoint': 'readyneuro-22373h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 59.5s"
+  ],
+  "logs/setup.log": [
+   "=== 2026-12-08T12:55:36+09:00 /data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python -c import sys; sys.path.insert(0, '/home/test/CortexMAE-ReadyNeuro/research_tests'); import ext2_synthetic_v1 as s; from pathlib import Path; R = Path('/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/raw'); s.make_subject_raw(R, 'dsSYN01', '01', seed=21, n_frames=170, tr=2.0, scale=0.80); s.make_subject_raw(R, 'dsSYN02', '01', seed=22, n_frames=170, tr=2.0, scale=0.86); s.install_fake_bin(Path('/data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/fake_bin'), python='/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python')"
+  ],
+  "root/affine/logs/dsSYN01__01.log": [
+   "=== start 2026-12-08T12:58:19+09:00 prior=absent",
+   "2026-12-08 12:58:20,518 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 12:59:02,980 INFO readyneuro.builder.finalize: dsSYN01__01/MNI152NLin2009cAsym_affine: func gm=39219 brain=72521 -> ship",
+   "2026-12-08 12:59:04,579 INFO readyneuro.builder.driver: dsSYN01__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 12:59:04,580 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 45.1}"
+  ],
+  "root/affine/logs/dsSYN02__01.log": [
+   "=== start 2026-12-08T12:57:32+09:00 prior=absent",
+   "2026-12-08 12:57:33,907 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 12:58:17,126 INFO readyneuro.builder.finalize: dsSYN02__01/MNI152NLin2009cAsym_affine: func gm=48499 brain=90151 -> ship",
+   "2026-12-08 12:58:19,220 INFO readyneuro.builder.driver: dsSYN02__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 12:58:19,221 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 46.3}"
+  ],
+  "root/logs/build_rigid_regress.log": [
+   "=== 2026-12-08T12:57:32+09:00 /data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py build-stage --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json --levels rigid_regress,affine",
+   "[ext2-pilot-build] 4 builds, 2 in parallel, order: [('rigid_regress', 'dsSYN02__01'), ('affine', 'dsSYN02__01'), ('rigid_regress', 'dsSYN01__01'), ('affine', 'dsSYN01__01')]",
+   "[ext2-pilot-build] rigid_regress:dsSYN02__01 ok 46.3s (done 1, failed 0, running 1)",
+   "[ext2-pilot-build] affine:dsSYN02__01 ok 46.6s (done 2, failed 0, running 1)",
+   "[ext2-pilot-build] rigid_regress:dsSYN01__01 ok 45.3s (done 3, failed 0, running 1)",
+   "[ext2-pilot-build] affine:dsSYN01__01 ok 45.3s (done 4, failed 0, running 0)",
+   "[ext2-pilot-build] DONE: 4 ok/complete, 0 failed"
+  ],
+  "root/logs/ext2_pilot_v2.log": [
+   "2026-12-08T13:05:07+09:00 features: start (scope ext2-pilot-features-20261208T130507, MemoryMax 8 GiB, no swap); log /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/logs/features.log",
+   "2026-12-08T13:05:14+09:00 features: rc=0 inner=0 peak=1003839488 oom_kill=0 7s",
+   "2026-12-08T13:05:14+09:00 verify: start (scope ext2-pilot-verify-20261208T130514, MemoryMax 12 GiB, no swap); log /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/logs/verify.log",
+   "2026-12-08T13:05:23+09:00 verify: rc=0 inner=0 peak=897921024 oom_kill=0 9s",
+   "2026-12-08T13:05:23+09:00 COMPLETE -> /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/PILOT_COMPLETE.json",
+   "2026-12-08T13:05:23+09:00 start: run d5318b47582e45f9bb78b5534e519f01; stages ['build_rigid_regress', 'build_affine', 'noise_floor', 'select_affine', 'extract', 'features', 'verify']; root /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root",
+   "2026-12-08T13:05:23+09:00 build_rigid_regress: already ok, skipped",
+   "2026-12-08T13:05:23+09:00 build_affine: ok (built in the same scope ext2-pilot-build-rigid-regress-20261208T125732)",
+   "2026-12-08T13:05:23+09:00 noise_floor: already ok, skipped",
+   "2026-12-08T13:05:23+09:00 select_affine: already ok, skipped",
+   "2026-12-08T13:05:23+09:00 extract: start (scope ext2-pilot-extract-20261208T130523, MemoryMax 24 GiB, no swap); log /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/logs/extract.log",
+   "2026-12-08T13:05:36+09:00 extract: rc=1 inner=1 peak=497242112 oom_kill=0 13s",
+   "2026-12-08T13:05:36+09:00 STOPPED at extract: rc=1 inner=1; log /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/logs/extract.log; Traceback (most recent call last): | [extract] FAILED affine:ckpt:readyneuro-nonexistent/seed0; stopping the stage",
+   "2026-12-08T13:05:36+09:00 start: run b818e52d776845df940c7f258fdea3ac; stages ['build_rigid_regress', 'build_affine', 'noise_floor', 'select_affine', 'extract', 'features', 'verify']; root /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root",
+   "2026-12-08T13:05:36+09:00 build_rigid_regress: already ok, skipped",
+   "2026-12-08T13:05:36+09:00 build_affine: ok (built in the same scope ext2-pilot-build-rigid-regress-20261208T125732)",
+   "2026-12-08T13:05:36+09:00 noise_floor: already ok, skipped",
+   "2026-12-08T13:05:36+09:00 select_affine: already ok, skipped",
+   "2026-12-08T13:05:36+09:00 extract: start (scope ext2-pilot-extract-20261208T130536, MemoryMax 24 GiB, no swap); log /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/logs/extract.log",
+   "2026-12-08T13:05:47+09:00 extract: rc=0 inner=0 peak=497987584 oom_kill=0 11s",
+   "2026-12-08T13:05:47+09:00 features: start (scope ext2-pilot-features-20261208T130547, MemoryMax 8 GiB, no swap); log /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/logs/features.log",
+   "2026-12-08T13:05:54+09:00 features: rc=0 inner=0 peak=990810112 oom_kill=0 7s",
+   "2026-12-08T13:05:54+09:00 verify: start (scope ext2-pilot-verify-20261208T130554, MemoryMax 12 GiB, no swap); log /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/logs/verify.log",
+   "2026-12-08T13:06:03+09:00 verify: rc=0 inner=0 peak=898445312 oom_kill=0 9s",
+   "2026-12-08T13:06:03+09:00 COMPLETE -> /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/PILOT_COMPLETE.json"
+  ],
+  "root/logs/extract.log": [
+   "    rc = ex.main([\"--checkpoint\", ckpt])",
+   "  File \"/home/test/CortexMAE-ReadyNeuro/scripts/b31_extract_embeddings.py\", line 136, in main",
+   "    verification = verify_checkpoint(cfg, args.checkpoint)",
+   "  File \"/home/test/CortexMAE-ReadyNeuro/scripts/b31_extract_embeddings.py\", line 64, in verify_checkpoint",
+   "    entry = next(c for c in cfg[\"checkpoints\"] if c[\"id\"] == checkpoint)",
+   "StopIteration",
+   "[extract] affine:ckpt:readyneuro-nonexistent/seed0 end 2026-12-08T13:05:36+09:00 rc=1",
+   "[extract] FAILED affine:ckpt:readyneuro-nonexistent/seed0; stopping the stage",
+   "=== 2026-12-08T13:05:36+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage extract --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json",
+   "[extract] rigid_regress:ckpt:readyneuro-22373h/seed42 start 2026-12-08T13:05:36+09:00",
+   "[extract] rigid_regress ckpt:readyneuro-22373h/seed42 {'checkpoint': 'readyneuro-22373h/seed42', 'status': 'skipped (complete)'} 1.4s",
+   "[extract] rigid_regress:ckpt:readyneuro-22373h/seed42 end 2026-12-08T13:05:38+09:00 rc=0",
+   "[extract] affine:ckpt:readyneuro-22373h/seed42 start 2026-12-08T13:05:38+09:00",
+   "[extract] affine ckpt:readyneuro-22373h/seed42 {'checkpoint': 'readyneuro-22373h/seed42', 'status': 'skipped (complete)'} 1.4s",
+   "[extract] affine:ckpt:readyneuro-22373h/seed42 end 2026-12-08T13:05:40+09:00 rc=0",
+   "[extract] affine:random:101 start 2026-12-08T13:05:40+09:00",
+   "[extract] affine random:101 {'seed': 101, 'status': 'skipped (complete)'} 3.1s",
+   "[extract] affine:random:101 end 2026-12-08T13:05:43+09:00 rc=0",
+   "[extract] affine:ckpt:hcpya-native/seed42 start 2026-12-08T13:05:43+09:00",
+   "[extract] affine ckpt:hcpya-native/seed42 {'checkpoint': 'hcpya-native/seed42', 'status': 'skipped (complete)'} 1.4s",
+   "[extract] affine:ckpt:hcpya-native/seed42 end 2026-12-08T13:05:45+09:00 rc=0",
+   "[extract] affine:ckpt:hcpya-mni/seed42 start 2026-12-08T13:05:45+09:00",
+   "[extract] affine ckpt:hcpya-mni/seed42 {'checkpoint': 'hcpya-mni/seed42', 'status': 'skipped (complete)'} 1.4s",
+   "[extract] affine:ckpt:hcpya-mni/seed42 end 2026-12-08T13:05:47+09:00 rc=0",
+   "[extract] DONE"
+  ],
+  "root/logs/features.log": [
+   "=== 2026-12-08T13:05:07+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage features --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json",
+   "[features] page cache released for 2 of 2 shards streamed; peak_rss=1.12GiB",
+   "[features] affine: {'n_subjects': 2, 'patches_out_of_abs_range': [0, 0], 'seconds': 4.0, 'finite': {'D2': True, 'Q1_absolute': True, 'Q1_normalized': True}, 'dense_finite': True, 'dense_n_arrays': 12}",
+   "[features] page cache released for 2 of 2 shards streamed; peak_rss=1.12GiB",
+   "[features] rigid_existing: {'n_subjects': 2, 'patches_out_of_abs_range': [0, 0], 'seconds': 2.3, 'finite': {'D2': True, 'Q1_absolute': True, 'Q1_normalized': True}, 'dense_finite': True, 'dense_n_arrays': 12}",
+   "=== 2026-12-08T13:05:47+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage features --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json",
+   "[features] page cache released for 2 of 2 shards streamed; peak_rss=1.15GiB",
+   "[features] affine: {'n_subjects': 2, 'patches_out_of_abs_range': [0, 0], 'seconds': 4.0, 'finite': {'D2': True, 'Q1_absolute': True, 'Q1_normalized': True}, 'dense_finite': True, 'dense_n_arrays': 12}",
+   "[features] page cache released for 2 of 2 shards streamed; peak_rss=1.15GiB",
+   "[features] rigid_existing: {'n_subjects': 2, 'patches_out_of_abs_range': [0, 0], 'seconds': 2.3, 'finite': {'D2': True, 'Q1_absolute': True, 'Q1_normalized': True}, 'dense_finite': True, 'dense_n_arrays': 12}"
+  ],
+  "root/logs/noise_floor.log": [
+   "=== 2026-12-08T12:59:04+09:00 /data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py noise-floor --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json",
+   "[ext2-pilot-k1] dsSYN01__01 bitwise=True",
+   "[ext2-pilot-k1] dsSYN02__01 bitwise=False",
+   "[ext2-pilot-k1] rebuilding ['dsSYN02__01'] with the unchanged builder (23ddb77)",
+   "[ext2-pilot-build] noise_floor:dsSYN02__01 ok 46.0s (done 1, failed 0, running 0)"
+  ],
+  "root/logs/select_affine.log": [
+   "=== 2026-12-08T12:59:51+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage select_affine --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json",
+   "[select] 2/2 0s peak_rss=0.83GiB shards_released=1",
+   "[select] page cache released for 2 of 2 shards streamed",
+   "[select_affine] included 2 of 2; excluded []"
+  ],
+  "root/logs/verify.log": [
+   "=== 2026-12-08T13:05:14+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage verify --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json",
+   "[ext2-pilot-geometry] rigid_regress dsSYN01__01 ok=True",
+   "[ext2-pilot-geometry] rigid_regress dsSYN02__01 ok=True",
+   "[ext2-pilot-geometry] affine dsSYN01__01 ok=True",
+   "[ext2-pilot-geometry] affine dsSYN02__01 ok=True",
+   "[ext2-pilot-geometry] wrote /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/verify/geometry_metrics.json",
+   "[verify] wrote /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/verify/pilot_metrics.json; evaluation_by_script={\"K1\": \"b\", \"K2_per_subject\": {\"dsSYN01__01\": true, \"dsSYN02__01\": true}, \"K2\": false, \"K3\": true, \"K4\": true, \"K5\": true, \"K6a_before_verify\": true, \"K6b\": true, \"note\": \"computed by the script from the definitions; CC checks it in B2 (verify's own scope is in PILOT_COMPLETE.json)\"}",
+   "=== 2026-12-08T13:05:54+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage verify --config /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/pilot_config.json",
+   "[ext2-pilot-geometry] rigid_regress dsSYN01__01 ok=True",
+   "[ext2-pilot-geometry] rigid_regress dsSYN02__01 ok=True",
+   "[ext2-pilot-geometry] affine dsSYN01__01 ok=True",
+   "[ext2-pilot-geometry] affine dsSYN02__01 ok=True",
+   "[ext2-pilot-geometry] wrote /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/verify/geometry_metrics.json",
+   "[verify] wrote /data1/test/readyneuro/ext2/scratch/pilot_rehearsal_v2/root/verify/pilot_metrics.json; evaluation_by_script={\"K1\": \"b\", \"K2_per_subject\": {\"dsSYN01__01\": true, \"dsSYN02__01\": true}, \"K2\": false, \"K3\": true, \"K4\": true, \"K5\": true, \"K6a_before_verify\": true, \"K6b\": true, \"note\": \"computed by the script from the definitions; CC checks it in B2 (verify's own scope is in PILOT_COMPLETE.json)\"}"
+  ],
+  "root/noise_floor/logs/dsSYN02__01.log": [
+   "=== start 2026-12-08T12:59:05+09:00 prior=absent",
+   "2026-12-08 12:59:06,267 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 12:59:49,115 INFO readyneuro.builder.finalize: dsSYN02__01/native: func gm=44307 brain=82419 -> ship",
+   "2026-12-08 12:59:50,969 INFO readyneuro.builder.driver: dsSYN02__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 12:59:50,969 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 45.7}"
+  ],
+  "root/rigid_regress/logs/dsSYN01__01.log": [
+   "=== start 2026-12-08T12:58:19+09:00 prior=absent",
+   "2026-12-08 12:58:20,211 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 12:59:02,767 INFO readyneuro.builder.finalize: dsSYN01__01/native: func gm=35882 brain=66326 -> ship",
+   "2026-12-08 12:59:04,167 INFO readyneuro.builder.driver: dsSYN01__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 12:59:04,168 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 45.0}"
+  ],
+  "root/rigid_regress/logs/dsSYN02__01.log": [
+   "=== start 2026-12-08T12:57:32+09:00 prior=absent",
+   "2026-12-08 12:57:33,907 INFO readyneuro.builder.driver: openneuro: 1/1 work items to build (rest already shipped)",
+   "2026-12-08 12:58:17,017 INFO readyneuro.builder.finalize: dsSYN02__01/native: func gm=44307 brain=82419 -> ship",
+   "2026-12-08 12:58:18,901 INFO readyneuro.builder.driver: dsSYN02__01 -> 1 deliverable(s) [1 shipped, 0 failed, 0 in flight]",
+   "2026-12-08 12:58:18,902 INFO readyneuro.builder.driver: openneuro: 1 shipped, 0 failed",
+   "RESULT {\"status\": \"ok\", \"seconds\": 46.0}"
+  ]
+ }
+}

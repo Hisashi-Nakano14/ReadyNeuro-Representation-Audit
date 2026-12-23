@@ -1,0 +1,18 @@
+{
+ "verdict": "NEW-SUBJECT PIPELINE EQUIVALENCE: PASS (bitwise)",
+ "cpu_check_pass": true,
+ "gpu_tree_comparison": {
+  "files_compared": 108,
+  "files_missing_in_new": [],
+  "files_extra_in_new": [],
+  "arrays_compared": 843,
+  "arrays_equal": 843,
+  "arrays_missing": [],
+  "differing": [],
+  "all_bitwise": true
+ },
+ "runtime_seconds": 546.1289708614349,
+ "determinism_all_bitwise": true,
+ "criterion": "CPU check (selection, x, coord) and every array of clips/*.npz and qa_tokens/*.npy bitwise",
+ "created": "2026-12-01T09:02:58.664333+09:00"
+}

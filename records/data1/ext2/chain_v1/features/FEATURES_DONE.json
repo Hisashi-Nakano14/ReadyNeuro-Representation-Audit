@@ -1,0 +1,23 @@
+{
+ "started": "2026-12-12T13:40:04+09:00",
+ "ended": "2026-12-12T14:48:08+09:00",
+ "seconds": 4084.3,
+ "A": {
+  "n_subjects": 648,
+  "patches_out_of_abs_range": null,
+  "subjects_with_out_of_range": 612,
+  "patches_out_of_abs_range_total": 4725,
+  "finite": {
+   "D2": true,
+   "Q1_absolute": true,
+   "Q1_normalized": true
+  },
+  "dense_missing": 0,
+  "dense_finite_non_missing": true,
+  "scale_mismatch": 0
+ },
+ "R": {
+  "n_subjects": 648,
+  "dense_missing": 0
+ }
+}

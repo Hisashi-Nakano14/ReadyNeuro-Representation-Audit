@@ -1,0 +1,27 @@
+{
+ "targets": {
+  "ds004665": "Siemens",
+  "ds008507": "Siemens",
+  "ds008557": "Siemens",
+  "ds008579": "Siemens",
+  "ds008765": "Siemens",
+  "ds008844": "Philips",
+  "ds008919": "Philips",
+  "ds009062": "Siemens"
+ },
+ "class_counts": {
+  "Philips": 2,
+  "Siemens": 6
+ },
+ "distinct_assignments": 28,
+ "distinct_assignments_formula": "8!/(2!*6!) = 28",
+ "exact_min_p": 0.03571428571428571,
+ "exact_second_p": 0.07142857142857142,
+ "realized_perms_identical_to_observed": 32,
+ "realized_min_p": 0.03296703296703297,
+ "rule": "one-sided: p = (1 + #{null >= observed - 1e-12}) / (1 + 1000) (b31_posthoc_set3_v1.perm_p)",
+ "observed_p_range_21_feature_sets": [
+  0.33966033966033965,
+  0.942057942057942
+ ]
+}

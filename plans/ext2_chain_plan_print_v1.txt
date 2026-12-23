@@ -1,0 +1,109 @@
+EXT2 unattended chain v1: from the finished affine build to the preregistered analysis.
+
+Instruction: artifacts/CC_instruction_ext2_analysis_code_and_chain_v1.md (H6). Plan: artifacts/ext2_analysis_plan_v3.md
+(+ annex, + amendment 1); processing plan artifacts/ext2_processing_plan_v1.md. Run plan: artifacts/ext2_chain_run_plan_v1.md.
+
+The user starts it (section 6 of the instruction):
+  tmux new-session -d -s ext2_chain_v1 "cd /home/test/CortexMAE-ReadyNeuro && /home/test/CortexMAE-ReadyNeuro/.venv/bin/python       /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py --i-am-the-user-starting-a-long-job 2>&1 |       tee -a /data1/test/readyneuro/ext2/logs/ext2_chain_v1_console.log"
+Without the guard flag it prints the plan and the read-only start checks and exits; it writes nothing.
+
+Stages (each but wait_build in its own memory-limited user scope; systemd-run --user --scope -p MemoryMax -p MemorySwapMax=0):
+  wait_build       every 5 min: build_affine_v1/BUILD_COMPLETE.json -> go on; BUILD_ABORTED.json -> stop with its reason
+  build_check      counts, build canary, E1 (failed_list) / E3 / E4 (QC); stop at >= 33 ineligible          (no label)
+  select_A         ext1's frozen selection on the A shards; E2 (selected-run coverage < 0.60) / E5; R vs A time selection
+  extract_A        24 models (13 + 5 random-init + 6 HCPYA), 2 GPUs, ext1's 2-part scheme (1 process per GPU);
+                   canary: after each of the 4 pilot models, the 9 pilot subjects bitwise vs pilot v2         (no label)
+  extract_R_hcpya  6 HCPYA models on ext1's 648 (R)                                                            (no label)
+  verify           counts, shapes, NaN / Inf of every embedding file                                           (no label)
+  features         scripts/ext2_features_v1.py                                                                 (no label)
+  analyze          scripts/ext2_analysis_v1.py analyze (b31-probe venv)                                      (READS LABELS)
+Records: <root>/CHAIN_STATUS.json (short), <root>/CHAIN_COMPLETE.json, <root>/CHAIN_STOPPED.json (the chain refuses to
+start while it exists). The same command resumes: finished stages are skipped, finished models are skipped by the frozen
+extraction (incomplete outputs are moved aside, never deleted), partial select / features outputs are moved aside.
+
+root: /data1/test/readyneuro/ext2/chain_v1
+
+stages (command; memory limit; expected hours):
+  wait_build       every 300 s; until the build ends (BUILD_COMPLETE.json)
+  build_check      MemoryMax=8G  expected: < 0.1 h
+      OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage build_check --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json
+  select_A         MemoryMax=24G  expected: about 0.9 h
+      OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage select_A --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json
+  extract_A        MemoryMax=100G  expected: about 12.9 (12 models per GPU x about 64 min) h
+      HF_HUB_OFFLINE=1 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A
+  extract_R_hcpya  MemoryMax=100G  expected: about 3.2 (3 per GPU) h
+      HF_HUB_OFFLINE=1 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level R_hcpya
+  verify           MemoryMax=24G  expected: about 0.2 h
+      OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage verify --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json
+  features         MemoryMax=32G  expected: about 1.1 h
+      OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_features_v1.py run --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json
+  analyze          MemoryMax=96G  expected: about 0.8 h
+      OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 CUDA_VISIBLE_DEVICES= /data1/test/venvs/b31-probe/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_analysis_v1.py analyze --config /data1/test/readyneuro/ext2/chain_v1/analysis_config.json
+
+extraction parts (GPU: models in order):
+  A part 0 GPU 0: ckpt:readyneuro-22373h/seed42, random:101, ckpt:hcpya-native/seed42, ckpt:hcpya-mni/seed42, ckpt:readyneuro-2984h/seed43, ckpt:readyneuro-5919h/seed43, ckpt:readyneuro-11837h/seed43, ckpt:readyneuro-22373h/seed44, random:303, random:505, ckpt:hcpya-native/seed44, ckpt:hcpya-mni/seed44
+  A part 1 GPU 1: ckpt:readyneuro-747h/seed42, ckpt:readyneuro-747h/seed43, ckpt:readyneuro-1520h/seed42, ckpt:readyneuro-1520h/seed43, ckpt:readyneuro-2984h/seed42, ckpt:readyneuro-5919h/seed42, ckpt:readyneuro-11837h/seed42, ckpt:readyneuro-22373h/seed43, random:202, random:404, ckpt:hcpya-native/seed43, ckpt:hcpya-mni/seed43
+  R_hcpya part 0 GPU 0: ckpt:hcpya-native/seed42, ckpt:hcpya-mni/seed42, ckpt:hcpya-mni/seed44
+  R_hcpya part 1 GPU 1: ckpt:hcpya-native/seed43, ckpt:hcpya-native/seed44, ckpt:hcpya-mni/seed43
+
+start checks (read-only now; repeated at the start):
+  [ok] tag ext2-analysis-plan-v3 
+  [ok] tag ext2-analysis-plan-v3-amend1 
+  [ok] tag ext2-analysis-code-freeze-v1 
+  [ok] tag ext2-chain-v1 
+  [ok] code identical to ext2-chain-v1 (23 files) 
+  [ok] weights main:readyneuro-747h/seed42 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-747h/seed43 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-1520h/seed42 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-1520h/seed43 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-2984h/seed42 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-2984h/seed43 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-5919h/seed42 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-5919h/seed43 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-11837h/seed42 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-11837h/seed43 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-22373h/seed42 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-22373h/seed43 present (sha256 checked at the start) 
+  [ok] weights main:readyneuro-22373h/seed44 present (sha256 checked at the start) 
+  [ok] weights hcpya:hcpya-native/seed42 present (sha256 checked at the start) 
+  [ok] weights hcpya:hcpya-native/seed43 present (sha256 checked at the start) 
+  [ok] weights hcpya:hcpya-native/seed44 present (sha256 checked at the start) 
+  [ok] weights hcpya:hcpya-mni/seed42 present (sha256 checked at the start) 
+  [ok] weights hcpya:hcpya-mni/seed43 present (sha256 checked at the start) 
+  [ok] weights hcpya:hcpya-mni/seed44 present (sha256 checked at the start) 
+  [ok] R embeddings readyneuro-747h/seed42 648 files
+  [ok] R embeddings readyneuro-747h/seed43 648 files
+  [ok] R embeddings readyneuro-1520h/seed42 648 files
+  [ok] R embeddings readyneuro-1520h/seed43 648 files
+  [ok] R embeddings readyneuro-2984h/seed42 648 files
+  [ok] R embeddings readyneuro-2984h/seed43 648 files
+  [ok] R embeddings readyneuro-5919h/seed42 648 files
+  [ok] R embeddings readyneuro-5919h/seed43 648 files
+  [ok] R embeddings readyneuro-11837h/seed42 648 files
+  [ok] R embeddings readyneuro-11837h/seed43 648 files
+  [ok] R embeddings readyneuro-22373h/seed42 648 files
+  [ok] R embeddings readyneuro-22373h/seed43 648 files
+  [ok] R embeddings readyneuro-22373h/seed44 648 files
+  [ok] R embeddings random seed101 648 files
+  [ok] R embeddings random seed202 648 files
+  [ok] R embeddings random seed303 648 files
+  [ok] R embeddings random seed404 648 files
+  [ok] R embeddings random seed505 648 files
+  [ok] ext1 selection final_runs.csv 
+  [ok] ext1 selection final_clips_k18.csv 
+  [ok] ext1 selection final_clips_k16.csv 
+  [ok] ext1 features D2.npy 
+  [ok] ext1 features Q1_absolute.npy 
+  [ok] ext1 features Q1_normalized.npy 
+  [ok] ext1 features subject_order.csv 
+  [ok] ext1 result record (folds / 3.10) present 
+  [ok] cohort list sha256 
+  [ok] canary subjects (9) 
+  [ok] 2 GPUs visible 2
+  [ok] /data1 free >= 60 GB 1038 GB
+  [ok] no ext2 chain scope running 
+  [ok] no CHAIN_STOPPED.json (rename it to resume after a stop) 
+  [ok] python /home/test/CortexMAE-ReadyNeuro/.venv/bin/python 
+  [ok] python /data1/test/venvs/b31-probe/bin/python 
+
+not started: the user adds --i-am-the-user-starting-a-long-job. Nothing was written.

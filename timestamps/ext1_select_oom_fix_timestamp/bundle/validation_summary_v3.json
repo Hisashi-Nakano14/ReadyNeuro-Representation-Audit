@@ -1,0 +1,17 @@
+{
+ "code": "scripts/ext1_analysis_v3.py",
+ "verdict": "EXT1 CODE VALIDATION (v3): PASS",
+ "items": {
+  "selection (run/clip CSVs, qc_subject state) equal to frozen b31": true,
+  "inputs x bitwise (2582 blocks)": true,
+  "coord bitwise (105)": true,
+  "D2 features (105 subjects) bitwise": true,
+  "Q1 absolute bitwise": true,
+  "Q1 normalized bitwise": true,
+  "subject order equal": true,
+  "sex pooled BA equal (21 feature sets, U5a, seed 31005)": true,
+  "study probe readyneuro-747h/seed42 BA and n_correct equal": true,
+  "study probe readyneuro-22373h/seed42 BA and n_correct equal": true
+ },
+ "created": "2026-12-07"
+}

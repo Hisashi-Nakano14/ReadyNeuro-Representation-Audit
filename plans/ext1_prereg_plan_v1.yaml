@@ -1,0 +1,35 @@
+plan: ext1_prereg_v1
+created: 2026-12-01
+instruction: artifacts/CC_instruction_ext1_prereg_and_acquisition_prep_v1.md
+instruction_sha256: 9aa66ab114962fd094d1eed4822691906ff1cd2119e957aca0d15271aae4ad10
+freeze_tag: ext1-prereg-freeze-v1
+studies: [ds008579, ds008985, ds008765, ds004665, ds008919, ds009062, ds008557, ds008942, ds008844, ds008507]
+excluded_study: {ds007544: "same project as ds008557 (possible participant overlap); published right after the index freeze"}
+eligibility: [binary sex clear (participants sex|gender, b31 norm_sex), ">= 1 rest_plain BOLD (filename task label)", ">= 1 anat *_T1w.nii*"]
+selection_by_model_output: false
+included: frozen qc_subject + run_rule_v2 + even_blocks, K = 18
+study_retention: {F_min: 5, M_min: 5, counted_on: included subjects}
+stop_rule: {if_retained_studies_lt: 8, label: "EXT1 = STOP", relax: never}
+input:
+  raw: rest_plain BOLD + applicable *_bold.json sidecars + the builder's T1w (first sorted *_T1w.nii*); only if R3 RUN INDEPENDENCE PASS
+  preprocessing: {readyneuro_commit: 23ddb7754cbd902ff382baeac67f09e6c8b9d4e8, freesurfer: 8.2.0, fsl_mcflirt: "2111.0", ants: 2.6.5, code_and_rules_unchanged: true}
+  item_construction: builder functions on the restricted local files (sort, min_frames 50, max 20 runs, FOV 100 mm, run_tr, participants_meta)
+  limitation: "preprocessing does not reproduce the public inputs bitwise (pilot PASS (functional))"
+features:
+  pretrained: 13 checkpoints mean1024_K18
+  random_init: {seeds: [101, 202, 303, 404, 505], rep: mean1024_K18}
+  D2: b31 18 simple statistics
+  Q1: {absolute: {x: [-77, 67], y: [-115, 77], z: [-49, 71], out_of_range: edge cell}, normalized: true}
+folds:
+  outer: {k: 5, strata: study x sex, order: "sha256(study_id|subject_id|sex|ext1-fold-v1) ascending", assign: "i mod 5"}
+  inner: {k: 4, within: outer training side, order: "sha256(study_id|subject_id|sex|ext1-inner-v1) ascending", assign: "i mod 4"}
+  probe: b31 primary (StandardScaler, same logistic regression, same C grid and selection)
+hypotheses:
+  H1: {metric: OOF balanced accuracy over retained studies, confirmed_if_all: ["(a) >= 7/13: pretrained - 5-seed random-init mean >= 0.095238 AND >= 4/5 seeds pretrained > seed", "(b) >= 7/13: pretrained - D2 >= 0.095238", "(c) >= 7/13: pretrained - max(Q1 abs, Q1 norm) >= 0.095238"]}
+  H2: {method: b31 U5 (leave-one-study-out, study-balanced centroid, pooled BA, within-study sex permutation x1000), seed: 41005, confirmed_if_all: ["(a) D2 BA >= 0.60 AND p <= 0.05", "(b) >= 7/13: pretrained - D2 < 0.05"]}
+  asymmetry: "ASYMMETRY CONFIRMED only if H1 CONFIRMED and H2 CONFIRMED"
+  H3: {secondary: true, method: b31 U4 (unseen-study Manufacturer, study-level permutation x1000), seed: 41004, normalisation: "upper-case; contains SIEMENS -> Siemens; contains PHILIPS -> Philips; starts with GE -> GE", label_if_p_le_0.05: manufacturer decodable in unseen studies}
+  descriptive: [13-checkpoint values and scale seed means, few-shot (U2; seed string ext1-fewshot-v1), U1 (seed 41001), Q1 abs/norm sex, pretrained sex]
+thresholds: {material: 0.095238, h2_ba: 0.60, h2_diff: 0.05, p: 0.05, tolerance: 1.0e-12}
+not_done: [causal-reliance, scale trend tests, unlisted analyses after results (exploratory only, reported separately)]
+records: [each analysis once, deviations via amendment + new tag, user records the prereg at a third-party timestamped location before embedding extraction]

@@ -1,0 +1,2433 @@
+{
+ "verdict": "SHARD: NOT BITWISE",
+ "criteria": "artifacts/ext1_pipeline_pilot_criteria_v1.md (e7e377d)",
+ "subjects": [
+  {
+   "key": "ds000030__11104",
+   "members_public": 44,
+   "members_rebuilt": 44,
+   "only_in_public": [],
+   "only_in_rebuilt": [],
+   "members": {
+    "ds000030__11104.bold_affine.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      4,
+      4
+     ],
+     "shape_rebuilt": [
+      4,
+      4
+     ],
+     "dtype_public": "float32",
+     "dtype_rebuilt": "float32",
+     "array_equal": true
+    },
+    "ds000030__11104.bold_cortical_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds000030__11104.bold_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds000030__11104.bold_idx.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "int32",
+     "dtype_rebuilt": "int32",
+     "array_equal": true
+    },
+    "ds000030__11104.bold_seg.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "int16",
+     "dtype_rebuilt": "int16",
+     "array_equal": false
+    },
+    "ds000030__11104.json": {
+     "bytes_equal": true,
+     "content_equal": true,
+     "keys_differing": []
+    },
+    "ds000030__11104.t1_affine.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      4,
+      4
+     ],
+     "shape_rebuilt": [
+      4,
+      4
+     ],
+     "dtype_public": "float32",
+     "dtype_rebuilt": "float32",
+     "array_equal": true
+    },
+    "ds000030__11104.t1_cortical_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1601757
+     ],
+     "shape_rebuilt": [
+      1601760
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds000030__11104.t1_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1601757
+     ],
+     "shape_rebuilt": [
+      1601760
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds000030__11104.t1_idx.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1601757
+     ],
+     "shape_rebuilt": [
+      1601760
+     ],
+     "dtype_public": "int32",
+     "dtype_rebuilt": "int32",
+     "array_equal": false
+    },
+    "ds000030__11104.t1_seg.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1601757
+     ],
+     "shape_rebuilt": [
+      1601760
+     ],
+     "dtype_public": "int16",
+     "dtype_rebuilt": "int16",
+     "array_equal": false
+    },
+    "ds000030__11104.t1_values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1601757
+     ],
+     "shape_rebuilt": [
+      1601760
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000030__11104__func_bart_0.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000030__11104__func_bart_0.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_bart_0.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_bart_0.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000,
+      533
+     ],
+     "shape_rebuilt": [
+      200000,
+      533
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000030__11104__func_bht_1.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000030__11104__func_bht_1.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_bht_1.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_bht_1.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000,
+      157
+     ],
+     "shape_rebuilt": [
+      200000,
+      157
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000030__11104__func_pamenc_2.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000030__11104__func_pamenc_2.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_pamenc_2.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_pamenc_2.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000,
+      483
+     ],
+     "shape_rebuilt": [
+      200000,
+      483
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000030__11104__func_pamret_3.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000030__11104__func_pamret_3.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_pamret_3.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_pamret_3.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000,
+      535
+     ],
+     "shape_rebuilt": [
+      200000,
+      535
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000030__11104__func_rest_4.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000030__11104__func_rest_4.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_rest_4.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_rest_4.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000,
+      303
+     ],
+     "shape_rebuilt": [
+      200000,
+      303
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000030__11104__func_scap_5.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000030__11104__func_scap_5.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_scap_5.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_scap_5.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000,
+      581
+     ],
+     "shape_rebuilt": [
+      200000,
+      581
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000030__11104__func_stopsignal_6.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000030__11104__func_stopsignal_6.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_stopsignal_6.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_stopsignal_6.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000,
+      367
+     ],
+     "shape_rebuilt": [
+      200000,
+      367
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000030__11104__func_taskswitch_7.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000030__11104__func_taskswitch_7.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_taskswitch_7.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000
+     ],
+     "shape_rebuilt": [
+      200000
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000030__11104__func_taskswitch_7.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      200000,
+      415
+     ],
+     "shape_rebuilt": [
+      200000,
+      415
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    }
+   },
+   "bold_voxels": {
+    "public": 200000,
+    "rebuilt": 200000,
+    "common": 200000,
+    "index_arrays_equal": true
+   },
+   "cortical_mask_dice_bold": 0.9999871376019345,
+   "cortical_mask_dice_t1": 0.9999919718823206,
+   "t1_values_common": {
+    "max_abs_diff": 1.0,
+    "pearson": 0.9999998531770669
+   },
+   "runs": {
+    "func_bart_0": {
+     "frames_public": 533,
+     "frames_rebuilt": 533,
+     "bitwise": false,
+     "max_abs_diff_common": 1.0,
+     "pearson_common": 0.9999997070657773,
+     "frac_equal_common": 0.9992881238273921
+    },
+    "func_bht_1": {
+     "frames_public": 157,
+     "frames_rebuilt": 157,
+     "bitwise": false,
+     "max_abs_diff_common": 1.0,
+     "pearson_common": 0.9999996941595787,
+     "frac_equal_common": 0.9991302547770701
+    },
+    "func_pamenc_2": {
+     "frames_public": 483,
+     "frames_rebuilt": 483,
+     "bitwise": false,
+     "max_abs_diff_common": 1.0,
+     "pearson_common": 0.9999995380310532,
+     "frac_equal_common": 0.9989385610766045
+    },
+    "func_pamret_3": {
+     "frames_public": 535,
+     "frames_rebuilt": 535,
+     "bitwise": false,
+     "max_abs_diff_common": 1.0,
+     "pearson_common": 0.9999997468307686,
+     "frac_equal_common": 0.9993238411214953
+    },
+    "func_rest_4": {
+     "frames_public": 303,
+     "frames_rebuilt": 303,
+     "bitwise": false,
+     "max_abs_diff_common": 99.0,
+     "pearson_common": 0.9999996800765096,
+     "frac_equal_common": 0.9994587623762377
+    },
+    "func_scap_5": {
+     "frames_public": 581,
+     "frames_rebuilt": 581,
+     "bitwise": false,
+     "max_abs_diff_common": 106.0,
+     "pearson_common": 0.9999995626027486,
+     "frac_equal_common": 0.9989931755593804
+    },
+    "func_stopsignal_6": {
+     "frames_public": 367,
+     "frames_rebuilt": 367,
+     "bitwise": false,
+     "max_abs_diff_common": 94.0,
+     "pearson_common": 0.9999989186803204,
+     "frac_equal_common": 0.999257438692098
+    },
+    "func_taskswitch_7": {
+     "frames_public": 415,
+     "frames_rebuilt": 415,
+     "bitwise": false,
+     "max_abs_diff_common": 1.0,
+     "pearson_common": 0.9999996936592053,
+     "frac_equal_common": 0.9992509879518072
+    }
+   },
+   "patches": {
+    "n_public": 794,
+    "n_rebuilt": 794,
+    "common_grid_centers": 794,
+    "grid_centers_equal": true,
+    "world_centers_equal": true,
+    "world_centers_max_abs_diff_mm": 0.0
+   },
+   "bitwise": false
+  },
+  {
+   "key": "ds000201__9094",
+   "members_public": 52,
+   "members_rebuilt": 52,
+   "only_in_public": [],
+   "only_in_rebuilt": [],
+   "members": {
+    "ds000201__9094.bold_affine.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      4,
+      4
+     ],
+     "shape_rebuilt": [
+      4,
+      4
+     ],
+     "dtype_public": "float32",
+     "dtype_rebuilt": "float32",
+     "array_equal": true
+    },
+    "ds000201__9094.bold_cortical_gm.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": true
+    },
+    "ds000201__9094.bold_gm.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": true
+    },
+    "ds000201__9094.bold_idx.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "int32",
+     "dtype_rebuilt": "int32",
+     "array_equal": true
+    },
+    "ds000201__9094.bold_seg.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "int16",
+     "dtype_rebuilt": "int16",
+     "array_equal": true
+    },
+    "ds000201__9094.json": {
+     "bytes_equal": true,
+     "content_equal": true,
+     "keys_differing": []
+    },
+    "ds000201__9094.t1_affine.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      4,
+      4
+     ],
+     "shape_rebuilt": [
+      4,
+      4
+     ],
+     "dtype_public": "float32",
+     "dtype_rebuilt": "float32",
+     "array_equal": true
+    },
+    "ds000201__9094.t1_cortical_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1117936
+     ],
+     "shape_rebuilt": [
+      1117936
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds000201__9094.t1_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1117936
+     ],
+     "shape_rebuilt": [
+      1117936
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds000201__9094.t1_idx.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      1117936
+     ],
+     "shape_rebuilt": [
+      1117936
+     ],
+     "dtype_public": "int32",
+     "dtype_rebuilt": "int32",
+     "array_equal": true
+    },
+    "ds000201__9094.t1_seg.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1117936
+     ],
+     "shape_rebuilt": [
+      1117936
+     ],
+     "dtype_public": "int16",
+     "dtype_rebuilt": "int16",
+     "array_equal": false
+    },
+    "ds000201__9094.t1_values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1117936
+     ],
+     "shape_rebuilt": [
+      1117936
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000201__9094__func_arrows_0.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000201__9094__func_arrows_0.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_arrows_0.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_arrows_0.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753,
+      1153
+     ],
+     "shape_rebuilt": [
+      139753,
+      1153
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000201__9094__func_arrows_5.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000201__9094__func_arrows_5.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_arrows_5.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_arrows_5.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753,
+      1084
+     ],
+     "shape_rebuilt": [
+      139753,
+      1084
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000201__9094__func_faces_1.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000201__9094__func_faces_1.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_faces_1.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_faces_1.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753,
+      523
+     ],
+     "shape_rebuilt": [
+      139753,
+      523
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000201__9094__func_faces_6.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000201__9094__func_faces_6.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_faces_6.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_faces_6.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753,
+      496
+     ],
+     "shape_rebuilt": [
+      139753,
+      496
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000201__9094__func_hands_2.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000201__9094__func_hands_2.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_hands_2.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_hands_2.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753,
+      598
+     ],
+     "shape_rebuilt": [
+      139753,
+      598
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000201__9094__func_hands_7.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000201__9094__func_hands_7.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_hands_7.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_hands_7.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753,
+      589
+     ],
+     "shape_rebuilt": [
+      139753,
+      589
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000201__9094__func_rest_3.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000201__9094__func_rest_3.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_rest_3.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_rest_3.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753,
+      478
+     ],
+     "shape_rebuilt": [
+      139753,
+      478
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000201__9094__func_rest_8.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000201__9094__func_rest_8.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_rest_8.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_rest_8.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753,
+      478
+     ],
+     "shape_rebuilt": [
+      139753,
+      478
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000201__9094__func_sleepiness_4.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000201__9094__func_sleepiness_4.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_sleepiness_4.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_sleepiness_4.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753,
+      498
+     ],
+     "shape_rebuilt": [
+      139753,
+      498
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000201__9094__func_sleepiness_9.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000201__9094__func_sleepiness_9.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_sleepiness_9.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753
+     ],
+     "shape_rebuilt": [
+      139753
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000201__9094__func_sleepiness_9.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      139753,
+      498
+     ],
+     "shape_rebuilt": [
+      139753,
+      498
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    }
+   },
+   "bold_voxels": {
+    "public": 139753,
+    "rebuilt": 139753,
+    "common": 139753,
+    "index_arrays_equal": true
+   },
+   "cortical_mask_dice_bold": 1.0,
+   "cortical_mask_dice_t1": 0.9999975665488066,
+   "t1_values_common": {
+    "max_abs_diff": 1.0,
+    "pearson": 0.9999999167300158
+   },
+   "runs": {
+    "func_arrows_0": {
+     "frames_public": 1153,
+     "frames_rebuilt": 1153,
+     "bitwise": false,
+     "max_abs_diff_common": 118.0,
+     "pearson_common": 0.9999993797824962,
+     "frac_equal_common": 0.9993563604091021
+    },
+    "func_arrows_5": {
+     "frames_public": 1084,
+     "frames_rebuilt": 1084,
+     "bitwise": false,
+     "max_abs_diff_common": 136.0,
+     "pearson_common": 0.9999987983445103,
+     "frac_equal_common": 0.9988279730635993
+    },
+    "func_faces_1": {
+     "frames_public": 523,
+     "frames_rebuilt": 523,
+     "bitwise": false,
+     "max_abs_diff_common": 102.0,
+     "pearson_common": 0.9999994608827567,
+     "frac_equal_common": 0.9993592218470011
+    },
+    "func_faces_6": {
+     "frames_public": 496,
+     "frames_rebuilt": 496,
+     "bitwise": false,
+     "max_abs_diff_common": 65.0,
+     "pearson_common": 0.9999992675742421,
+     "frac_equal_common": 0.9992794314762243
+    },
+    "func_hands_2": {
+     "frames_public": 598,
+     "frames_rebuilt": 598,
+     "bitwise": false,
+     "max_abs_diff_common": 1.0,
+     "pearson_common": 0.9999997761938803,
+     "frac_equal_common": 0.9996658222640149
+    },
+    "func_hands_7": {
+     "frames_public": 589,
+     "frames_rebuilt": 589,
+     "bitwise": false,
+     "max_abs_diff_common": 119.0,
+     "pearson_common": 0.9999986598870277,
+     "frac_equal_common": 0.9990714396100994
+    },
+    "func_rest_3": {
+     "frames_public": 478,
+     "frames_rebuilt": 478,
+     "bitwise": false,
+     "max_abs_diff_common": 79.0,
+     "pearson_common": 0.9999997196847678,
+     "frac_equal_common": 0.9995334266819281
+    },
+    "func_rest_8": {
+     "frames_public": 478,
+     "frames_rebuilt": 478,
+     "bitwise": false,
+     "max_abs_diff_common": 68.0,
+     "pearson_common": 0.9999996668994457,
+     "frac_equal_common": 0.9994344325420279
+    },
+    "func_sleepiness_4": {
+     "frames_public": 498,
+     "frames_rebuilt": 498,
+     "bitwise": false,
+     "max_abs_diff_common": 1.0,
+     "pearson_common": 0.9999997288896341,
+     "frac_equal_common": 0.9992891790700041
+    },
+    "func_sleepiness_9": {
+     "frames_public": 498,
+     "frames_rebuilt": 498,
+     "bitwise": false,
+     "max_abs_diff_common": 81.0,
+     "pearson_common": 0.9999993326881604,
+     "frac_equal_common": 0.999029368998322
+    }
+   },
+   "patches": {
+    "n_public": 551,
+    "n_rebuilt": 551,
+    "common_grid_centers": 551,
+    "grid_centers_equal": true,
+    "world_centers_equal": true,
+    "world_centers_max_abs_diff_mm": 0.0
+   },
+   "bitwise": false
+  },
+  {
+   "key": "ds000221__010284",
+   "members_public": 16,
+   "members_rebuilt": 16,
+   "only_in_public": [],
+   "only_in_rebuilt": [],
+   "members": {
+    "ds000221__010284.bold_affine.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      4,
+      4
+     ],
+     "shape_rebuilt": [
+      4,
+      4
+     ],
+     "dtype_public": "float32",
+     "dtype_rebuilt": "float32",
+     "array_equal": true
+    },
+    "ds000221__010284.bold_cortical_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      188948
+     ],
+     "shape_rebuilt": [
+      188948
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds000221__010284.bold_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      188948
+     ],
+     "shape_rebuilt": [
+      188948
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds000221__010284.bold_idx.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      188948
+     ],
+     "shape_rebuilt": [
+      188948
+     ],
+     "dtype_public": "int32",
+     "dtype_rebuilt": "int32",
+     "array_equal": true
+    },
+    "ds000221__010284.bold_seg.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      188948
+     ],
+     "shape_rebuilt": [
+      188948
+     ],
+     "dtype_public": "int16",
+     "dtype_rebuilt": "int16",
+     "array_equal": false
+    },
+    "ds000221__010284.json": {
+     "bytes_equal": true,
+     "content_equal": true,
+     "keys_differing": []
+    },
+    "ds000221__010284.t1_affine.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      4,
+      4
+     ],
+     "shape_rebuilt": [
+      4,
+      4
+     ],
+     "dtype_public": "float32",
+     "dtype_rebuilt": "float32",
+     "array_equal": true
+    },
+    "ds000221__010284.t1_cortical_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1511881
+     ],
+     "shape_rebuilt": [
+      1511882
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds000221__010284.t1_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1511881
+     ],
+     "shape_rebuilt": [
+      1511882
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds000221__010284.t1_idx.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1511881
+     ],
+     "shape_rebuilt": [
+      1511882
+     ],
+     "dtype_public": "int32",
+     "dtype_rebuilt": "int32",
+     "array_equal": false
+    },
+    "ds000221__010284.t1_seg.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1511881
+     ],
+     "shape_rebuilt": [
+      1511882
+     ],
+     "dtype_public": "int16",
+     "dtype_rebuilt": "int16",
+     "array_equal": false
+    },
+    "ds000221__010284.t1_values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1511881
+     ],
+     "shape_rebuilt": [
+      1511882
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds000221__010284__func_rest_0.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "scale"
+     ]
+    },
+    "ds000221__010284__func_rest_0.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      188948
+     ],
+     "shape_rebuilt": [
+      188948
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000221__010284__func_rest_0.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      188948
+     ],
+     "shape_rebuilt": [
+      188948
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds000221__010284__func_rest_0.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      188948,
+      919
+     ],
+     "shape_rebuilt": [
+      188948,
+      919
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    }
+   },
+   "bold_voxels": {
+    "public": 188948,
+    "rebuilt": 188948,
+    "common": 188948,
+    "index_arrays_equal": true
+   },
+   "cortical_mask_dice_bold": 0.9999925331342169,
+   "cortical_mask_dice_t1": 0.9999981312253555,
+   "t1_values_common": {
+    "max_abs_diff": 1.0,
+    "pearson": 0.9999999332732624
+   },
+   "runs": {
+    "func_rest_0": {
+     "frames_public": 919,
+     "frames_rebuilt": 919,
+     "bitwise": false,
+     "max_abs_diff_common": 1.0,
+     "pearson_common": 0.9999996115308327,
+     "frac_equal_common": 0.9988727690662621
+    }
+   },
+   "patches": {
+    "n_public": 720,
+    "n_rebuilt": 720,
+    "common_grid_centers": 720,
+    "grid_centers_equal": true,
+    "world_centers_equal": true,
+    "world_centers_max_abs_diff_mm": 0.0
+   },
+   "bitwise": false
+  },
+  {
+   "key": "ds002785__0173",
+   "members_public": 36,
+   "members_rebuilt": 36,
+   "only_in_public": [],
+   "only_in_rebuilt": [],
+   "members": {
+    "ds002785__0173.bold_affine.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      4,
+      4
+     ],
+     "shape_rebuilt": [
+      4,
+      4
+     ],
+     "dtype_public": "float32",
+     "dtype_rebuilt": "float32",
+     "array_equal": true
+    },
+    "ds002785__0173.bold_cortical_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds002785__0173.bold_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds002785__0173.bold_idx.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "int32",
+     "dtype_rebuilt": "int32",
+     "array_equal": false
+    },
+    "ds002785__0173.bold_seg.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "int16",
+     "dtype_rebuilt": "int16",
+     "array_equal": false
+    },
+    "ds002785__0173.json": {
+     "bytes_equal": true,
+     "content_equal": true,
+     "keys_differing": []
+    },
+    "ds002785__0173.t1_affine.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      4,
+      4
+     ],
+     "shape_rebuilt": [
+      4,
+      4
+     ],
+     "dtype_public": "float32",
+     "dtype_rebuilt": "float32",
+     "array_equal": true
+    },
+    "ds002785__0173.t1_cortical_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1818260
+     ],
+     "shape_rebuilt": [
+      1818259
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds002785__0173.t1_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1818260
+     ],
+     "shape_rebuilt": [
+      1818259
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds002785__0173.t1_idx.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1818260
+     ],
+     "shape_rebuilt": [
+      1818259
+     ],
+     "dtype_public": "int32",
+     "dtype_rebuilt": "int32",
+     "array_equal": false
+    },
+    "ds002785__0173.t1_seg.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1818260
+     ],
+     "shape_rebuilt": [
+      1818259
+     ],
+     "dtype_public": "int16",
+     "dtype_rebuilt": "int16",
+     "array_equal": false
+    },
+    "ds002785__0173.t1_values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1818260
+     ],
+     "shape_rebuilt": [
+      1818259
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds002785__0173__func_anticipation_0.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "mean_scale",
+      "scale"
+     ]
+    },
+    "ds002785__0173__func_anticipation_0.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_anticipation_0.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_anticipation_0.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435,
+      399
+     ],
+     "shape_rebuilt": [
+      214435,
+      399
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds002785__0173__func_emomatching_1.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "mean_scale",
+      "scale"
+     ]
+    },
+    "ds002785__0173__func_emomatching_1.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_emomatching_1.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_emomatching_1.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435,
+      269
+     ],
+     "shape_rebuilt": [
+      214435,
+      269
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds002785__0173__func_faces_2.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "mean_scale",
+      "scale"
+     ]
+    },
+    "ds002785__0173__func_faces_2.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_faces_2.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_faces_2.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435,
+      247
+     ],
+     "shape_rebuilt": [
+      214435,
+      247
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds002785__0173__func_gstroop_3.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "mean_scale",
+      "scale"
+     ]
+    },
+    "ds002785__0173__func_gstroop_3.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_gstroop_3.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_gstroop_3.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435,
+      489
+     ],
+     "shape_rebuilt": [
+      214435,
+      489
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds002785__0173__func_restingstate_4.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "mean_scale",
+      "scale"
+     ]
+    },
+    "ds002785__0173__func_restingstate_4.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_restingstate_4.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_restingstate_4.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435,
+      360
+     ],
+     "shape_rebuilt": [
+      214435,
+      360
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds002785__0173__func_workingmemory_5.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "mean_scale",
+      "scale"
+     ]
+    },
+    "ds002785__0173__func_workingmemory_5.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_workingmemory_5.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435
+     ],
+     "shape_rebuilt": [
+      214435
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002785__0173__func_workingmemory_5.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      214435,
+      323
+     ],
+     "shape_rebuilt": [
+      214435,
+      323
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    }
+   },
+   "bold_voxels": {
+    "public": 214435,
+    "rebuilt": 214435,
+    "common": 214434,
+    "index_arrays_equal": false
+   },
+   "cortical_mask_dice_bold": 0.9999604110464492,
+   "cortical_mask_dice_t1": 0.9999802090769655,
+   "t1_values_common": {
+    "max_abs_diff": 25.0,
+    "pearson": 0.9999996478885
+   },
+   "runs": {
+    "func_anticipation_0": {
+     "frames_public": 399,
+     "frames_rebuilt": 399,
+     "bitwise": false,
+     "max_abs_diff_common": 135.0,
+     "pearson_common": 0.9999990318215753,
+     "frac_equal_common": 0.9990538360320156
+    },
+    "func_emomatching_1": {
+     "frames_public": 269,
+     "frames_rebuilt": 269,
+     "bitwise": false,
+     "max_abs_diff_common": 97.0,
+     "pearson_common": 0.9999995441909655,
+     "frac_equal_common": 0.998976522372912
+    },
+    "func_faces_2": {
+     "frames_public": 247,
+     "frames_rebuilt": 247,
+     "bitwise": false,
+     "max_abs_diff_common": 56.0,
+     "pearson_common": 0.9999994483933925,
+     "frac_equal_common": 0.9990574943191943
+    },
+    "func_gstroop_3": {
+     "frames_public": 489,
+     "frames_rebuilt": 489,
+     "bitwise": false,
+     "max_abs_diff_common": 158.0,
+     "pearson_common": 0.9999992936275983,
+     "frac_equal_common": 0.9989803661183434
+    },
+    "func_restingstate_4": {
+     "frames_public": 360,
+     "frames_rebuilt": 360,
+     "bitwise": false,
+     "max_abs_diff_common": 104.0,
+     "pearson_common": 0.9999993021760604,
+     "frac_equal_common": 0.9989878004420941
+    },
+    "func_workingmemory_5": {
+     "frames_public": 323,
+     "frames_rebuilt": 323,
+     "bitwise": false,
+     "max_abs_diff_common": 108.0,
+     "pearson_common": 0.9999994096638711,
+     "frac_equal_common": 0.9991453055868208
+    }
+   },
+   "patches": {
+    "n_public": 906,
+    "n_rebuilt": 906,
+    "common_grid_centers": 906,
+    "grid_centers_equal": true,
+    "world_centers_equal": true,
+    "world_centers_max_abs_diff_mm": 0.0
+   },
+   "bitwise": false
+  },
+  {
+   "key": "ds002790__0011",
+   "members_public": 28,
+   "members_rebuilt": 28,
+   "only_in_public": [],
+   "only_in_rebuilt": [],
+   "members": {
+    "ds002790__0011.bold_affine.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      4,
+      4
+     ],
+     "shape_rebuilt": [
+      4,
+      4
+     ],
+     "dtype_public": "float32",
+     "dtype_rebuilt": "float32",
+     "array_equal": true
+    },
+    "ds002790__0011.bold_cortical_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds002790__0011.bold_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds002790__0011.bold_idx.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "int32",
+     "dtype_rebuilt": "int32",
+     "array_equal": false
+    },
+    "ds002790__0011.bold_seg.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "int16",
+     "dtype_rebuilt": "int16",
+     "array_equal": false
+    },
+    "ds002790__0011.json": {
+     "bytes_equal": true,
+     "content_equal": true,
+     "keys_differing": []
+    },
+    "ds002790__0011.t1_affine.npy": {
+     "bytes_equal": true,
+     "shape_public": [
+      4,
+      4
+     ],
+     "shape_rebuilt": [
+      4,
+      4
+     ],
+     "dtype_public": "float32",
+     "dtype_rebuilt": "float32",
+     "array_equal": true
+    },
+    "ds002790__0011.t1_cortical_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1248583
+     ],
+     "shape_rebuilt": [
+      1248582
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds002790__0011.t1_gm.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1248583
+     ],
+     "shape_rebuilt": [
+      1248582
+     ],
+     "dtype_public": "uint8",
+     "dtype_rebuilt": "uint8",
+     "array_equal": false
+    },
+    "ds002790__0011.t1_idx.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1248583
+     ],
+     "shape_rebuilt": [
+      1248582
+     ],
+     "dtype_public": "int32",
+     "dtype_rebuilt": "int32",
+     "array_equal": false
+    },
+    "ds002790__0011.t1_seg.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1248583
+     ],
+     "shape_rebuilt": [
+      1248582
+     ],
+     "dtype_public": "int16",
+     "dtype_rebuilt": "int16",
+     "array_equal": false
+    },
+    "ds002790__0011.t1_values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      1248583
+     ],
+     "shape_rebuilt": [
+      1248582
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds002790__0011__func_emomatching_0.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "mean_scale",
+      "scale"
+     ]
+    },
+    "ds002790__0011__func_emomatching_0.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002790__0011__func_emomatching_0.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002790__0011__func_emomatching_0.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973,
+      269
+     ],
+     "shape_rebuilt": [
+      154972,
+      269
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds002790__0011__func_restingstate_1.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "mean_scale",
+      "scale"
+     ]
+    },
+    "ds002790__0011__func_restingstate_1.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002790__0011__func_restingstate_1.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002790__0011__func_restingstate_1.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973,
+      479
+     ],
+     "shape_rebuilt": [
+      154972,
+      479
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds002790__0011__func_stopsignal_2.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "mean_scale",
+      "scale"
+     ]
+    },
+    "ds002790__0011__func_stopsignal_2.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002790__0011__func_stopsignal_2.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002790__0011__func_stopsignal_2.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973,
+      455
+     ],
+     "shape_rebuilt": [
+      154972,
+      455
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    },
+    "ds002790__0011__func_workingmemory_3.json": {
+     "bytes_equal": false,
+     "content_equal": false,
+     "keys_differing": [
+      "mean_scale",
+      "scale"
+     ]
+    },
+    "ds002790__0011__func_workingmemory_3.mean.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002790__0011__func_workingmemory_3.std.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973
+     ],
+     "shape_rebuilt": [
+      154972
+     ],
+     "dtype_public": "float16",
+     "dtype_rebuilt": "float16",
+     "array_equal": false
+    },
+    "ds002790__0011__func_workingmemory_3.values.npy": {
+     "bytes_equal": false,
+     "shape_public": [
+      154973,
+      319
+     ],
+     "shape_rebuilt": [
+      154972,
+      319
+     ],
+     "dtype_public": "int8",
+     "dtype_rebuilt": "int8",
+     "array_equal": false
+    }
+   },
+   "bold_voxels": {
+    "public": 154973,
+    "rebuilt": 154972,
+    "common": 154972,
+    "index_arrays_equal": false
+   },
+   "cortical_mask_dice_bold": 0.9999913444643522,
+   "cortical_mask_dice_t1": 0.999992435597215,
+   "t1_values_common": {
+    "max_abs_diff": 20.0,
+    "pearson": 0.9999998668011916
+   },
+   "runs": {
+    "func_emomatching_0": {
+     "frames_public": 269,
+     "frames_rebuilt": 269,
+     "bitwise": false,
+     "max_abs_diff_common": 1.0,
+     "pearson_common": 0.99999978598482,
+     "frac_equal_common": 0.9993860505032351
+    },
+    "func_restingstate_1": {
+     "frames_public": 479,
+     "frames_rebuilt": 479,
+     "bitwise": false,
+     "max_abs_diff_common": 126.0,
+     "pearson_common": 0.9999995180014597,
+     "frac_equal_common": 0.9994573603894881
+    },
+    "func_stopsignal_2": {
+     "frames_public": 455,
+     "frames_rebuilt": 455,
+     "bitwise": false,
+     "max_abs_diff_common": 1.0,
+     "pearson_common": 0.9999997377776204,
+     "frac_equal_common": 0.9993255357295313
+    },
+    "func_workingmemory_3": {
+     "frames_public": 319,
+     "frames_rebuilt": 319,
+     "bitwise": false,
+     "max_abs_diff_common": 139.0,
+     "pearson_common": 0.999999425113812,
+     "frac_equal_common": 0.9990694850569426
+    }
+   },
+   "patches": {
+    "n_public": 600,
+    "n_rebuilt": 600,
+    "common_grid_centers": 600,
+    "grid_centers_equal": true,
+    "world_centers_equal": true,
+    "world_centers_max_abs_diff_mm": 0.0
+   },
+   "bitwise": false
+  }
+ ],
+ "rebuilt_sha256": {
+  "ds000030__11104": "09bc06d0a7c6ab0c979baeb9ab2f5aadc1bf79bc56c4755d2109ee1bbeb8b06e",
+  "ds000201__9094": "d52cd2158727fb64aa59371ddeccd61f3f97ea843a7cbd55278a26d93d1048a1",
+  "ds000221__010284": "b06c2088a6f3d3005dd8ea714b0d7e963df4620c36211003721e629622bccabd",
+  "ds002785__0173": "6ad19ccc4289e9d9fa493ab35d42762047f9ff1cb98f29f6f131afb23ea08ee5",
+  "ds002790__0011": "bd09c38fe7db948b5707344986fbcf913c77fe3946b69f07944ad3133f1d8e2a"
+ },
+ "public_sha256": {
+  "ds000030__11104": "a922b21659e5d3c5ffe070b89b8e99017404a732719cb265cb30ee4b51f77bcd",
+  "ds000201__9094": "0bb3f15b140ff6aee9fa5b279fb7857051ad29ccfb77ee26823a3655f24099e5",
+  "ds000221__010284": "aa4187f17f29491dd68b7280ba45ee2c41fba6cd28724a2ef0a9679c0322c4cf",
+  "ds002785__0173": "a865e53f0a79be1163a1339c1b591f577a1d4b08317362b9b8ff50778ce74631",
+  "ds002790__0011": "a7cdccdf648e314ceb559fb599a2d87452fcebc515e847b928367e9981bf8a28"
+ },
+ "created": "2026-12-01T15:09:29+0900"
+}

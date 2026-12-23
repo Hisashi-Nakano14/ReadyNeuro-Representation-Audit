@@ -1,0 +1,8 @@
+{
+ "tolerance": 1e-09,
+ "n": 294,
+ "n_mismatch": 0,
+ "mismatch": {},
+ "max_abs_diff_SCALE1": 1.1102230246251565e-16,
+ "max_abs_diff_SCALE3": 1.3877787807814457e-17
+}

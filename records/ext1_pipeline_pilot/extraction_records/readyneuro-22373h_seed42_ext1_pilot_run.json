@@ -1,0 +1,12 @@
+{
+ "checkpoint": "readyneuro-22373h/seed42",
+ "wall_seconds": 31.022406578063965,
+ "return_code": 0,
+ "prior_state": "absent",
+ "selection_dir": "/home/test/CortexMAE-ReadyNeuro/artifacts/ext1_pipeline_pilot/selection",
+ "raw_tree": "/data1/test/readyneuro/ext1_pilot/build/shards/train/native",
+ "n_subjects": 5,
+ "physical_gpu_index": 1,
+ "device_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+ "gpu_mapping": "none (v2)"
+}

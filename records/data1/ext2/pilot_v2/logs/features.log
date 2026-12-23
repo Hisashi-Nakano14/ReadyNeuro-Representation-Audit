@@ -1,0 +1,5 @@
+=== 2026-12-08T15:32:58+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage features --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json
+[features] page cache released for 9 of 9 shards streamed; peak_rss=3.29GiB
+[features] affine: {'n_subjects': 9, 'patches_out_of_abs_range': [0, 10, 6, 15, 8, 15, 13, 7, 1], 'seconds': 57.1, 'finite': {'D2': True, 'Q1_absolute': True, 'Q1_normalized': True}, 'dense_finite': True, 'dense_n_arrays': 54}
+[features] page cache released for 9 of 9 shards streamed; peak_rss=3.29GiB
+[features] rigid_existing: {'n_subjects': 9, 'patches_out_of_abs_range': [0, 0, 0, 0, 0, 0, 1, 0, 0], 'seconds': 41.7, 'finite': {'D2': True, 'Q1_absolute': True, 'Q1_normalized': True}, 'dense_finite': True, 'dense_n_arrays': 54}

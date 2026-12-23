@@ -1,0 +1,223 @@
+{
+ "stages": {
+  "build_rigid_regress": {
+   "started": "2026-12-08T13:20:55+09:00",
+   "scope_unit": "ext2-pilot-build-rigid-regress-20261208T132055",
+   "memory_limit_gib": 180,
+   "command": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py build-stage --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json --levels rigid_regress,affine",
+   "log": "/data1/test/readyneuro/ext2/pilot_v2/logs/build_rigid_regress.log",
+   "scope_record": "/data1/test/readyneuro/ext2/pilot_v2/scopes/ext2-pilot-build-rigid-regress-20261208T132055.json",
+   "result": "ok",
+   "ended": "2026-12-08T15:25:45+09:00",
+   "seconds": 7489.4,
+   "return_code": 0,
+   "inner_return_code": 0,
+   "memory_peak_bytes": "193273528320",
+   "oom_kill": 0,
+   "built_together_in": "ext2-pilot-build-rigid-regress-20261208T132055",
+   "progress": "/data1/test/readyneuro/ext2/pilot_v2/BUILD_PROGRESS.json"
+  },
+  "build_affine": {
+   "result": "ok",
+   "built_together_in": "ext2-pilot-build-rigid-regress-20261208T132055",
+   "progress": "/data1/test/readyneuro/ext2/pilot_v2/BUILD_PROGRESS.json"
+  },
+  "noise_floor": {
+   "started": "2026-12-08T15:25:45+09:00",
+   "scope_unit": "ext2-pilot-noise-floor-20261208T152545",
+   "memory_limit_gib": 72,
+   "command": "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py noise-floor --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json",
+   "log": "/data1/test/readyneuro/ext2/pilot_v2/logs/noise_floor.log",
+   "scope_record": "/data1/test/readyneuro/ext2/pilot_v2/scopes/ext2-pilot-noise-floor-20261208T152545.json",
+   "result": "ok",
+   "ended": "2026-12-08T15:26:06+09:00",
+   "seconds": 21.0,
+   "return_code": 0,
+   "inner_return_code": 0,
+   "memory_peak_bytes": "1587720192",
+   "oom_kill": 0
+  },
+  "select_affine": {
+   "started": "2026-12-08T15:26:06+09:00",
+   "scope_unit": "ext2-pilot-select-affine-20261208T152606",
+   "memory_limit_gib": 12,
+   "command": "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage select_affine --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json",
+   "log": "/data1/test/readyneuro/ext2/pilot_v2/logs/select_affine.log",
+   "scope_record": "/data1/test/readyneuro/ext2/pilot_v2/scopes/ext2-pilot-select-affine-20261208T152606.json",
+   "result": "ok",
+   "ended": "2026-12-08T15:26:58+09:00",
+   "seconds": 52.8,
+   "return_code": 0,
+   "inner_return_code": 0,
+   "memory_peak_bytes": "3966414848",
+   "oom_kill": 0
+  },
+  "extract": {
+   "started": "2026-12-08T15:26:58+09:00",
+   "scope_unit": "ext2-pilot-extract-20261208T152658",
+   "memory_limit_gib": 48,
+   "command": "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage extract --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json",
+   "log": "/data1/test/readyneuro/ext2/pilot_v2/logs/extract.log",
+   "scope_record": "/data1/test/readyneuro/ext2/pilot_v2/scopes/ext2-pilot-extract-20261208T152658.json",
+   "result": "ok",
+   "ended": "2026-12-08T15:32:58+09:00",
+   "seconds": 359.5,
+   "return_code": 0,
+   "inner_return_code": 0,
+   "memory_peak_bytes": "5327593472",
+   "oom_kill": 0
+  },
+  "features": {
+   "started": "2026-12-08T15:32:58+09:00",
+   "scope_unit": "ext2-pilot-features-20261208T153258",
+   "memory_limit_gib": 12,
+   "command": "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage features --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json",
+   "log": "/data1/test/readyneuro/ext2/pilot_v2/logs/features.log",
+   "scope_record": "/data1/test/readyneuro/ext2/pilot_v2/scopes/ext2-pilot-features-20261208T153258.json",
+   "result": "ok",
+   "ended": "2026-12-08T15:34:37+09:00",
+   "seconds": 99.4,
+   "return_code": 0,
+   "inner_return_code": 0,
+   "memory_peak_bytes": "4166209536",
+   "oom_kill": 0
+  },
+  "verify": {
+   "started": "2026-12-08T15:34:37+09:00",
+   "scope_unit": "ext2-pilot-verify-20261208T153437",
+   "memory_limit_gib": 24,
+   "command": "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage verify --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json",
+   "log": "/data1/test/readyneuro/ext2/pilot_v2/logs/verify.log",
+   "scope_record": "/data1/test/readyneuro/ext2/pilot_v2/scopes/ext2-pilot-verify-20261208T153437.json",
+   "result": "ok",
+   "ended": "2026-12-08T15:35:47+09:00",
+   "seconds": 69.3,
+   "return_code": 0,
+   "inner_return_code": 0,
+   "memory_peak_bytes": "9082077184",
+   "oom_kill": 0
+  }
+ },
+ "events": [],
+ "start_checks": [
+  {
+   "time": "2026-12-08T13:20:55+09:00",
+   "checks": [
+    [
+     "tag ext2-pilot-criteria-v2",
+     true,
+     ""
+    ],
+    [
+     "tag ext2-builder-patch-v1",
+     true,
+     ""
+    ],
+    [
+     "tag ext2-pilot-prep-v2",
+     true,
+     ""
+    ],
+    [
+     "changed builder at the tagged commit",
+     true,
+     "30808f39c433790f678a596236b33842b9c1fbf5"
+    ],
+    [
+     "kernel sha256 (new)",
+     true,
+     "efbb9a325f16"
+    ],
+    [
+     "kernel sha256 (orig)",
+     true,
+     "fe16ba0f33ea"
+    ],
+    [
+     "9 pilot subjects",
+     true,
+     "ds004665__1031,ds008507__12,ds008557__21,ds008579__20461,ds008765__YA005,ds008844__9045,ds008919__037,ds008985__9059,ds009062__027"
+    ],
+    [
+     "ext1 shards of the 9 present",
+     true,
+     ""
+    ],
+    [
+     "ext1 raw of the 9 present",
+     true,
+     ""
+    ],
+    [
+     "weights hcpya-native/seed42",
+     true,
+     ""
+    ],
+    [
+     "weights hcpya-mni/seed42",
+     true,
+     ""
+    ],
+    [
+     "weights readyneuro-22373h/seed42",
+     true,
+     ""
+    ],
+    [
+     "weights readyneuro-747h/seed42",
+     true,
+     ""
+    ],
+    [
+     "/data1 free >= 400 GB",
+     true,
+     "1124 GB"
+    ],
+    [
+     "python /data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python",
+     true,
+     ""
+    ],
+    [
+     "python /home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+     true,
+     ""
+    ],
+    [
+     "GPU 0 visible, < 8 GiB in use",
+     true,
+     "0, NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 1813"
+    ],
+    [
+     "no ext2-pilot scope running",
+     true,
+     ""
+    ],
+    [
+     "build env (threads, device, tools) == ext1 subject_env()",
+     true,
+     "equal: CUDA_VISIBLE_DEVICES,OMP_NUM_THREADS,OPENBLAS_NUM_THREADS,MKL_NUM_THREADS,ITK_GLOBAL_DEFAULT_NUMBER_OF_THREADS,PATH,TEMPLATEFLOW_HOME,FS_LICENSE"
+    ]
+   ]
+  }
+ ],
+ "run_id": "75e8550b6827438a9b79781bb128d175",
+ "status": "complete",
+ "started": "2026-12-08T13:20:55+09:00",
+ "config": "/data1/test/readyneuro/ext2/pilot_v2/pilot_config.json",
+ "launch": {
+  "argv": [
+   "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py",
+   "--i-am-the-user-starting-a-long-job"
+  ],
+  "pid": 2848257
+ },
+ "launches": [
+  {
+   "started": "2026-12-08T13:20:55+09:00",
+   "run_id": "75e8550b6827438a9b79781bb128d175"
+  }
+ ],
+ "current_stage": null,
+ "completed": "2026-12-08T15:35:47+09:00"
+}

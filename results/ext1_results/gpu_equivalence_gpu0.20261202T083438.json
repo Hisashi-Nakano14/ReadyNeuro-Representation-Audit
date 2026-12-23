@@ -1,0 +1,76 @@
+{
+ "gpu_tree": "/data1/test/readyneuro/embeddings/ext1_gpu_check_v2/gpu0",
+ "pairs": [
+  {
+   "checkpoint": "readyneuro-747h/seed42",
+   "file": "ds000030__11104.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-747h/seed42",
+   "file": "ds000201__9094.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-747h/seed42",
+   "file": "ds000221__010284.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-747h/seed42",
+   "file": "ds002785__0173.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-747h/seed42",
+   "file": "ds002790__0011.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-22373h/seed42",
+   "file": "ds000030__11104.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-22373h/seed42",
+   "file": "ds000201__9094.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-22373h/seed42",
+   "file": "ds000221__010284.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-22373h/seed42",
+   "file": "ds002785__0173.npz",
+   "bitwise": true
+  },
+  {
+   "checkpoint": "readyneuro-22373h/seed42",
+   "file": "ds002790__0011.npz",
+   "bitwise": true
+  }
+ ],
+ "created": "2026-12-02T08:34:38.043524+09:00",
+ "readyneuro-747h/seed42_gpu": {
+  "physical_gpu_index": 0,
+  "device_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "nvidia_smi_uuid": "GPU-ee22e908-33ed-e9d6-c3e8-7b4379a7b7c3",
+  "pci_bus_id": "00000000:16:00.0",
+  "cuda_visible_devices_at_launch": "0",
+  "post_run_torch_uuid": "GPU-ee22e908-33ed-e9d6-c3e8-7b4379a7b7c3",
+  "same_gpu_after_run": true
+ },
+ "readyneuro-22373h/seed42_gpu": {
+  "physical_gpu_index": 0,
+  "device_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "nvidia_smi_uuid": "GPU-ee22e908-33ed-e9d6-c3e8-7b4379a7b7c3",
+  "pci_bus_id": "00000000:16:00.0",
+  "cuda_visible_devices_at_launch": "0",
+  "post_run_torch_uuid": "GPU-ee22e908-33ed-e9d6-c3e8-7b4379a7b7c3",
+  "same_gpu_after_run": true
+ },
+ "recorded_gpu_matches_tree": true,
+ "all_bitwise": true
+}

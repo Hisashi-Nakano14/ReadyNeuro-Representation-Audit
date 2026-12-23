@@ -1,0 +1,28 @@
+=== 2026-12-13T08:06:22+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_ds007857_chain_v1.py _stage select --config /data1/test/readyneuro/ext2/ds007857/chain_v1/ds_chain_config.json
+[select] 25/299 54s peak_rss=1.77GiB shards_released=24
+[select] 50/299 104s peak_rss=1.77GiB shards_released=48
+[select] 75/299 161s peak_rss=1.77GiB shards_released=73
+[select] 100/299 219s peak_rss=1.80GiB shards_released=98
+[select] 125/299 274s peak_rss=1.80GiB shards_released=122
+[select] 150/299 332s peak_rss=1.80GiB shards_released=147
+[select] 175/299 388s peak_rss=1.80GiB shards_released=172
+[select] 200/299 440s peak_rss=1.80GiB shards_released=197
+[select] 225/299 497s peak_rss=1.80GiB shards_released=222
+[select] 250/299 554s peak_rss=1.80GiB shards_released=247
+[select] 275/299 608s peak_rss=1.80GiB shards_released=272
+[select] 299/299 658s peak_rss=1.80GiB shards_released=295
+[select] page cache released for 296 of 296 shards streamed
+[select] 25/299 72s peak_rss=1.98GiB shards_released=24
+[select] 50/299 141s peak_rss=1.98GiB shards_released=48
+[select] 75/299 216s peak_rss=1.98GiB shards_released=73
+[select] 100/299 293s peak_rss=1.99GiB shards_released=98
+[select] 125/299 368s peak_rss=2.00GiB shards_released=122
+[select] 150/299 447s peak_rss=2.00GiB shards_released=147
+[select] 175/299 523s peak_rss=2.00GiB shards_released=172
+[select] 200/299 594s peak_rss=2.00GiB shards_released=197
+[select] 225/299 673s peak_rss=2.01GiB shards_released=222
+[select] 250/299 748s peak_rss=2.01GiB shards_released=247
+[select] 275/299 823s peak_rss=2.01GiB shards_released=272
+[select] 299/299 891s peak_rss=2.01GiB shards_released=295
+[select] page cache released for 296 of 296 shards streamed
+[select] R {'included': 294, 'E2': 0, 'E5': 2, 'ineligible': 5}; A {'included': 294, 'E2': 0, 'E5': 2, 'ineligible': 5}; eligible (both levels) 294; time selection differs 0

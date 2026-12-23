@@ -1,0 +1,124 @@
+{
+ "created": "2026-12-08T11:39:43+09:00",
+ "ext1_actuals": {
+  "process_lines_in_log": [
+   [
+    1,
+    "[ext1-preprocess] cohort 681 subjects; raw /data1/test/readyneuro/ext1/raw/openneuro.org; output /data1/test/readyneuro/ext1/build; processes 10 x 1 thread"
+   ],
+   [
+    3,
+    "[ext1-preprocess] cohort 681 subjects; raw /data1/test/readyneuro/ext1/raw/openneuro.org; output /data1/test/readyneuro/ext1/build; processes 12 x 1 thread"
+   ]
+  ],
+  "processes_used": 12,
+  "note_processes": "the log shows a first start with 10 processes replaced about 1 min later by a start with 12; only the 12-process start continued (its 5-min wait lines follow); the status csv shows 12 builds at once for most of the run",
+  "hours_at_concurrency": {
+   "0": 0.0,
+   "1": 0.06,
+   "2": 0.04,
+   "3": 0.74,
+   "4": 0.56,
+   "5": 0.01,
+   "6": 0.12,
+   "7": 1.42,
+   "8": 0.21,
+   "9": 0.41,
+   "10": 0.82,
+   "11": 2.84,
+   "12": 37.82,
+   "13": 3.14,
+   "14": 0.62,
+   "15": 0.13,
+   "16": 0.03,
+   "17": 0.18,
+   "18": 0.01,
+   "19": 0.1,
+   "20": 0.04,
+   "21": 0.02,
+   "22": 0.08,
+   "23": 0.13,
+   "24": 0.06,
+   "25": 0.19,
+   "26": 0.01,
+   "27": 0.35,
+   "28": 0.0,
+   "29": 0.01,
+   "30": 0.0
+  },
+  "first_start": "2026-12-01T22:18:14.400000+09:00",
+  "last_end": "2026-12-04T00:27:53+09:00",
+  "wall_hours": 50.16,
+  "rows": 714,
+  "ok": 648,
+  "failed_rows": 66,
+  "ok_process_hours": 562.8,
+  "failed_process_hours": 30.3,
+  "per_subject_minutes_ok": {
+   "median": 45.2,
+   "mean": 52.1,
+   "p90": 102.1,
+   "max": 106.0,
+   "min": 4.9
+  },
+  "packing_efficiency": 0.985,
+  "peak_rss": "not recorded in the full ext1 run; ext1 pipeline pilot (artifacts/ext1_pipeline_pilot_result_v1.md line 57): one process peak 15.2 GB (SynthSeg), one subject peak 13.6-19.2 GB"
+ },
+ "production_affine_648": {
+  "process_hours_648_ext1": 562.8,
+  "formula": "hours = (sum of ext1 seconds of the 648) x r / P / packing; r = affine time / ext1 time (the pilot measures it: verify -> report_only.extrapolation); r = 1 until then",
+  "hours_at_8_parallel_r1": 71.4,
+  "hours_at_12_parallel_r1": 47.6,
+  "hours_at_8_parallel_r1.2": 85.7,
+  "hours_at_12_parallel_r1.2": 57.1,
+  "memory_at_8": "8 x 19.2 GB = 154 GB (of 251 GB)",
+  "memory_at_12": "12 x 19.2 GB = 230 GB (of 251 GB)",
+  "note": "ext1's per-subject times were measured at 12 in parallel; at 8 they may be shorter (less contention), so the 8-parallel figure is on the long side when r = 1"
+ },
+ "capacity": {
+  "ext1_raw_bytes": 614562284923,
+  "ext1_shards_bytes": 390901391360,
+  "ext1_shards_n": 648,
+  "ext1_embeddings_bytes": 8781600538,
+  "shard_bytes_per_raw_byte": 0.6361,
+  "shard_bytes_per_subject": 603242888,
+  "ds007857": {
+   "raw_snapshot_bytes": 91028510571,
+   "raw_t1w_rest_bytes": 23716483613,
+   "n_with_t1w": 300,
+   "shards_rigid_bytes_by_raw_ratio": 57900024633,
+   "shards_rigid_bytes_upper_by_subject": 180972866370,
+   "shards_two_levels_bytes": [
+    115800049266,
+    133170056656
+   ],
+   "shards_two_levels_bytes_upper": [
+    361945732741,
+    416237592652
+   ]
+  },
+  "affine_648_shards_bytes": [
+   390901391360,
+   508171808768
+  ],
+  "affine_ratio_assumed": [
+   1.0,
+   1.3
+  ],
+  "total_bytes": [
+   606511551735,
+   741151976533
+  ],
+  "total_bytes_upper": 1024219512529,
+  "free_bytes_now": 1118343847936,
+  "limit_0.8_free_now": 894675078349,
+  "pilot_scratch_kept_estimate_bytes": [
+   180000000000,
+   230000000000
+  ],
+  "limit_0.8_free_after_pilot_scratch": [
+   710675078349,
+   750675078349
+  ]
+ }
+}

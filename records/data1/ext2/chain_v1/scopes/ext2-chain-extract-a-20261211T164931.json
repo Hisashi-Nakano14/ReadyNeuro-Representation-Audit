@@ -1,0 +1,27 @@
+{
+ "command": [
+  "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+  "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py",
+  "_stage",
+  "extract",
+  "--config",
+  "/data1/test/readyneuro/ext2/chain_v1/chain_config.json",
+  "--level",
+  "A"
+ ],
+ "return_code": 0,
+ "seconds": 63300.5,
+ "ended": "2026-12-12T10:24:32+09:00",
+ "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-chain-extract-a-20261211T164931.scope",
+ "memory.peak": "28366737408",
+ "memory.max": "107374182400",
+ "memory.swap.max": "0",
+ "memory.events": {
+  "low": 0,
+  "high": 0,
+  "max": 0,
+  "oom": 0,
+  "oom_kill": 0,
+  "oom_group_kill": 0
+ }
+}

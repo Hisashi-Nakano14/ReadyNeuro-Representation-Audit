@@ -1,0 +1,186 @@
+{
+ "n_subjects": 648,
+ "representation": "mean1024 over the K18 blocks (ext2_analysis_v1.load_emb)",
+ "models": {
+  "ckpt:readyneuro-747h/seed42": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0037576470727258733,
+   "min_column_ptp": 0.36921393871307373,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-747h/seed43": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.00268731980624197,
+   "min_column_ptp": 0.2922787740826607,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-1520h/seed42": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0023629514928201895,
+   "min_column_ptp": 0.298027865588665,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-1520h/seed43": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0010618113208438918,
+   "min_column_ptp": 0.24240051954984665,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-2984h/seed42": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0015050244804550488,
+   "min_column_ptp": 0.2326997146010399,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-2984h/seed43": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.001381898564429144,
+   "min_column_ptp": 0.20496909320354462,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-5919h/seed42": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0012601189294101226,
+   "min_column_ptp": 0.2140074409544468,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-5919h/seed43": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0012689853376968052,
+   "min_column_ptp": 0.20957550406455994,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-11837h/seed42": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0009691195549313943,
+   "min_column_ptp": 0.20153599977493286,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-11837h/seed43": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0010183387399195349,
+   "min_column_ptp": 0.1790994293987751,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-22373h/seed42": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0012296511842629092,
+   "min_column_ptp": 0.19741485640406609,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-22373h/seed43": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.001023471234449314,
+   "min_column_ptp": 0.2157387211918831,
+   "all_finite": true
+  },
+  "ckpt:readyneuro-22373h/seed44": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0009593569502781602,
+   "min_column_ptp": 0.1992768570780754,
+   "all_finite": true
+  },
+  "random:101": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0004030272827193449,
+   "min_column_ptp": 0.11978596448898315,
+   "all_finite": true
+  },
+  "random:202": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.00041378979006999507,
+   "min_column_ptp": 0.1199510395526886,
+   "all_finite": true
+  },
+  "random:303": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0004167126740039974,
+   "min_column_ptp": 0.1281788945198059,
+   "all_finite": true
+  },
+  "random:404": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0004541460681183078,
+   "min_column_ptp": 0.13936244510114193,
+   "all_finite": true
+  },
+  "random:505": {
+   "shape": [
+    648,
+    1024
+   ],
+   "n_constant_columns": 0,
+   "min_column_variance": 0.0004631756969446439,
+   "min_column_ptp": 0.1342974603176117,
+   "all_finite": true
+  }
+ }
+}

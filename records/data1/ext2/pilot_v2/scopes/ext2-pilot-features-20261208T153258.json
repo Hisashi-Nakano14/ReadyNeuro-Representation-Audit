@@ -1,0 +1,25 @@
+{
+ "command": [
+  "/home/test/CortexMAE-ReadyNeuro/.venv/bin/python",
+  "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py",
+  "_stage",
+  "features",
+  "--config",
+  "/data1/test/readyneuro/ext2/pilot_v2/pilot_config.json"
+ ],
+ "return_code": 0,
+ "seconds": 99.3,
+ "ended": "2026-12-08T15:34:37+09:00",
+ "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-features-20261208T153258.scope",
+ "memory.peak": "4166209536",
+ "memory.max": "12884901888",
+ "memory.swap.max": "0",
+ "memory.events": {
+  "low": 0,
+  "high": 0,
+  "max": 0,
+  "oom": 0,
+  "oom_kill": 0,
+  "oom_group_kill": 0
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "completed": "2026-12-12T15:52:30+09:00",
+ "run_id": "1d1e2834a7d5425d9871f8b306fb1715",
+ "results": "/data1/test/readyneuro/ext2/chain_v1/analysis/ext2_results_v1.json",
+ "summary": "/data1/test/readyneuro/ext2/chain_v1/analysis/ext2_results_summary_v1.md",
+ "stages": {
+  "wait_build": {
+   "result": "ok",
+   "started": "2026-12-09T08:30:44+09:00",
+   "ended": "2026-12-11T15:40:45+09:00",
+   "seconds": null,
+   "memory_peak_bytes": null,
+   "oom_kill": null
+  },
+  "build_check": {
+   "result": "ok",
+   "started": "2026-12-11T15:40:45+09:00",
+   "ended": "2026-12-11T15:40:45+09:00",
+   "seconds": 0.2,
+   "memory_peak_bytes": "22806528",
+   "oom_kill": 0
+  },
+  "select_A": {
+   "result": "ok",
+   "started": "2026-12-11T15:40:45+09:00",
+   "ended": "2026-12-11T16:49:31+09:00",
+   "seconds": 4126.2,
+   "memory_peak_bytes": "5937602560",
+   "oom_kill": 0
+  },
+  "extract_A": {
+   "result": "ok",
+   "started": "2026-12-11T16:49:31+09:00",
+   "ended": "2026-12-12T10:24:32+09:00",
+   "seconds": 63300.6,
+   "memory_peak_bytes": "28366737408",
+   "oom_kill": 0
+  },
+  "extract_R_hcpya": {
+   "result": "ok",
+   "started": "2026-12-12T10:24:32+09:00",
+   "ended": "2026-12-12T13:39:02+09:00",
+   "seconds": 11670.2,
+   "memory_peak_bytes": "13262684160",
+   "oom_kill": 0
+  },
+  "verify": {
+   "result": "ok",
+   "started": "2026-12-12T13:39:02+09:00",
+   "ended": "2026-12-12T13:40:04+09:00",
+   "seconds": 62.2,
+   "memory_peak_bytes": "84148224",
+   "oom_kill": 0
+  },
+  "features": {
+   "result": "ok",
+   "started": "2026-12-12T13:40:04+09:00",
+   "ended": "2026-12-12T14:48:09+09:00",
+   "seconds": 4084.9,
+   "memory_peak_bytes": "5694152704",
+   "oom_kill": 0
+  },
+  "analyze": {
+   "result": "ok",
+   "started": "2026-12-12T14:48:09+09:00",
+   "ended": "2026-12-12T15:52:30+09:00",
+   "seconds": 3861.5,
+   "memory_peak_bytes": "16049885184",
+   "oom_kill": 0
+  }
+ }
+}

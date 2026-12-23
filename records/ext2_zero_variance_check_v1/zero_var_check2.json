@@ -1,0 +1,37 @@
+{
+ "DENSE-OCC_12": {
+  "ok": true,
+  "BA": 0.9416666666666667,
+  "null_mean_finite": true
+ },
+ "DENSE-INT_12": {
+  "ok": true,
+  "BA": 0.9722222222222222,
+  "null_mean_finite": true
+ },
+ "DENSE_12": {
+  "ok": true,
+  "BA": 0.9722222222222222,
+  "null_mean_finite": true
+ },
+ "DENSE-OCC_6": {
+  "ok": true,
+  "BA": 0.9361111111111111,
+  "null_mean_finite": true
+ },
+ "DENSE-INT_6": {
+  "ok": true,
+  "BA": 0.9722222222222222,
+  "null_mean_finite": true
+ },
+ "Q1_absolute": {
+  "ok": true,
+  "BA": 0.8222222222222222,
+  "null_mean_finite": true
+ },
+ "EDGE_mixed": {
+  "ok": true,
+  "BA": 0.7027777777777777,
+  "null_mean_finite": true
+ }
+}

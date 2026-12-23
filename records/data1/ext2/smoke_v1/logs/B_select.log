@@ -1,0 +1,6 @@
+=== 2026-12-09T12:04:06+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage B_select --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[select] 2/2 4s peak_rss=1.46GiB shards_released=1
+[select] page cache released for 2 of 2 shards streamed
+[select] 2/2 6s peak_rss=1.97GiB shards_released=1
+[select] page cache released for 2 of 2 shards streamed
+[select] R {'included': 2, 'E2': 0, 'E5': 0, 'ineligible': 0}; A {'included': 2, 'E2': 0, 'E5': 0, 'ineligible': 0}; eligible (both levels) 2; time selection differs 0

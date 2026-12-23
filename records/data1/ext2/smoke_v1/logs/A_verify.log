@@ -1,0 +1,2 @@
+=== 2026-12-09T11:37:29+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage A_verify --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[verify] 6 / 6 model outputs ok; canary {'ckpt_hcpya-mni_seed42.json': True, 'ckpt_hcpya-native_seed42.json': True, 'ckpt_readyneuro-22373h_seed42.json': True, 'random_101.json': True}; all_ok=True

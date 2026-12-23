@@ -1,0 +1,121 @@
+{
+ "code": "scripts/ext1_analysis_v3.py select (SEL and cohort_sex re-pointed to the subset)",
+ "subset": "roundrobin",
+ "n_subjects": 20,
+ "subjects": [
+  [
+   "ds004665",
+   "sub-003"
+  ],
+  [
+   "ds008507",
+   "sub-01"
+  ],
+  [
+   "ds008557",
+   "sub-01"
+  ],
+  [
+   "ds008579",
+   "sub-102041"
+  ],
+  [
+   "ds008765",
+   "sub-OA001"
+  ],
+  [
+   "ds008844",
+   "sub-9025"
+  ],
+  [
+   "ds008919",
+   "sub-002"
+  ],
+  [
+   "ds008985",
+   "sub-9001"
+  ],
+  [
+   "ds009062",
+   "sub-002"
+  ],
+  [
+   "ds004665",
+   "sub-004"
+  ],
+  [
+   "ds008507",
+   "sub-02"
+  ],
+  [
+   "ds008557",
+   "sub-02"
+  ],
+  [
+   "ds008579",
+   "sub-103679"
+  ],
+  [
+   "ds008765",
+   "sub-OA002"
+  ],
+  [
+   "ds008844",
+   "sub-9026"
+  ],
+  [
+   "ds008919",
+   "sub-004"
+  ],
+  [
+   "ds008985",
+   "sub-9002"
+  ],
+  [
+   "ds009062",
+   "sub-003"
+  ],
+  [
+   "ds004665",
+   "sub-006"
+  ],
+  [
+   "ds008507",
+   "sub-03"
+  ]
+ ],
+ "cold_start": true,
+ "shard_bytes_total": 11443763200,
+ "shards_resident_before_bytes": 0,
+ "shards_resident_after_bytes": 0,
+ "process_read_bytes_from_storage": 11443785728,
+ "wall_seconds": 90.68,
+ "ru_maxrss_bytes": 3719446528,
+ "cgroup_at_start": {
+  "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/run-r876976c0b0654b06b64e03d96aab118d.scope",
+  "memory.max": "34359738368",
+  "memory.swap.max": "0",
+  "memory.peak_bytes": 10137600,
+  "memory.current_bytes": 10137600,
+  "stat_anon_bytes": 9801728,
+  "stat_file_bytes": 0,
+  "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+  "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+ },
+ "cgroup_at_end": {
+  "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/run-r876976c0b0654b06b64e03d96aab118d.scope",
+  "memory.max": "34359738368",
+  "memory.swap.max": "0",
+  "memory.peak_bytes": 4961980416,
+  "memory.current_bytes": 337068032,
+  "stat_anon_bytes": 333852672,
+  "stat_file_bytes": 81920,
+  "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+  "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+ },
+ "threads_env": {
+  "OMP_NUM_THREADS": "8",
+  "OPENBLAS_NUM_THREADS": "8",
+  "MKL_NUM_THREADS": "8"
+ }
+}

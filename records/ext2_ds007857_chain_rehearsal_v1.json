@@ -1,0 +1,397 @@
+{
+ "created": "2026-12-09T09:46:15+09:00",
+ "scratch": "/data1/test/readyneuro/ext2/scratch/ds007857_chain_rehearsal_v1",
+ "cases": {
+  "1_normal": {
+   "complete": true,
+   "stopped": null,
+   "stage_seconds": {
+    "wait_main": null,
+    "build": 170.4,
+    "build_check": 0.2,
+    "select": 12.3,
+    "extract": 52.2,
+    "verify": 7.9,
+    "features": 89.2,
+    "analyze": 10.1
+   },
+   "stage_peak_bytes": {
+    "wait_main": null,
+    "build": "2338004992",
+    "build_check": "36782080",
+    "select": "484024320",
+    "extract": "2587623424",
+    "verify": "48553984",
+    "features": "779993088",
+    "analyze": "638386176"
+   },
+   "build_progress": {
+    "updated": "2026-12-09T10:11:20+09:00",
+    "R": {
+     "done": 72,
+     "E1": 0,
+     "remaining": 0
+    },
+    "A": {
+     "done": 72,
+     "E1": 0,
+     "remaining": 0
+    },
+    "running": 0,
+    "free_gb": 882.8,
+    "status": "complete"
+   },
+   "eligibility": {
+    "n_subjects": 72,
+    "n_eligible": 70,
+    "ineligible_R": [],
+    "ineligible_A": [
+     "ds007857__020",
+     "ds007857__030"
+    ],
+    "per_level": {
+     "created": "2026-12-09T10:11:20+09:00",
+     "R": {
+      "included": 72,
+      "E2": 0,
+      "E5": 0,
+      "ineligible": 0
+     },
+     "A": {
+      "included": 72,
+      "E2": 1,
+      "E5": 0,
+      "ineligible": 2
+     }
+    },
+    "time_selection_n_differ": 0
+   },
+   "verify_all_ok": true,
+   "result": "evaluated",
+   "launches": 1,
+   "analysis": {
+    "counts": {
+     "F": 34,
+     "M": 36,
+     "n": 70
+    },
+    "dense_run": true,
+    "families_1": [
+     "D2",
+     "DENSE_12",
+     "EMB",
+     "GEO"
+    ],
+    "families_2": [
+     "D2",
+     "DENSE_12",
+     "EMB",
+     "GEO",
+     "SCALE1",
+     "SCALE3"
+    ],
+    "EMB_1": {
+     "BA_R": 1.0,
+     "BA_A": 1.0,
+     "rho": 1.0
+    },
+    "seconds": 9.7
+   },
+   "rc": 0,
+   "transient_failure_attempts": [
+    "failed",
+    "ok"
+   ],
+   "scratch_left": [],
+   "pass": true
+  },
+  "8_analyze_refuses": {
+   "analyze_rc": 4,
+   "message": "[ext2-ds007857] refusing: /data1/test/readyneuro/ext2/scratch/ds007857_chain_rehearsal_v1/c1/chain_v1/analysis/ext2_ds007857_results_v1.json exists (run once)",
+   "results_unchanged": true,
+   "chain_again_rc": 2,
+   "chain_again_message": "[ds007857-chain] refusing to start: [('no ds results yet (ext2_ds007857_results_v1.json / ds007857_stopped.json; run once)', '')]",
+   "pass": true
+  },
+  "2_main_stopped": {
+   "rc": 2,
+   "stopped": {
+    "stopped": "2026-12-09T10:14:12+09:00",
+    "run_id": "e1ac1b48efda4195ac14a61c17430c1a",
+    "stage": "wait_main",
+    "reason": "the main chain stopped: extract_A: rehearsal: synthetic stop",
+    "main_chain_stopped": {
+     "stopped": "2026-12-09T10:14:12+09:00",
+     "stage": "extract_A",
+     "reason": "rehearsal: synthetic stop"
+    }
+   },
+   "relaunch_rc": 2,
+   "build_root_created": false,
+   "pass": true
+  },
+  "3_no_fetch_verified": {
+   "rc": 2,
+   "root_created": false,
+   "message": "[ds007857-chain] refusing to start: [('FETCH_VERIFIED.json (fetch v2) and its files', '/data1/test/readyneuro/ext2/scratch/ds007857_chain_rehearsal_v1/c3/raw/FETCH_VERIFIED.json missing (the user runs scripts/ext2_ds007857_fetch_v2.py first)')]",
+   "pass": true
+  },
+  "4_first8_stop": {
+   "rc": 2,
+   "stage": "build",
+   "reason": "rc=2 inner=2; log /data1/test/readyneuro/ext2/scratch/ds007857_chain_rehearsal_v1/c4/chain_v1/logs/build.log; first 8 finished subjects of A: 4 with E1, E3 or E4 (limit 4): ['ds007857__000', 'ds007857__001', 'ds007857__002', 'ds007857__003']",
+   "done": {
+    "R": 5,
+    "A": 4
+   },
+   "first_check": {
+    "R": {
+     "first_finished": [
+      "ds007857__000",
+      "ds007857__001",
+      "ds007857__002",
+      "ds007857__003",
+      "ds007857__004"
+     ],
+     "hits": []
+    },
+    "A": {
+     "first_finished": [
+      "ds007857__000",
+      "ds007857__001",
+      "ds007857__002",
+      "ds007857__003"
+     ],
+     "hits": [
+      "ds007857__000",
+      "ds007857__001",
+      "ds007857__002",
+      "ds007857__003"
+     ]
+    }
+   },
+   "pass": true
+  },
+  "5_e1_60_stop": {
+   "rc": 2,
+   "stage": "build",
+   "reason": "007857__016', 'ds007857__017', 'ds007857__018', 'ds007857__019', 'ds007857__020', 'ds007857__021', 'ds007857__022', 'ds007857__023', 'ds007857__024', 'ds007857__025', 'ds007857__026', 'ds007857__027']",
+   "n_E1": 60,
+   "progress": {
+    "R": {
+     "done": 8,
+     "E1": 60,
+     "remaining": 4
+    },
+    "A": {
+     "done": 67,
+     "E1": 0,
+     "remaining": 5
+    },
+    "running": 0,
+    "free_gb": 910.9
+   },
+   "pass": true
+  },
+  "6_kill_resume": {
+   "complete": true,
+   "stopped": null,
+   "stage_seconds": {
+    "wait_main": null,
+    "build": 165.4,
+    "build_check": 0.2,
+    "select": 10.8,
+    "extract": 49.2,
+    "verify": 7.3,
+    "features": 80.6,
+    "analyze": 9.7
+   },
+   "stage_peak_bytes": {
+    "wait_main": null,
+    "build": "2052202496",
+    "build_check": "36601856",
+    "select": "484241408",
+    "extract": "2144268288",
+    "verify": "47894528",
+    "features": "768270336",
+    "analyze": "595918848"
+   },
+   "build_progress": {
+    "updated": "2026-12-09T10:19:08+09:00",
+    "R": {
+     "done": 64,
+     "E1": 0,
+     "remaining": 0
+    },
+    "A": {
+     "done": 64,
+     "E1": 0,
+     "remaining": 0
+    },
+    "running": 0,
+    "free_gb": 907.3,
+    "status": "complete"
+   },
+   "eligibility": {
+    "n_subjects": 64,
+    "n_eligible": 64,
+    "ineligible_R": [],
+    "ineligible_A": [],
+    "per_level": {
+     "created": "2026-12-09T10:19:08+09:00",
+     "R": {
+      "included": 64,
+      "E2": 0,
+      "E5": 0,
+      "ineligible": 0
+     },
+     "A": {
+      "included": 64,
+      "E2": 0,
+      "E5": 0,
+      "ineligible": 0
+     }
+    },
+    "time_selection_n_differ": 0
+   },
+   "verify_all_ok": true,
+   "result": "evaluated",
+   "launches": 3,
+   "analysis": {
+    "counts": {
+     "F": 32,
+     "M": 32,
+     "n": 64
+    },
+    "dense_run": true,
+    "families_1": [
+     "D2",
+     "DENSE_12",
+     "EMB",
+     "GEO"
+    ],
+    "families_2": [
+     "D2",
+     "DENSE_12",
+     "EMB",
+     "GEO",
+     "SCALE1",
+     "SCALE3"
+    ],
+    "EMB_1": {
+     "BA_R": 1.0,
+     "BA_A": 1.0,
+     "rho": 1.0
+    },
+    "seconds": 9.3
+   },
+   "kills": [
+    {
+     "phase": "build",
+     "done_R": 6,
+     "done_A": 5,
+     "time": "2026-12-09T10:16:20+09:00"
+    },
+    {
+     "phase": "extract",
+     "models_complete": 6,
+     "time": "2026-12-09T10:19:25+09:00"
+    }
+   ],
+   "scopes_left_after_kills": [],
+   "rc_after_resume": 0,
+   "interrupted_attempts": 2,
+   "incomplete_moved_aside": [],
+   "pass": true
+  },
+  "7_not_evaluable": {
+   "complete": true,
+   "stopped": null,
+   "stage_seconds": {
+    "wait_main": null,
+    "build": 93.7,
+    "build_check": 0.2,
+    "select": 7.5,
+    "extract": 48.2,
+    "verify": 4.6,
+    "features": 51.5,
+    "analyze": 0.3
+   },
+   "stage_peak_bytes": {
+    "wait_main": null,
+    "build": "1687343104",
+    "build_check": "36777984",
+    "select": "483913728",
+    "extract": "1784692736",
+    "verify": "46391296",
+    "features": "758157312",
+    "analyze": "43175936"
+   },
+   "build_progress": {
+    "updated": "2026-12-09T10:23:28+09:00",
+    "R": {
+     "done": 40,
+     "E1": 0,
+     "remaining": 0
+    },
+    "A": {
+     "done": 40,
+     "E1": 0,
+     "remaining": 0
+    },
+    "running": 0,
+    "free_gb": 892.6,
+    "status": "complete"
+   },
+   "eligibility": {
+    "n_subjects": 40,
+    "n_eligible": 40,
+    "ineligible_R": [],
+    "ineligible_A": [],
+    "per_level": {
+     "created": "2026-12-09T10:23:29+09:00",
+     "R": {
+      "included": 40,
+      "E2": 0,
+      "E5": 0,
+      "ineligible": 0
+     },
+     "A": {
+      "included": 40,
+      "E2": 0,
+      "E5": 0,
+      "ineligible": 0
+     }
+    },
+    "time_selection_n_differ": 0
+   },
+   "verify_all_ok": true,
+   "result": "評価できない",
+   "launches": 1,
+   "rc": 0,
+   "stopped_record": {
+    "counts": {
+     "F": 20,
+     "M": 20,
+     "n": 40
+    },
+    "result": "評価できない",
+    "rule": "F < 30 or M < 30 (plan 5)"
+   },
+   "pass": true
+  },
+  "9_main_results_missing": {
+   "rc": 2,
+   "stage": "analyze",
+   "reason": "the main results file is missing: /data1/test/readyneuro/ext2/scratch/ds007857_chain_rehearsal_v1/main_no_results/analysis/ext2_results_v1.json",
+   "features_ok": "ok",
+   "analysis_dir": false,
+   "pass": true
+  }
+ },
+ "main_world_reused": false,
+ "main_chain_rehearsal_seconds": 1334,
+ "all_pass": true,
+ "seconds": 2550,
+ "scopes_running_at_end": []
+}

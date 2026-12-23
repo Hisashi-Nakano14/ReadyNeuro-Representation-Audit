@@ -1,0 +1,17 @@
+name	tar	tar_sha256	time_utc	verification	contains_instructions
+ext1_analyze_fix_timestamp	ext1_analyze_fix_bundle_v1.tar	16f2b5257a9dc95a782bc3b4d264e767cf0d913748cf1f9f0dffe26785dc1385	Dec  7 23:39:48 2026 GMT	digicert OK	yes
+ext1_prereg_timestamp	ext1_prereg_bundle_v1.tar	1524e9681f18577124fcf7296f63d470af2c9cbbe40e9bc03795ac686cd8c1e7	Dec  1 07:02:19 2026 GMT	digicert OK; freetsa OK	yes
+ext1_results_timestamp	ext1_results_bundle_v1.tar (not included)	a0188ebcf91a44aa4eea18877dce9c1e59aa37fbb0a37744d99595ef57ea368a	Dec  7 23:51:09 2026 GMT	digicert OK (verified against the recorded sha256)	no
+ext1_select_oom_fix_timestamp	ext1_select_oom_fix_bundle_v1.tar	f61f0f77685e161ef801953c76fc21f5766e419601c16832548c3fd60067408c	Dec  6 23:41:15 2026 GMT	digicert OK; freetsa OK	yes
+ext2_analysis_code_freeze_v1_timestamp	bundle_v1.tar	339802c35993c07b765b9f67b31e7acc11310524e4a6d89b52d48d36cdabaf1e	Dec  8 11:02:42 2026 GMT	digicert OK	no
+ext2_analysis_plan_v3_amend1_timestamp	bundle_v1.tar	091db36e64cf03a632d2d517d2a413a94f6d713d80400a692c0908d634d9c45c	Dec  8 08:12:56 2026 GMT	digicert OK	yes
+ext2_analysis_plan_v3_timestamp	ext2_analysis_plan_v3_bundle_v1.tar	dcfdc2ad971aa6c489f7507e02b8f80381ce3b4f293008325bb0ad30d3101308	Dec  8 08:06:31 2026 GMT	digicert OK	yes
+ext2_criteria_timestamp	ext2_criteria_bundle_v1.tar	38ab9a9a12fb8ff9bda4d715992631e8200e8fede29267c2fce84544116e9553	Dec  8 01:12:57 2026 GMT	digicert OK	yes
+ext2_ds007857_chain_v1_timestamp	bundle_v1.tar	09374d220ec5dfa3f9d5377fdd3891024737f8d333334451a7d51e2ad071e1d9	Dec  9 01:30:24 2026 GMT	digicert OK	yes
+ext2_ds007857_results_timestamp	bundle_v1.tar	8e1632e2200d3e9659a7df7e697e8121ea1f5be6b1a7d1e4b7dd33e75220054c	Dec 20 22:58:43 2026 GMT	digicert OK	no
+ext2_pilot_criteria_timestamp	ext2_pilot_criteria_bundle_v1.tar	36f142f8ecf482651e2a30031588b1aec937e615103901751c77f20cb8df94c2	Dec  8 02:11:30 2026 GMT	digicert OK	yes
+ext2_pilot_criteria_v2_timestamp	ext2_pilot_criteria_bundle_v2.tar	dca8bf8ac9a3101c37b6b83a1c63695d34745b3e643a299da7ffe5795df6ee3d	Dec  8 03:51:05 2026 GMT	digicert OK	yes
+ext2_postresult_notes_timestamp	bundle_v1.tar	2c67087da2105dcc1852e03bfe960672f8f4e1ed18a36c3192b371235f350d35	Dec 20 23:12:35 2026 GMT	digicert OK	no
+ext2_processing_plan_v1_timestamp	ext2_processing_plan_bundle_v1.tar	3147dd246fad7c090200410e614ec05af811fac741af762cdbabce3bc4b6e5f9	Dec  8 06:53:59 2026 GMT	digicert OK	yes
+ext2_results_recording_plan_v1_timestamp	bundle_v1.tar	a2a9f32dea2bd2555fc591f35bf2d4d89ce783f2e70cba01f40b60df66419f6c	Dec  9 05:27:25 2026 GMT	digicert OK	yes
+ext2_results_timestamp	bundle_v1.tar (not included)	b8373b28766c7201212c9bf05396e335a17f91b19063df17e378ebd0a1ee1863	Dec 20 22:52:26 2026 GMT	digicert OK (verified against the recorded sha256)	no

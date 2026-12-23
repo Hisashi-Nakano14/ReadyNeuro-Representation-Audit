@@ -1,0 +1,577 @@
+{
+ "created": "2026-12-08T18:43:28+09:00",
+ "scratch": "/data1/test/readyneuro/ext2/scratch/chain_rehearsal_v1",
+ "cases": {
+  "1_normal": {
+   "rc": 0,
+   "complete": true,
+   "stopped": null,
+   "analysis_stopped": null,
+   "world_seconds": 88,
+   "chain_seconds": 1300,
+   "stage_seconds": {
+    "wait_build": null,
+    "build_check": 0.1,
+    "select_A": 9.9,
+    "extract_A": 26.2,
+    "extract_R_hcpya": 7.1,
+    "verify": 8.6,
+    "features": 66.1,
+    "analyze": 1182.3
+   },
+   "stage_peak_bytes": {
+    "wait_build": null,
+    "build_check": "22491136",
+    "select_A": "463073280",
+    "extract_A": "2143776768",
+    "extract_R_hcpya": "1036738560",
+    "verify": "42196992",
+    "features": "732446720",
+    "analyze": "1546985472"
+   },
+   "verify_all_ok": true,
+   "canary": {
+    "ckpt_hcpya-mni_seed42.json": true,
+    "ckpt_hcpya-native_seed42.json": true,
+    "ckpt_readyneuro-22373h_seed42.json": true,
+    "random_101.json": true
+   },
+   "check_3_10_ok": true,
+   "n_paired": 106,
+   "GEO": {
+    "BA_R": 1.0,
+    "BA_A": 0.4903846153846154,
+    "rho": -0.019230769230769162,
+    "status": "REMOVED"
+   },
+   "EMB": {
+    "BA_R": 1.0,
+    "BA_A": 0.9836182336182338,
+    "rho": 0.9672364672364675,
+    "status": "RETAINED"
+   },
+   "row": "REMOVED|RETAINED",
+   "n_differ_3_9": 3,
+   "dense": {
+    "run": true,
+    "excluded": 0
+   },
+   "eligibility": {
+    "E1": 0,
+    "E3": 1,
+    "E4": 1,
+    "E2": 0,
+    "E5": 0
+   },
+   "summary_md": true,
+   "pass": true
+  },
+  "8_analyze_refuses": {
+   "analyze_rc": 4,
+   "message": "[ext2-analyze] refusing: /data1/test/readyneuro/ext2/scratch/chain_rehearsal_v1/c1/chain/analysis/ext2_results_v1.json exists (the analysis is run once)",
+   "results_unchanged": true,
+   "chain_again_rc": 0,
+   "chain_note": null,
+   "pass": true
+  },
+  "2_build_aborted": {
+   "rc": 2,
+   "stopped": {
+    "stopped": "2026-12-08T19:08:03+09:00",
+    "run_id": "314ce1c974b043cda0193a7610dc22d3",
+    "stage": "wait_build",
+    "reason": "the build stopped: rehearsal: canary mismatch (synthetic)",
+    "build_aborted": {
+     "reason": "rehearsal: canary mismatch (synthetic)"
+    }
+   },
+   "relaunch_rc": 2,
+   "pass": true
+  },
+  "3_canary_mismatch": {
+   "rc": 2,
+   "stage": "extract_A",
+   "extract_stop": {
+    "time": "2026-12-08T19:09:43+09:00",
+    "reason": "canary mismatch random:101",
+    "subjects": {
+     "dsR03__0300": {
+      "bitwise": false
+     }
+    }
+   },
+   "part0_models_after_mismatch": [],
+   "canary_files": [
+    "ckpt_readyneuro-22373h_seed42.json",
+    "random_101.json"
+   ],
+   "pass": true
+  },
+  "5_ineligible_33": {
+   "rc": 2,
+   "stage": "build_check",
+   "counts": {
+    "E1": 11,
+    "E3": 11,
+    "E4": 11,
+    "union": 33
+   },
+   "pass": true
+  },
+  "4_match_check": {
+   "rc": 2,
+   "stage": "analyze",
+   "analysis_stopped_rule": "3.10 check: computed != ext1 record (> 1e-12)",
+   "D2": {
+    "record": 0.9444444454444444,
+    "computed": 0.9444444444444444,
+    "diff": -9.999999717180685e-10,
+    "ok": false
+   },
+   "results_written": false,
+   "note": "case 1's chain outputs copied; only the record and the analyze stage reset",
+   "pass": true
+  },
+  "6_studies_lt_8": {
+   "rc": 2,
+   "complete": false,
+   "stopped": {
+    "stopped": "2026-12-08T19:14:29+09:00",
+    "run_id": "00e423b1075e4bc6913ae69dcd2afc0b",
+    "stage": "analyze",
+    "reason": "rc=3 inner=3; log /data1/test/readyneuro/ext2/scratch/chain_rehearsal_v1/c6/chain/logs/analyze.log; [ext2-analyze] STOP: 7 retained studies (< 8)",
+    "build_check.json": {
+     "created": "2026-12-08T19:12:36+09:00",
+     "n_cohort": 108,
+     "n_done": 108,
+     "E1": [],
+     "E3": [],
+     "E4": [],
+     "counts": {
+      "E1": 0,
+      "E3": 0,
+      "E4": 0,
+      "union": 0
+     },
+     "problems": [],
+     "build_canary": {
+      "state": "passed"
+     }
+    },
+    "select_A/select_eligibility.json": {
+     "created": "2026-12-08T19:12:44+09:00",
+     "E2": [],
+     "E5": [
+      "dsR00__0001",
+      "dsR00__0002",
+      "dsR01__0101",
+      "dsR01__0102"
+     ],
+     "coverage_selected_run": {
+      "dsR00__0000": 0.9198154046549462,
+      "dsR00__0003": 0.9132613730966114,
+      "dsR00__0004": 0.8833448786754161,
+      "dsR00__0005": 0.9040462925448083,
+      "dsR00__0006": 0.9072629359317944,
+      "dsR00__0007": 0.907157347840257,
+      "dsR00__0008": 0.9126365968375467,
+      "dsR00__0009": 0.9017727139755153,
+      "dsR00__0010": 0.9066229459713213,
+      "dsR00__0011": 0.9085251542623155,
+      "dsR01__0100": 0.9055367588181981,
+      "dsR01__0103": 0.8968952403170988,
+      "dsR01__0104": 0.9229676346993074,
+      "dsR01__0105": 0.8938790082465857,
+      "dsR01__0106": 0.8907688301405869,
+      "dsR01__0107": 0.904297681094613,
+      "dsR01__0108": 0.8826676736935042,
+      "dsR01__0109": 0.9229631693800912,
+      "dsR01__0110": 0.9063026531250217,
+      "dsR01__0111": 0.8970861192559824,
+      "dsR02__0200": 0.9080199329298921,
+      "dsR02__0201": 0.8979472193168476,
+      "dsR02__0202": 0.9091450781561434,
+      "dsR02__0203": 0.8946510741254315,
+      "dsR02__0204": 0.8976156881661155,
+      "dsR02__0205": 0.9248331462033094,
+      "dsR02__0206": 0.8779155793949031,
+      "dsR02__0207": 0.913751472660806,
+      "dsR02__0208": 0.8767115369904787,
+      "dsR02__0209": 0.9155088842962869,
+      "dsR02__0210": 0.8771871535223909,
+      "dsR02__0211": 0.9018107416457497,
+      "dsR03__0300": 0.9219149375567213,
+      "dsR03__0301": 0.906159068190027,
+      "dsR03__0302": 0.8969693627441302,
+      "dsR03__0303": 0.9211022675037385,
+      "dsR03__0304": 0.8982858858187683,
+      "dsR03__0305": 0.8760768838576042,
+      "dsR03__0306": 0.9248195944353939,
+      "dsR03__0307": 0.8975073506240733,
+      "dsR03__0308": 0.913080201332923,
+      "dsR03__0309": 0.9159827416529879,
+      "dsR03__0310": 0.8848408457590268,
+      "dsR03__0311": 0.9143785258405842,
+      "dsR04__0400": 0.9212664962164127,
+      "dsR04__0401": 0.9087220280547627,
+      "dsR04__0402": 0.9193302861531265,
+      "dsR04__0403": 0.8988627050071955,
+      "dsR04__0404": 0.9165885403752327,
+      "dsR04__0405": 0.8940464926534333,
+      "dsR04__0406": 0.9046047577401624,
+      "dsR04__0407": 0.8922940573655069,
+      "dsR04__0408": 0.9201262018526905,
+      "dsR04__0409": 0.8915939917205833,
+      "dsR04__0410": 0.88081491246121,
+      "dsR04__0411": 0.8925649075768888,
+      "dsR05__0500": 0.8976115329773166,
+      "dsR05__0501": 0.9054652897641063,
+      "dsR05__0502": 0.9008649582508952,
+      "dsR05__0503": 0.9019787160446867,
+      "dsR05__0504": 0.8830962598673068,
+      "dsR05__0505": 0.8918361089541577,
+      "dsR05__0506": 0.8756097644101829,
+      "dsR05__0507": 0.8927718953113072,
+      "dsR05__0508": 0.9145243695355021,
+      "dsR05__0509": 0.9089423257159069,
+      "dsR05__0510": 0.9006905589136295,
+      "dsR05__0511": 0.9035941753536463,
+      "dsR06__0600": 0.8975679915165529,
+      "dsR06__0601": 0.9076528247795068,
+      "dsR06__0602": 0.9203734594746493,
+      "dsR06__0603": 0.9138615174451843,
+      "dsR06__0604": 0.8952389381011017,
+      "dsR06__0605": 0.8900111774913967,
+      "dsR06__0606": 0.9168042734730989,
+      "dsR06__0607": 0.9158907250850462,
+      "dsR06__0608": 0.9126165417954326,
+      "dsR06__0609": 0.8795445382595063,
+      "dsR06__0610": 0.8860456383321434,
+      "dsR06__0611": 0.9113857087097131,
+      "dsR07__0700": 0.8819614225300029,
+      "dsR07__0701": 0.9065991719835438,
+      "dsR07__0702": 0.8825463932938874,
+      "dsR07__0703": 0.9227064253180288,
+      "dsR07__0704": 0.8998505963943899,
+      "dsR07__0705": 0.8761788674630225,
+      "dsR07__0706": 0.905137346754782,
+      "dsR07__0707": 0.8847733261878602,
+      "dsR07__0708": 0.9151267384178937,
+      "dsR07__0709": 0.9183725450537168,
+      "dsR07__0710": 0.886163757299073,
+      "dsR07__0711": 0.894560243259184,
+      "dsR08__0800": 0.8940258925780654,
+      "dsR08__0801": 0.8931750263436697,
+      "dsR08__0802": 0.8994144392432645,
+      "dsR08__0803": 0.9186046003480443,
+      "dsR08__0804": 0.9104120714822784,
+      "dsR08__0805": 0.9104501506662928,
+      "dsR08__0806": 0.9141965682501905,
+      "dsR08__0807": 0.9234236125368626,
+      "dsR08__0808": 0.8816411971929483,
+      "dsR08__0809": 0.9091731047956273,
+      "dsR08__0810": 0.9097084143199027,
+      "dsR08__0811": 0.9041766682174057
+     },
+     "counts": {
+      "E1": 0,
+      "E2": 0,
+      "E3": 0,
+      "E4": 0,
+      "E5": 4,
+      "union": 4
+     },
+     "E5_reasons": {
+      "dsR00__0001": "K=18 not feasible (M=12)",
+      "dsR00__0002": "K=18 not feasible (M=12)",
+      "dsR01__0101": "K=18 not feasible (M=12)",
+      "dsR01__0102": "K=18 not feasible (M=12)"
+     },
+     "unexpected_E1_reasons": []
+    },
+    "analysis/analysis_stopped.json": {
+     "run": {
+      "run_id": "e50e626555a0431186f8e10d72ed010c",
+      "started": "2026-12-08T19:14:29+09:00",
+      "plan_tag": "ext2-analysis-plan-v3",
+      "amendment_tag": "ext2-analysis-plan-v3-amend1",
+      "code_tag": "ext2-analysis-code-freeze-v1",
+      "code_commit": null,
+      "code_sha256": "f395eb1948db8816eb42e9075c4c8e863f25b91197ee4e23595960c51e256290",
+      "bootstrap_seed": 20261208,
+      "n_boot": 30,
+      "processes": 2
+     },
+     "eligibility": {
+      "A_counts": {
+       "E1": 0,
+       "E3": 0,
+       "E4": 0,
+       "E2": 0,
+       "E5": 4
+      },
+      "R_counts": {
+       "E1": 0,
+       "E3": 0,
+       "E4": 0,
+       "E2": 0,
+       "E5": 0
+      },
+      "n_ineligible": 4
+     },
+     "n_cohort": 108,
+     "n_paired_before_retention": 104,
+     "stopped": "2026-12-08T19:14:29+09:00",
+     "rule": "retained studies < 8",
+     "retained_studies": [
+      "dsR02",
+      "dsR03",
+      "dsR04",
+      "dsR05",
+      "dsR06",
+      "dsR07",
+      "dsR08"
+     ],
+     "n_retained": 7,
+     "paired_by_study_sex": {
+      "dsR00": {
+       "F": 4,
+       "M": 6
+      },
+      "dsR01": {
+       "F": 4,
+       "M": 6
+      },
+      "dsR02": {
+       "F": 6,
+       "M": 6
+      },
+      "dsR03": {
+       "F": 6,
+       "M": 6
+      },
+      "dsR04": {
+       "F": 6,
+       "M": 6
+      },
+      "dsR05": {
+       "F": 6,
+       "M": 6
+      },
+      "dsR06": {
+       "F": 6,
+       "M": 6
+      },
+      "dsR07": {
+       "F": 6,
+       "M": 6
+      },
+      "dsR08": {
+       "F": 6,
+       "M": 6
+      }
+     }
+    }
+   },
+   "analysis_stopped": {
+    "run": {
+     "run_id": "e50e626555a0431186f8e10d72ed010c",
+     "started": "2026-12-08T19:14:29+09:00",
+     "plan_tag": "ext2-analysis-plan-v3",
+     "amendment_tag": "ext2-analysis-plan-v3-amend1",
+     "code_tag": "ext2-analysis-code-freeze-v1",
+     "code_commit": null,
+     "code_sha256": "f395eb1948db8816eb42e9075c4c8e863f25b91197ee4e23595960c51e256290",
+     "bootstrap_seed": 20261208,
+     "n_boot": 30,
+     "processes": 2
+    },
+    "eligibility": {
+     "A_counts": {
+      "E1": 0,
+      "E3": 0,
+      "E4": 0,
+      "E2": 0,
+      "E5": 4
+     },
+     "R_counts": {
+      "E1": 0,
+      "E3": 0,
+      "E4": 0,
+      "E2": 0,
+      "E5": 0
+     },
+     "n_ineligible": 4
+    },
+    "n_cohort": 108,
+    "n_paired_before_retention": 104,
+    "stopped": "2026-12-08T19:14:29+09:00",
+    "rule": "retained studies < 8",
+    "retained_studies": [
+     "dsR02",
+     "dsR03",
+     "dsR04",
+     "dsR05",
+     "dsR06",
+     "dsR07",
+     "dsR08"
+    ],
+    "n_retained": 7,
+    "paired_by_study_sex": {
+     "dsR00": {
+      "F": 4,
+      "M": 6
+     },
+     "dsR01": {
+      "F": 4,
+      "M": 6
+     },
+     "dsR02": {
+      "F": 6,
+      "M": 6
+     },
+     "dsR03": {
+      "F": 6,
+      "M": 6
+     },
+     "dsR04": {
+      "F": 6,
+      "M": 6
+     },
+     "dsR05": {
+      "F": 6,
+      "M": 6
+     },
+     "dsR06": {
+      "F": 6,
+      "M": 6
+     },
+     "dsR07": {
+      "F": 6,
+      "M": 6
+     },
+     "dsR08": {
+      "F": 6,
+      "M": 6
+     }
+    }
+   },
+   "world_seconds": 86,
+   "chain_seconds": 113,
+   "stage_seconds": {
+    "wait_build": null,
+    "build_check": 0.1,
+    "select_A": 8.2,
+    "extract_A": 26.2,
+    "extract_R_hcpya": 7.2,
+    "verify": 7.4,
+    "features": 63.3,
+    "analyze": 0.2
+   },
+   "stage_peak_bytes": {
+    "wait_build": null,
+    "build_check": "22372352",
+    "select_A": "485339136",
+    "extract_A": "2086105088",
+    "extract_R_hcpya": "1035935744",
+    "verify": "41648128",
+    "features": "720367616",
+    "analyze": "31997952"
+   },
+   "verify_all_ok": true,
+   "canary": {
+    "ckpt_hcpya-mni_seed42.json": true,
+    "ckpt_hcpya-native_seed42.json": true,
+    "ckpt_readyneuro-22373h_seed42.json": true,
+    "random_101.json": true
+   },
+   "pass": true
+  },
+  "7_kill_resume": {
+   "killed_at": {
+    "stage": "extract_A",
+    "models_complete": 2,
+    "time": "2026-12-08T19:16:06+09:00"
+   },
+   "scopes_left_after_kill": [],
+   "rc_after_resume": 0,
+   "complete": true,
+   "launches": 2,
+   "incomplete_dirs_moved_aside": [],
+   "check_3_10_ok": true,
+   "pass": true
+  },
+  "9_missing_members": {
+   "rc": 0,
+   "complete": true,
+   "stopped": null,
+   "analysis_stopped": null,
+   "world_seconds": 84,
+   "chain_seconds": 1271,
+   "stage_seconds": {
+    "wait_build": null,
+    "build_check": 0.1,
+    "select_A": 9.8,
+    "extract_A": 26.2,
+    "extract_R_hcpya": 7.2,
+    "verify": 7.6,
+    "features": 65.2,
+    "analyze": 1155.0
+   },
+   "stage_peak_bytes": {
+    "wait_build": null,
+    "build_check": "22261760",
+    "select_A": "463134720",
+    "extract_A": "2135945216",
+    "extract_R_hcpya": "1036451840",
+    "verify": "42258432",
+    "features": "750018560",
+    "analyze": "1534967808"
+   },
+   "verify_all_ok": true,
+   "canary": {
+    "ckpt_hcpya-mni_seed42.json": true,
+    "ckpt_hcpya-native_seed42.json": true,
+    "ckpt_readyneuro-22373h_seed42.json": true,
+    "random_101.json": true
+   },
+   "check_3_10_ok": true,
+   "n_paired": 108,
+   "GEO": {
+    "BA_R": 1.0,
+    "BA_A": 0.4907407407407407,
+    "rho": -0.0185185185185186,
+    "status": "REMOVED"
+   },
+   "EMB": {
+    "BA_R": 1.0,
+    "BA_A": 0.9935897435897434,
+    "rho": 0.9871794871794868,
+    "status": "RETAINED"
+   },
+   "row": "REMOVED|RETAINED",
+   "n_differ_3_9": 0,
+   "dense": {
+    "run": true,
+    "excluded": 3
+   },
+   "eligibility": {
+    "E1": 0,
+    "E3": 0,
+    "E4": 0,
+    "E2": 0,
+    "E5": 0
+   },
+   "summary_md": true,
+   "dense_missing_listed": [
+    "dsR03__0304",
+    "dsR03__0305",
+    "dsR03__0306"
+   ],
+   "pass": true
+  }
+ },
+ "all_pass": true,
+ "seconds": 4550,
+ "scopes_running_at_end": []
+}

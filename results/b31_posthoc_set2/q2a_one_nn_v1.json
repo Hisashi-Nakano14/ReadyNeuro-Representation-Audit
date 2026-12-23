@@ -1,0 +1,140 @@
+{
+ "pretrained": {
+  "readyneuro-747h/seed42": {
+   "balanced_accuracy": 0.8857142857142856,
+   "macro_f1": 0.8842712842712843,
+   "accuracy": 0.8857142857142857,
+   "n_correct": 93,
+   "n": 105
+  },
+  "readyneuro-747h/seed43": {
+   "balanced_accuracy": 0.9333333333333333,
+   "macro_f1": 0.9338143338143338,
+   "accuracy": 0.9333333333333333,
+   "n_correct": 98,
+   "n": 105
+  },
+  "readyneuro-1520h/seed42": {
+   "balanced_accuracy": 0.9238095238095239,
+   "macro_f1": 0.922895622895623,
+   "accuracy": 0.9238095238095239,
+   "n_correct": 97,
+   "n": 105
+  },
+  "readyneuro-1520h/seed43": {
+   "balanced_accuracy": 0.9333333333333333,
+   "macro_f1": 0.932948532948533,
+   "accuracy": 0.9333333333333333,
+   "n_correct": 98,
+   "n": 105
+  },
+  "readyneuro-2984h/seed42": {
+   "balanced_accuracy": 0.9523809523809523,
+   "macro_f1": 0.9519961519961522,
+   "accuracy": 0.9523809523809523,
+   "n_correct": 100,
+   "n": 105
+  },
+  "readyneuro-2984h/seed43": {
+   "balanced_accuracy": 0.9619047619047618,
+   "macro_f1": 0.9615199615199617,
+   "accuracy": 0.9619047619047619,
+   "n_correct": 101,
+   "n": 105
+  },
+  "readyneuro-5919h/seed42": {
+   "balanced_accuracy": 0.9333333333333333,
+   "macro_f1": 0.9322510822510823,
+   "accuracy": 0.9333333333333333,
+   "n_correct": 98,
+   "n": 105
+  },
+  "readyneuro-5919h/seed43": {
+   "balanced_accuracy": 0.9238095238095237,
+   "macro_f1": 0.920695177838035,
+   "accuracy": 0.9238095238095239,
+   "n_correct": 97,
+   "n": 105
+  },
+  "readyneuro-11837h/seed42": {
+   "balanced_accuracy": 0.9142857142857143,
+   "macro_f1": 0.910664467807325,
+   "accuracy": 0.9142857142857143,
+   "n_correct": 96,
+   "n": 105
+  },
+  "readyneuro-11837h/seed43": {
+   "balanced_accuracy": 0.9238095238095237,
+   "macro_f1": 0.920598977741835,
+   "accuracy": 0.9238095238095239,
+   "n_correct": 97,
+   "n": 105
+  },
+  "readyneuro-22373h/seed42": {
+   "balanced_accuracy": 0.9142857142857144,
+   "macro_f1": 0.9138306138306139,
+   "accuracy": 0.9142857142857143,
+   "n_correct": 96,
+   "n": 105
+  },
+  "readyneuro-22373h/seed43": {
+   "balanced_accuracy": 0.9238095238095237,
+   "macro_f1": 0.9202501202501203,
+   "accuracy": 0.9238095238095239,
+   "n_correct": 97,
+   "n": 105
+  },
+  "readyneuro-22373h/seed44": {
+   "balanced_accuracy": 0.9142857142857143,
+   "macro_f1": 0.9066446780732494,
+   "accuracy": 0.9142857142857143,
+   "n_correct": 96,
+   "n": 105
+  }
+ },
+ "random_init": {
+  "101": {
+   "balanced_accuracy": 0.5523809523809524,
+   "macro_f1": 0.5160902589474018,
+   "accuracy": 0.5523809523809524,
+   "n_correct": 58,
+   "n": 105
+  },
+  "202": {
+   "balanced_accuracy": 0.5428571428571429,
+   "macro_f1": 0.51864035435464,
+   "accuracy": 0.5428571428571428,
+   "n_correct": 57,
+   "n": 105
+  },
+  "303": {
+   "balanced_accuracy": 0.5428571428571429,
+   "macro_f1": 0.5260326835514805,
+   "accuracy": 0.5428571428571428,
+   "n_correct": 57,
+   "n": 105
+  },
+  "404": {
+   "balanced_accuracy": 0.41904761904761906,
+   "macro_f1": 0.39154760583332004,
+   "accuracy": 0.41904761904761906,
+   "n_correct": 44,
+   "n": 105
+  },
+  "505": {
+   "balanced_accuracy": 0.45714285714285713,
+   "macro_f1": 0.41638436260285,
+   "accuracy": 0.45714285714285713,
+   "n_correct": 48,
+   "n": 105
+  }
+ },
+ "random_init_rule": {
+  "one_nn_5seed_mean": 0.5028571428571429,
+  "linear_5seed_mean": 0.6209523809523809,
+  "difference": -0.11809523809523803,
+  "threshold": 0.09523809523809523,
+  "label": "random-init: no material gain from the nonlinear probe"
+ },
+ "limitation": "only one nonlinear probe; no difference does not mean no nonlinearly readable information"
+}

@@ -1,0 +1,17 @@
+2026-12-09T08:30:44+09:00 start: run 1d1e2834a7d5425d9871f8b306fb1715; root /data1/test/readyneuro/ext2/chain_v1
+2026-12-11T15:40:45+09:00 wait_build: BUILD_COMPLETE.json found
+2026-12-11T15:40:45+09:00 build_check: start (scope ext2-chain-build-check-20261211T154045, MemoryMax 8 GiB, no swap); log /data1/test/readyneuro/ext2/chain_v1/logs/build_check.log
+2026-12-11T15:40:45+09:00 build_check: rc=0 inner=0 peak=22806528 oom_kill=0 0s
+2026-12-11T15:40:45+09:00 select_A: start (scope ext2-chain-select-a-20261211T154045, MemoryMax 24 GiB, no swap); log /data1/test/readyneuro/ext2/chain_v1/logs/select_A.log
+2026-12-11T16:49:31+09:00 select_A: rc=0 inner=0 peak=5937602560 oom_kill=0 4126s
+2026-12-11T16:49:31+09:00 extract_A: start (scope ext2-chain-extract-a-20261211T164931, MemoryMax 100 GiB, no swap); log /data1/test/readyneuro/ext2/chain_v1/logs/extract_A.log
+2026-12-12T10:24:32+09:00 extract_A: rc=0 inner=0 peak=28366737408 oom_kill=0 63301s
+2026-12-12T10:24:32+09:00 extract_R_hcpya: start (scope ext2-chain-extract-r-hcpya-20261212T102432, MemoryMax 100 GiB, no swap); log /data1/test/readyneuro/ext2/chain_v1/logs/extract_R_hcpya.log
+2026-12-12T13:39:02+09:00 extract_R_hcpya: rc=0 inner=0 peak=13262684160 oom_kill=0 11670s
+2026-12-12T13:39:02+09:00 verify: start (scope ext2-chain-verify-20261212T133902, MemoryMax 24 GiB, no swap); log /data1/test/readyneuro/ext2/chain_v1/logs/verify.log
+2026-12-12T13:40:04+09:00 verify: rc=0 inner=0 peak=84148224 oom_kill=0 62s
+2026-12-12T13:40:04+09:00 features: start (scope ext2-chain-features-20261212T134004, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/chain_v1/logs/features.log
+2026-12-12T14:48:09+09:00 features: rc=0 inner=0 peak=5694152704 oom_kill=0 4085s
+2026-12-12T14:48:09+09:00 analyze: start (scope ext2-chain-analyze-20261212T144809, MemoryMax 96 GiB, no swap); log /data1/test/readyneuro/ext2/chain_v1/logs/analyze.log
+2026-12-12T15:52:30+09:00 analyze: rc=0 inner=0 peak=16049885184 oom_kill=0 3861s
+2026-12-12T15:52:30+09:00 COMPLETE -> /data1/test/readyneuro/ext2/chain_v1/CHAIN_COMPLETE.json

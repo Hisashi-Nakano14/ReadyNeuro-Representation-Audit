@@ -1,0 +1,40 @@
+{
+ "used_seconds": 2306.7986586093903,
+ "events": [
+  {
+   "what": "calibration",
+   "seconds": 36.7,
+   "at": "2026-11-27T16:37:58"
+  },
+  {
+   "what": "timing (1 scenario x 5 replicates for each configuration; not part of the results)",
+   "seconds": 51.8,
+   "at": "2026-11-27T16:39:00"
+  },
+  {
+   "what": "run chunk (168 replicates)",
+   "seconds": 503.4,
+   "at": "2026-11-27T16:47:35"
+  },
+  {
+   "what": "run chunk (152 replicates)",
+   "seconds": 504.3,
+   "at": "2026-11-27T16:56:06"
+  },
+  {
+   "what": "run chunk (176 replicates)",
+   "seconds": 489.1,
+   "at": "2026-11-27T17:04:21"
+  },
+  {
+   "what": "run chunk (160 replicates)",
+   "seconds": 505.3,
+   "at": "2026-11-27T17:12:51"
+  },
+  {
+   "what": "run chunk (64 replicates)",
+   "seconds": 216.2,
+   "at": "2026-11-27T17:16:34"
+  }
+ ]
+}

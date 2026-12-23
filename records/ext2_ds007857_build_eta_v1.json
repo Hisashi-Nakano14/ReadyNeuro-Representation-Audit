@@ -1,0 +1,23 @@
+{
+ "ext1_n": 648,
+ "fit_seconds = a + b*GB + c*runs": [
+  1293.036078539009,
+  2280.343330021595,
+  -37.456496580875594
+ ],
+ "r2": 0.830561695774146,
+ "ext1_resid_sd": 639.8488886946307,
+ "ext1_GB_per_subject_median": 0.5162378465,
+ "ext1_runs_per_subject_median": 4.0,
+ "ds_subjects": 299,
+ "ds_GB_per_subject_median": 0.196692865,
+ "ds_runs_per_subject": {
+  "3": 4,
+  "4": 295
+ },
+ "ds_pred_seconds_per_subject_median": 1591.7373549810948,
+ "ds_pred_seconds_per_subject_max": 1649.1584249759155,
+ "ds_pred_total_cpu_seconds_per_level": 476189.2895134196,
+ "ds_pred_hours_both_levels_8_parallel_ratio_1.007": 33.30018156527871,
+ "ratio_check_ext1_seconds_per_GB_median": 5305.670285119709
+}

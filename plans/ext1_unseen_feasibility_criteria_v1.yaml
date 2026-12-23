@@ -1,0 +1,80 @@
+criteria: ext1_unseen_feasibility_v1
+created: 2026-12-01
+instruction: artifacts/CC_instruction_ext1_unseen_study_feasibility_v1.md
+instruction_sha256: 5e563de4a3d01c280ebade034456fb487d11ea62a70737ea9d042ead7a0cdc8c
+committed_before_catalog_survey: true
+no_change_after_seeing_counts: true
+
+used_studies:
+  canonical: artifacts/b31_pretraining_study_list_v1.csv      # 837 accessions incl. 21 withdrawn
+  plus_validation_only: ds003445                               # corpus_manifest.tsv train_subjects == 0
+  corpus_manifest: /data1/test/readyneuro/sources/ReadyNeuro/manifests/corpus_manifest.tsv
+  readyneuro_commit: 23ddb7754cbd902ff382baeac67f09e6c8b9d4e8
+  n_used: 838
+  max_accession: ds008162
+  includes_withdrawn: true
+
+corpus_creation_date: 2026-07-16       # openneuro_rebuild_manifest _meta.index_frozen
+
+candidate_conditions:                   # applied in this order; counts recorded after each
+  - id: 1
+    text: OpenNeuro accession not in the used studies
+  - id: 2
+    text: human fMRI (BOLD)
+    rule: catalog latest-snapshot summary dataTypes contains func OR secondaryModalities contains MRI_Functional; species allowlist as the builder (undeclared = human); re-checked at listing (>= 1 *_bold.nii*)
+  - id: 3
+    text: has a resting-state run (b31 rest_plain rule)
+    rule: "regex ^(bold)?rest(ing)?(state)?(\\d+|ap|pa)?$ on the BIDS task- label of BOLD filenames (case-insensitive); sidecar TaskName not used to change the filename verdict"
+    prescreen: catalog summary task list with the same rule; validated on used studies against rebuild-manifest run URIs; any miss -> no prescreen (list all fMRI candidates within the 500 MB cap)
+    final: anonymous listing of s3://openneuro.org/<acc>/sub-*/ excluding derivatives/ and sourcedata/
+  - id: 4
+    text: binary sex explicit in participants metadata
+    rule: participants.tsv column sex|gender; norm_sex (m/male/f/female; codes only via participants.json Levels); >= 1 subject with binary sex
+  - id: 5
+    text: not withdrawn; licence does not prevent non-redistributing research use
+    rule: publicly listed in catalog and bucket; exclude only if dataset_description License explicitly forbids such use; record License (unstated recorded as unstated)
+  - id: 6
+    text: exclude if the dataset description states the same participants as a used study; otherwise overlap unknown
+    rule: scan dataset_description.json and catalog README for used accession IDs and overlap phrases; CC reads flagged passages; passages and classification written to CSV
+
+subject_eligibility:
+  - binary sex clear (same rule as condition 4)
+  - '>= 1 rest_plain BOLD file'
+  - '>= 1 anat/*_T1w.nii* file (builder requirement)'
+  - counted per subject (sessions pooled); must be in participants.tsv AND have files
+  - run length not checked -> duration unverified
+
+new_older:
+  new: accession number > ds008162 OR publication date > 2026-07-16
+  publication_date: GraphQL dataset publishDate; else earliest snapshot created; else unknown (number rule only)
+  older: otherwise; judged separately, reference only
+  older_reasons: [declared non-human, no subject with both T1w and BOLD in the file listing, reason unknown]
+
+tiers:
+  A_plus: {F_min: 10, M_min: 10}
+  A: {F_min: 5, M_min: 5}
+  A_count_includes_A_plus: true
+
+decision:                               # new studies only; first matching rule
+  - {if: n_tier_A_plus >= 12, label: "EXT1 FEASIBILITY = GO (A+)"}
+  - {if: n_tier_A >= 8, label: "EXT1 FEASIBILITY = GO (A)"}
+  - {if: rule 1 or 2 holds only when older studies are added, label: "EXT1 FEASIBILITY = CONDITIONAL (depends on older studies not included in the corpus)"}
+  - {else: "EXT1 FEASIBILITY = NO-GO"}
+notes:
+  - GO (A) may be too small for a causal-reliance design (earlier simulation); causal arm decided separately
+  - NO-GO -> write up with the current audit only; never relax criteria
+
+fetch_limits:
+  allowed: [GraphQL responses, S3 list responses, participants.tsv, participants.json, dataset_description.json, one rest BOLD sidecar per candidate study, dataset-level task-*_bold.json]
+  forbidden: [images, model weights]
+  stop_at_bytes: 450000000               # stop and report before the 500 MB limit
+  access: anonymous HTTPS only; no AWS profiles
+
+raw_size_estimate: [catalog latest snapshot size (whole dataset), listing sum of eligible subjects' T1w + rest_plain BOLD]
+
+outputs:
+  pipeline: artifacts/ext1_pipeline_feasibility_v1.md
+  candidates: artifacts/ext1_unseen_candidate_studies_v1.csv
+  result: artifacts/ext1_unseen_feasibility_result_v1.{json,md}
+  tag: ext1-unseen-feasibility-v1
+  zip: ext1_audit_unseen_feasibility_v1_<YYYYMMDD>.zip -> artifacts/audit/ and ~/Desktop/BU_Nakano/b31_ReadyNeuro_audit/

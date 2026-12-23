@@ -1,0 +1,2 @@
+=== 2026-12-09T12:05:48+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage B_verify --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[verify] 8 / 8 model outputs ok; all_ok=True

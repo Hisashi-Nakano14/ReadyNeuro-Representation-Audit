@@ -1,0 +1,120 @@
+{
+ "completed": "2026-12-08T15:35:47+09:00",
+ "run_id": "75e8550b6827438a9b79781bb128d175",
+ "metrics": "/data1/test/readyneuro/ext2/pilot_v2/verify/pilot_metrics.json",
+ "stages": {
+  "build_rigid_regress": {
+   "result": "ok",
+   "started": "2026-12-08T13:20:55+09:00",
+   "ended": "2026-12-08T15:25:45+09:00",
+   "seconds": 7489.4,
+   "memory_peak_bytes": "193273528320",
+   "oom_kill": 0
+  },
+  "build_affine": {
+   "result": "ok",
+   "started": null,
+   "ended": null,
+   "seconds": null,
+   "memory_peak_bytes": null,
+   "oom_kill": null
+  },
+  "noise_floor": {
+   "result": "ok",
+   "started": "2026-12-08T15:25:45+09:00",
+   "ended": "2026-12-08T15:26:06+09:00",
+   "seconds": 21.0,
+   "memory_peak_bytes": "1587720192",
+   "oom_kill": 0
+  },
+  "select_affine": {
+   "result": "ok",
+   "started": "2026-12-08T15:26:06+09:00",
+   "ended": "2026-12-08T15:26:58+09:00",
+   "seconds": 52.8,
+   "memory_peak_bytes": "3966414848",
+   "oom_kill": 0
+  },
+  "extract": {
+   "result": "ok",
+   "started": "2026-12-08T15:26:58+09:00",
+   "ended": "2026-12-08T15:32:58+09:00",
+   "seconds": 359.5,
+   "memory_peak_bytes": "5327593472",
+   "oom_kill": 0
+  },
+  "features": {
+   "result": "ok",
+   "started": "2026-12-08T15:32:58+09:00",
+   "ended": "2026-12-08T15:34:37+09:00",
+   "seconds": 99.4,
+   "memory_peak_bytes": "4166209536",
+   "oom_kill": 0
+  },
+  "verify": {
+   "result": "ok",
+   "started": "2026-12-08T15:34:37+09:00",
+   "ended": "2026-12-08T15:35:47+09:00",
+   "seconds": 69.3,
+   "memory_peak_bytes": "9082077184",
+   "oom_kill": 0
+  }
+ },
+ "scopes": [
+  {
+   "unit": "ext2-pilot-build-rigid-regress-20261208T132055",
+   "return_code": 0,
+   "seconds": 7489.3,
+   "memory.peak": "193273528320",
+   "memory.max": "193273528320",
+   "oom": 0,
+   "oom_kill": 0
+  },
+  {
+   "unit": "ext2-pilot-extract-20261208T152658",
+   "return_code": 0,
+   "seconds": 359.4,
+   "memory.peak": "5327593472",
+   "memory.max": "51539607552",
+   "oom": 0,
+   "oom_kill": 0
+  },
+  {
+   "unit": "ext2-pilot-features-20261208T153258",
+   "return_code": 0,
+   "seconds": 99.3,
+   "memory.peak": "4166209536",
+   "memory.max": "12884901888",
+   "oom": 0,
+   "oom_kill": 0
+  },
+  {
+   "unit": "ext2-pilot-noise-floor-20261208T152545",
+   "return_code": 0,
+   "seconds": 20.9,
+   "memory.peak": "1587720192",
+   "memory.max": "77309411328",
+   "oom": 0,
+   "oom_kill": 0
+  },
+  {
+   "unit": "ext2-pilot-select-affine-20261208T152606",
+   "return_code": 0,
+   "seconds": 52.7,
+   "memory.peak": "3966414848",
+   "memory.max": "12884901888",
+   "oom": 0,
+   "oom_kill": 0
+  },
+  {
+   "unit": "ext2-pilot-verify-20261208T153437",
+   "return_code": 0,
+   "seconds": 69.2,
+   "memory.peak": "9082077184",
+   "memory.max": "25769803776",
+   "oom": 0,
+   "oom_kill": 0
+  }
+ ],
+ "oom_kill_total": 0
+}

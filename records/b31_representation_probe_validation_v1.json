@@ -1,0 +1,90 @@
+{
+ "checks": [
+  [
+   "sha256 cohort_final_runs matches config",
+   true,
+   ""
+  ],
+  [
+   "sha256 clips_k18 matches config",
+   true,
+   ""
+  ],
+  [
+   "sha256 clips_k16 matches config",
+   true,
+   ""
+  ],
+  [
+   "sha256 freeze_checks matches config",
+   true,
+   ""
+  ],
+  [
+   "sha256 outer_folds matches config",
+   true,
+   ""
+  ],
+  [
+   "sha256 inner_folds matches config",
+   true,
+   ""
+  ],
+  [
+   "sha256 probe_lib matches config",
+   true,
+   ""
+  ],
+  [
+   "pre-model tag resolves to recorded commit",
+   true,
+   "2512762d1b9298a8561e476471b5373a87bc787e"
+  ],
+  [
+   "primary cohort 21 x 5 = 105",
+   true,
+   ""
+  ],
+  [
+   "outer fold file == deterministic rule",
+   true,
+   ""
+  ],
+  [
+   "outer folds: 21 test (1/study) + 84 train each",
+   true,
+   ""
+  ],
+  [
+   "inner fold file == rule; each inner fold 1 subject/study",
+   true,
+   ""
+  ],
+  [
+   "K=18 clip file == frozen clip rule",
+   true,
+   ""
+  ],
+  [
+   "K=16 clip file == frozen clip rule",
+   true,
+   ""
+  ],
+  [
+   "C grid == logspace(-4,4,10)",
+   true,
+   ""
+  ],
+  [
+   "representation dims 1024/4096/2048",
+   true,
+   ""
+  ],
+  [
+   "no embedding output exists yet (model-output-free)",
+   true,
+   "/data1/test/readyneuro/embeddings/b31_primary_v1"
+  ]
+ ],
+ "config_sha256": "a2fdca4062b2fad3ac439629c9dff4ff7d75277ed057e5966e03366283dbbc7e"
+}

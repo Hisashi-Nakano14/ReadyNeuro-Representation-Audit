@@ -1,0 +1,105 @@
+# EXT2 analysis code v1 — test record (H5, 19 items; synthetic only; CPU; 1 thread; systemd scope MemoryMax=16G)
+# run: 2026-12-08 19:59:33–20:01:57 JST, /data1/test/venvs/b31-probe/bin/python -m pytest -p no:cacheprovider research_tests/test_ext2_analysis_v1.py -v -rA
+# sha256 of the files tested:
+#   f395eb1948db8816eb42e9075c4c8e863f25b91197ee4e23595960c51e256290  scripts/ext2_analysis_v1.py
+#   bb0a92153b65c0db361aae938791fbc8acaf4b86994ad3bc427d835e71a455ae  scripts/ext2_features_v1.py
+#   bf248778467f32df1d02395c6d310063d1c93a37bbac069875f790e89035cd22  research_tests/test_ext2_analysis_v1.py
+#   3ef3d7d69a12d4b22bebf779e5c1d21954b9423e5d3eae8fb8726a2649f6e0d6  research_tests/ext2_synthetic_world_v1.py
+
+============================= test session starts ==============================
+platform linux -- Python 3.14.8, pytest-9.2.0, pluggy-1.7.0 -- /data1/test/venvs/b31-probe/bin/python
+rootdir: /home/test/CortexMAE-ReadyNeuro
+configfile: pyproject.toml
+collecting ... collected 19 items
+
+research_tests/test_ext2_analysis_v1.py::test_01_quantities_category_evaluability PASSED [  5%]
+research_tests/test_ext2_analysis_v1.py::test_02_nonpositive_denominators PASSED [ 10%]
+research_tests/test_ext2_analysis_v1.py::test_03_common_bootstrap_sample_and_parallel_independence PASSED [ 15%]
+research_tests/test_ext2_analysis_v1.py::test_04_emb_mean_of_bas_before_rho PASSED [ 21%]
+research_tests/test_ext2_analysis_v1.py::test_05_leave_one_study_out PASSED [ 26%]
+research_tests/test_ext2_analysis_v1.py::test_06_degradation_flag PASSED [ 31%]
+research_tests/test_ext2_analysis_v1.py::test_07_time_selection_sensitivity PASSED [ 36%]
+research_tests/test_ext2_analysis_v1.py::test_08_match_check PASSED      [ 42%]
+research_tests/test_ext2_analysis_v1.py::test_09_stop_rules PASSED       [ 47%]
+research_tests/test_ext2_analysis_v1.py::test_10_s5_without_residualisation_equals_u5 PASSED [ 52%]
+research_tests/test_ext2_analysis_v1.py::test_11_ridge_alpha_selection_and_ties PASSED [ 57%]
+research_tests/test_ext2_analysis_v1.py::test_12_auc_and_one_dimensional_property PASSED [ 63%]
+research_tests/test_ext2_analysis_v1.py::test_13_dense_from_synthetic_shard PASSED [ 68%]
+research_tests/test_ext2_analysis_v1.py::test_14_scale_from_synthetic_matrices PASSED [ 73%]
+research_tests/test_ext2_analysis_v1.py::test_15_ext1_folds_on_a_subset PASSED [ 78%]
+research_tests/test_ext2_analysis_v1.py::test_16_ds007857_splits_and_not_evaluable PASSED [ 84%]
+research_tests/test_ext2_analysis_v1.py::test_17_known_answer_datasets PASSED [ 89%]
+research_tests/test_ext2_analysis_v1.py::test_18_rerun_refused PASSED    [ 94%]
+research_tests/test_ext2_analysis_v1.py::test_19_only_the_entries_read_labels PASSED [100%]
+
+=============================== warnings summary ===============================
+research_tests/test_ext2_analysis_v1.py::test_10_s5_without_residualisation_equals_u5
+  /data1/test/venvs/b31-probe/lib/python3.14/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+    return _methods._mean(a, axis=axis, dtype=dtype,
+
+research_tests/test_ext2_analysis_v1.py::test_10_s5_without_residualisation_equals_u5
+  /data1/test/venvs/b31-probe/lib/python3.14/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+    ret = ret.dtype.type(ret / rcount)
+
+research_tests/test_ext2_analysis_v1.py::test_15_ext1_folds_on_a_subset
+research_tests/test_ext2_analysis_v1.py::test_15_ext1_folds_on_a_subset
+research_tests/test_ext2_analysis_v1.py::test_15_ext1_folds_on_a_subset
+research_tests/test_ext2_analysis_v1.py::test_15_ext1_folds_on_a_subset
+research_tests/test_ext2_analysis_v1.py::test_15_ext1_folds_on_a_subset
+research_tests/test_ext2_analysis_v1.py::test_15_ext1_folds_on_a_subset
+research_tests/test_ext2_analysis_v1.py::test_15_ext1_folds_on_a_subset
+research_tests/test_ext2_analysis_v1.py::test_15_ext1_folds_on_a_subset
+  /data1/test/venvs/b31-probe/lib/python3.14/site-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+    warnings.warn("y_pred contains classes not in y_true")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+_____________________________ test_08_match_check ______________________________
+----------------------------- Captured stdout call -----------------------------
+[ext2-analyze] STOP: the 3.10 check failed
+______________________________ test_09_stop_rules ______________________________
+----------------------------- Captured stdout call -----------------------------
+[ext2-analyze] STOP: 33 ineligible (>= 33)
+[ext2-analyze] STOP: 7 retained studies (< 8)
+______________________ test_13_dense_from_synthetic_shard ______________________
+----------------------------- Captured stdout call -----------------------------
+[features] dense 2/2 0s missing=1
+________________________ test_17_known_answer_datasets _________________________
+---------------------------- Captured stdout setup -----------------------------
+[ext2-analyze] 3.10 check ok (4 values)
+[ext2-analyze] point estimates done (2s)
+[ext2-analyze] bootstrap done (7s)
+[ext2-analyze] study identification done (63s)
+[ext2-analyze] DONE -> /tmp/pytest-of-test/pytest-61/known0/removed/results/ext2_results_v1.json (66s)
+[ext2-analyze] 3.10 check ok (4 values)
+[ext2-analyze] point estimates done (2s)
+[ext2-analyze] bootstrap done (7s)
+[ext2-analyze] study identification done (66s)
+[ext2-analyze] DONE -> /tmp/pytest-of-test/pytest-61/known0/kept/results/ext2_results_v1.json (70s)
+____________________________ test_18_rerun_refused _____________________________
+----------------------------- Captured stdout call -----------------------------
+[ext2-analyze] refusing: /tmp/pytest-of-test/pytest-61/known0/kept/results/ext2_results_v1.json exists (the analysis is run once)
+[ext2-analyze] refusing: /tmp/pytest-of-test/pytest-61/known0/kept/results_stopped/analysis_stopped.json exists (the analysis is run once)
+[ext2-ds007857] refusing: /tmp/pytest-of-test/pytest-61/known0/kept/ds/ext2_ds007857_results_v1.json exists (run once)
+[ext2-analyze] refusing: n_boot 30 != 5000 under /data1/test/readyneuro/ext2/chain_v1
+=========================== short test summary info ============================
+PASSED research_tests/test_ext2_analysis_v1.py::test_01_quantities_category_evaluability
+PASSED research_tests/test_ext2_analysis_v1.py::test_02_nonpositive_denominators
+PASSED research_tests/test_ext2_analysis_v1.py::test_03_common_bootstrap_sample_and_parallel_independence
+PASSED research_tests/test_ext2_analysis_v1.py::test_04_emb_mean_of_bas_before_rho
+PASSED research_tests/test_ext2_analysis_v1.py::test_05_leave_one_study_out
+PASSED research_tests/test_ext2_analysis_v1.py::test_06_degradation_flag
+PASSED research_tests/test_ext2_analysis_v1.py::test_07_time_selection_sensitivity
+PASSED research_tests/test_ext2_analysis_v1.py::test_08_match_check
+PASSED research_tests/test_ext2_analysis_v1.py::test_09_stop_rules
+PASSED research_tests/test_ext2_analysis_v1.py::test_10_s5_without_residualisation_equals_u5
+PASSED research_tests/test_ext2_analysis_v1.py::test_11_ridge_alpha_selection_and_ties
+PASSED research_tests/test_ext2_analysis_v1.py::test_12_auc_and_one_dimensional_property
+PASSED research_tests/test_ext2_analysis_v1.py::test_13_dense_from_synthetic_shard
+PASSED research_tests/test_ext2_analysis_v1.py::test_14_scale_from_synthetic_matrices
+PASSED research_tests/test_ext2_analysis_v1.py::test_15_ext1_folds_on_a_subset
+PASSED research_tests/test_ext2_analysis_v1.py::test_16_ds007857_splits_and_not_evaluable
+PASSED research_tests/test_ext2_analysis_v1.py::test_17_known_answer_datasets
+PASSED research_tests/test_ext2_analysis_v1.py::test_18_rerun_refused
+PASSED research_tests/test_ext2_analysis_v1.py::test_19_only_the_entries_read_labels
+================= 19 passed, 10 warnings in 144.51s (0:02:24) ==================

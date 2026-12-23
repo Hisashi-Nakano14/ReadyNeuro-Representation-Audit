@@ -1,0 +1,32 @@
+{
+ "closeout_id": "b31-target-feasibility-closeout-v1",
+ "date": "2026-11-27",
+ "cohort": "frozen primary cohort, 21 studies x 5 subjects = 105",
+ "sex": "FAIL",
+ "age": "FAIL",
+ "causal_reliance_target": "not adopted for the 105-subject cohort",
+ "status_of_rule": "post-hoc target acceptance rule, applied without changing the prespecified numeric thresholds after they were supplied",
+ "not_to_be_described_as": [
+  "pre-registered",
+  "fixed before seeing results"
+ ],
+ "age_note": "age failed on the overall missing-rate criterion alone (27.6% > 10%; 12 eligible studies / 59 subjects otherwise met); it is not re-judged with altered criteria in this cohort",
+ "supersedes": "the earlier recommendation (primary = sex, secondary = age) in b31_downstream_target_feasibility_summary_v1.md",
+ "inputs_sha256": {
+  "b31_downstream_target_acceptance_criteria_v1.yaml": "40a92b678467387be6f9619d588524f0b9259a33ed2b95d13a99eb20731d1f13",
+  "b31_downstream_target_acceptance_result_v1.json": "db42adbccb68dddc89202e59c703e6dc99898806431d4e63cf9c2ed6ea206bbc",
+  "b31_downstream_target_feasibility_v1.csv": "459d08aa5d8226be75ab632059c538a884889dbb2d6652d8954e16738a2db7a1"
+ },
+ "sex_overall": {
+  "overall_missing": 14,
+  "overall_missing_rate": 0.1333,
+  "eligible_studies": 9,
+  "eligible_subjects": 44
+ },
+ "age_overall": {
+  "overall_missing": 29,
+  "overall_missing_rate": 0.2762,
+  "eligible_studies": 12,
+  "eligible_subjects": 59
+ }
+}

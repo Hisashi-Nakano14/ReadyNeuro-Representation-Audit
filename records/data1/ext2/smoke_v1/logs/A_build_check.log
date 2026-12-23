@@ -1,0 +1,3 @@
+=== 2026-12-09T11:28:26+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage A_build_check --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[build_check] {'E1': 0, 'E3': 0, 'E4': 0, 'union': 0}; problems []
+[A_build_check] stage rc=0; transforms and QC read for 9/9

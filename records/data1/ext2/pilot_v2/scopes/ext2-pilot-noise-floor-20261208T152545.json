@@ -1,0 +1,24 @@
+{
+ "command": [
+  "/data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python",
+  "/home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py",
+  "noise-floor",
+  "--config",
+  "/data1/test/readyneuro/ext2/pilot_v2/pilot_config.json"
+ ],
+ "return_code": 0,
+ "seconds": 20.9,
+ "ended": "2026-12-08T15:26:06+09:00",
+ "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/ext2-pilot-noise-floor-20261208T152545.scope",
+ "memory.peak": "1587720192",
+ "memory.max": "77309411328",
+ "memory.swap.max": "0",
+ "memory.events": {
+  "low": 0,
+  "high": 0,
+  "max": 0,
+  "oom": 0,
+  "oom_kill": 0,
+  "oom_group_kill": 0
+ }
+}

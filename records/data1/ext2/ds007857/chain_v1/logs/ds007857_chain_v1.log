@@ -1,0 +1,17 @@
+2026-12-09T13:08:04+09:00 start: run 68fec0aa0ad9401ba686c362294b7216; root /data1/test/readyneuro/ext2/ds007857/chain_v1
+2026-12-12T15:53:05+09:00 wait_main: main CHAIN_COMPLETE.json found
+2026-12-12T15:53:05+09:00 build: start (scope ext2-ds007857-build-20261212T155305884, MemoryMax 180 GiB, no swap); log /data1/test/readyneuro/ext2/ds007857/chain_v1/logs/build.log
+2026-12-13T08:06:21+09:00 build: rc=0 inner=0 peak=193273528320 oom_kill=0 58396s
+2026-12-13T08:06:21+09:00 build_check: start (scope ext2-ds007857-build-check-20261213T080621791, MemoryMax 8 GiB, no swap); log /data1/test/readyneuro/ext2/ds007857/chain_v1/logs/build_check.log
+2026-12-13T08:06:22+09:00 build_check: rc=0 inner=0 peak=36634624 oom_kill=0 0s
+2026-12-13T08:06:22+09:00 select: start (scope ext2-ds007857-select-20261213T080622048, MemoryMax 24 GiB, no swap); log /data1/test/readyneuro/ext2/ds007857/chain_v1/logs/select.log
+2026-12-13T08:32:13+09:00 select: rc=0 inner=0 peak=2328993792 oom_kill=0 1551s
+2026-12-13T08:32:13+09:00 extract: start (scope ext2-ds007857-extract-20261213T083213021, MemoryMax 100 GiB, no swap); log /data1/test/readyneuro/ext2/ds007857/chain_v1/logs/extract.log
+2026-12-13T20:54:13+09:00 extract: rc=0 inner=0 peak=23411617792 oom_kill=0 44521s
+2026-12-13T20:54:13+09:00 verify: start (scope ext2-ds007857-verify-20261213T205413531, MemoryMax 24 GiB, no swap); log /data1/test/readyneuro/ext2/ds007857/chain_v1/logs/verify.log
+2026-12-13T20:55:02+09:00 verify: rc=0 inner=0 peak=66772992 oom_kill=0 49s
+2026-12-13T20:55:02+09:00 features: start (scope ext2-ds007857-features-20261213T205502423, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/ds007857/chain_v1/logs/features.log
+2026-12-13T21:39:43+09:00 features: rc=0 inner=0 peak=3793010688 oom_kill=0 2681s
+2026-12-13T21:39:43+09:00 analyze: start (scope ext2-ds007857-analyze-20261213T213943783, MemoryMax 96 GiB, no swap); log /data1/test/readyneuro/ext2/ds007857/chain_v1/logs/analyze.log
+2026-12-13T21:40:20+09:00 analyze: rc=0 inner=0 peak=6846226432 oom_kill=0 37s
+2026-12-13T21:40:20+09:00 COMPLETE (evaluated) -> /data1/test/readyneuro/ext2/ds007857/chain_v1/DS007857_COMPLETE.json

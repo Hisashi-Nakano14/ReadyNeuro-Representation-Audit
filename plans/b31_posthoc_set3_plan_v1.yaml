@@ -1,0 +1,68 @@
+plan: b31_posthoc_set3_v1
+created: 2026-12-01
+status: post hoc, descriptive; spec and readings written before the user saw the Q1 and Q5 results; set 3 + Q1 + Q5 end the addition of analyses
+instruction: artifacts/CC_instruction_b31_posthoc_set3_final_v1.md
+instruction_sha256: e70aac4f4d57cdf212b9828b0125c648f7b0f7bb8306ce7f69456f2dbc9d7c6f
+script: scripts/b31_posthoc_set3_v1.py
+tests: research_tests/test_b31_posthoc_set3.py
+freeze_tag: b31-posthoc-set3-freeze-v1
+u5b_requires_tag: b31-posthoc-q5-results-v1
+runs: each analysis once; no spec change or rerun after seeing results
+cohort:
+  subjects: artifacts/b31_primary_v1_final_runs.csv (cohort == primary), sorted by (study, subject)
+  n: 105
+  n_studies: 21
+  outer_folds: artifacts/b31_probe_outer_folds_v1.csv
+feature_sets:
+  pretrained: 13 checkpoints, mean1024_K18 (/data1/test/readyneuro/embeddings/b31_primary_v1)
+  random_init: seeds [101, 202, 303, 404, 505], mean1024_K18 (/data1/test/readyneuro/embeddings/b31_posthoc_baseline_v1/random_init)
+  D2: /data1/test/readyneuro/baselines/b31_primary_v1/simple_stats/subject_features.npy (18)
+  Q1: [/data1/test/readyneuro/baselines/b31_posthoc_q1_v1/features_absolute.npy, /data1/test/readyneuro/baselines/b31_posthoc_q1_v1/features_normalized.npy] (648 each)
+common:
+  standardisation: fit on training-side subjects only; mean 0, SD 1 (ddof 0); features with ptp == 0 in the fit set -> 0 for all rows
+  nearest_centroid: class mean of standardised training features; cosine; ties -> first class in sorted order
+  scale_value: arithmetic mean over public seeds
+  balanced_accuracy: mean recall over classes present in y_true
+  permutation_table: one table per U from its seed, shared by all feature sets; p = (1 + #null >= obs) / (1 + n)
+  thresholds: {p: 0.05, u5_ba: 0.60, tolerance: 1.0e-12}
+U1:
+  standardisation: all 105 subjects; zero-variance features dropped
+  R2_study: SS_between / SS_total
+  R2_adj: 1 - (1 - R2_study) * (N - 1) / (N - S)
+  expected_no_structure: (S - 1) / (N - 1)
+  reference: {permutation: study labels over 105 subjects, n: 1000, seed: 31001, report: [mean, q95]}
+  reading: none (numbers only)
+U2:
+  m: [1, 2, 3, 4]
+  training_folds: (k+1) mod 5 .. (k+m) mod 5 for test fold k (m subjects per study)
+  metric: [OOF balanced accuracy, n correct]
+  rule_m1: b31_baseline_lib.judge_random_init (pretrained - 5-seed random-init mean >= 10/105 and >= 4 of 5 seeds with pretrained - seed > 0)
+  labels: ["materially above random-init at 1-shot", "not materially above random-init at 1-shot"]
+U3:
+  features: 105 x 1024, column-centred, not standardised
+  primary: debiased linear CKA (Song et al. 2012 unbiased HSIC on linear Gram matrices)
+  secondary: linear CKA
+  sets: 13 pretrained + 5 random-init (18 x 18)
+  pair_means: [same_scale_different_seed, scale_rank_difference_1..5 (pretrained pairs), pretrained_vs_random_init, random_init_vs_random_init]
+  reading: none
+U4:
+  target: D1 Manufacturer (artifacts/b31_baseline_d1_v2.json signatures[1]), verbatim strings, no merging
+  target_studies: non-missing and shared by >= 2 target studies (Siemens 11, Philips 5 -> 16 studies, 2 classes; GE MEDICAL SYSTEMS and GE single-study -> excluded)
+  cv: leave one target study out; standardiser and centroids (subject means) from the other target studies
+  metric: [pooled balanced accuracy, accuracy, recall per manufacturer, n studies, n classes]
+  reference: {permutation: study-level label shuffle among target studies, n: 1000, seed: 31004}
+  reading: {p_le_0.05: manufacturer decodable in unseen studies, else: not shown at this sample size}
+  multiplicity: no correction (descriptive)
+U5:
+  sex_source: artifacts/b31_downstream_target_feasibility_v1.csv sex_normalised in {F, M}
+  cv: leave one study out over studies with >= 1 binary-sex subject; standardiser from the other studies' binary-sex subjects
+  centroid: per-study mean of that sex, then simple mean over studies having that sex
+  metric: [pooled balanced accuracy, mean per-study balanced accuracy over studies with >= 2 F and >= 2 M]
+  reference: {permutation: sex shuffled within study (binary-sex subjects), n: 1000}
+  reading: {p_le_0.05_and_ba_ge_0.60: sex decodable across studies, else: sex not decodable across studies at this sample size}
+  U5a: {subjects: b31 105 with binary sex, feature_sets: all 21, seed: 31005}
+  U5b: {subjects: b31 105 + Q5 new subjects with binary sex, feature_sets: 13 pretrained, seed: 31006, new_features: as in scripts/b31_posthoc_q5_v2.py probe (K18 clip mean1024 -> aggregate_subject), skip_if_no_q5_extraction: true}
+outputs:
+  per_U: artifacts/b31_posthoc_set3/{u1,u2,u3,u4,u5a}_v1.json
+  results: artifacts/b31_posthoc_set3_results_v1.{json,md}
+  u5b: artifacts/b31_posthoc_set3_u5b_results_v1.{json,md}

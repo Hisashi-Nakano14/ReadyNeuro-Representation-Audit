@@ -1,0 +1,39 @@
+{
+ "n_included_subjects": 648,
+ "n_studies": 9,
+ "fetch_record": "/data1/test/readyneuro/ext1/fetch_verification_v2.csv",
+ "files_checked": 9314,
+ "files_by_role": {
+  "dataset_metadata": 26,
+  "bold_sidecar": 4322,
+  "t1w": 648,
+  "rest_bold": 1370,
+  "bold": 2948
+ },
+ "missing": [],
+ "size_mismatch": [],
+ "subjects_without_any_recorded_file": [],
+ "subjects_with_role_counts_min": {
+  "bold_sidecar": 1,
+  "t1w": 1,
+  "rest_bold": 1,
+  "bold": 0
+ },
+ "bytes_recorded": 597698100493,
+ "bytes_on_disk": 597698100493,
+ "hash_recomputed": false,
+ "shards_tar_and_done_present": 648,
+ "shard_bytes_648": 390901391360,
+ "builder_scratch_nonempty_subjects": [],
+ "study_level_metadata_studies": [
+  "ds004665",
+  "ds008507",
+  "ds008557",
+  "ds008579",
+  "ds008765",
+  "ds008844",
+  "ds008919",
+  "ds008985",
+  "ds009062"
+ ]
+}

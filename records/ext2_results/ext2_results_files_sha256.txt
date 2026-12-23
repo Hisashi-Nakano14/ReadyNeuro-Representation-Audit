@@ -1,0 +1,10 @@
+# EXT2 main analysis: sha256 of the result files (chain_v1/analysis), recorded 2026-12-21 by CC (M3)
+# copied verbatim to artifacts/ext2_results/: ext2_results_v1.json, ext2_results_summary_v1.md
+# NOT copied (location and sha256 only): ext2_predictions_audit_v1.json (per-subject predictions and labels), paired_cohort_keys.txt, bootstrap_indices.npy, bootstrap_values.npy, bootstrap_columns.json
+dd4b1f954164c97476d22ba3d37c85186dc352ffea4a14d736f60ae6d5555897  /data1/test/readyneuro/ext2/chain_v1/analysis/bootstrap_columns.json
+928c66925f9b5ad721f3890a029bfb563958567422a3d3ad4fe25d7d34e82746  /data1/test/readyneuro/ext2/chain_v1/analysis/bootstrap_indices.npy
+33d35bd595b228ba2fc451e30a22f1caf005b0ddc4431585ddff26d8dea41b2f  /data1/test/readyneuro/ext2/chain_v1/analysis/bootstrap_values.npy
+2e4a4789b7d9bff71f7f041ff760ba9046300aa9595ab56feb52b3656d45e052  /data1/test/readyneuro/ext2/chain_v1/analysis/ext2_predictions_audit_v1.json
+d7046ad7991c138c2f2ae28a012ed1349234bca0911b76e6cd25c262f7824ce0  /data1/test/readyneuro/ext2/chain_v1/analysis/ext2_results_summary_v1.md
+d8341de4890f6c6094d745c73a3959b0e5aa8db063356a62eecd14f0c7f72222  /data1/test/readyneuro/ext2/chain_v1/analysis/ext2_results_v1.json
+9c53ee49103433271e09c6b73fd8ce8f291c83169923876bd199c9c7ecc84344  /data1/test/readyneuro/ext2/chain_v1/analysis/paired_cohort_keys.txt

@@ -1,0 +1,3074 @@
+=== 2026-12-13T08:32:13+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_ds007857_chain_v1.py _stage extract --config /data1/test/readyneuro/ext2/ds007857/chain_v1/ds_chain_config.json
+[extract] part 0 R ckpt:readyneuro-747h/seed42 start 2026-12-13T08:32:13+09:00
+[extract] part 1 R ckpt:readyneuro-747h/seed43 start 2026-12-13T08:32:13+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 57s
+{
+ "checkpoint": "readyneuro-747h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed43/config.yaml",
+ "weights_sha256": "b60b4435fbd8d136e841e9d2a5904031fb27dacd7c308649d67f4d641780d86a",
+ "weights_sha256_expected": "b60b4435fbd8d136e841e9d2a5904031fb27dacd7c308649d67f4d641780d86a",
+ "weights_lfs_oid_in_pinned_tree": "b60b4435fbd8d136e841e9d2a5904031fb27dacd7c308649d67f4d641780d86a",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed43 10/294 subjects, 58s
+[extract] readyneuro-747h/seed43 20/294 subjects, 110s
+[extract] readyneuro-747h/seed42 20/294 subjects, 110s
+[extract] readyneuro-747h/seed42 30/294 subjects, 163s
+[extract] readyneuro-747h/seed43 30/294 subjects, 163s
+[extract] readyneuro-747h/seed43 40/294 subjects, 217s
+[extract] readyneuro-747h/seed42 40/294 subjects, 217s
+[extract] readyneuro-747h/seed42 50/294 subjects, 269s
+[extract] readyneuro-747h/seed43 50/294 subjects, 269s
+[extract] readyneuro-747h/seed43 60/294 subjects, 321s
+[extract] readyneuro-747h/seed42 60/294 subjects, 321s
+[extract] readyneuro-747h/seed42 70/294 subjects, 373s
+[extract] readyneuro-747h/seed43 70/294 subjects, 373s
+[extract] readyneuro-747h/seed43 80/294 subjects, 431s
+[extract] readyneuro-747h/seed42 80/294 subjects, 431s
+[extract] readyneuro-747h/seed43 90/294 subjects, 485s
+[extract] readyneuro-747h/seed42 90/294 subjects, 485s
+[extract] readyneuro-747h/seed42 100/294 subjects, 536s
+[extract] readyneuro-747h/seed43 100/294 subjects, 536s
+[extract] readyneuro-747h/seed43 110/294 subjects, 588s
+[extract] readyneuro-747h/seed42 110/294 subjects, 588s
+[extract] readyneuro-747h/seed42 120/294 subjects, 641s
+[extract] readyneuro-747h/seed43 120/294 subjects, 641s
+[extract] readyneuro-747h/seed42 130/294 subjects, 696s
+[extract] readyneuro-747h/seed43 130/294 subjects, 696s
+[extract] readyneuro-747h/seed43 140/294 subjects, 749s
+[extract] readyneuro-747h/seed42 140/294 subjects, 749s
+[extract] readyneuro-747h/seed42 150/294 subjects, 802s
+[extract] readyneuro-747h/seed43 150/294 subjects, 802s
+[extract] readyneuro-747h/seed42 160/294 subjects, 855s
+[extract] readyneuro-747h/seed43 160/294 subjects, 855s
+[extract] readyneuro-747h/seed42 170/294 subjects, 907s
+[extract] readyneuro-747h/seed43 170/294 subjects, 907s
+[extract] readyneuro-747h/seed42 180/294 subjects, 963s
+[extract] readyneuro-747h/seed43 180/294 subjects, 964s
+[extract] readyneuro-747h/seed43 190/294 subjects, 1015s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1015s
+[extract] readyneuro-747h/seed43 200/294 subjects, 1067s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1067s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1121s
+[extract] readyneuro-747h/seed43 210/294 subjects, 1121s
+[extract] readyneuro-747h/seed43 220/294 subjects, 1171s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1171s
+[extract] readyneuro-747h/seed43 230/294 subjects, 1225s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1225s
+[extract] readyneuro-747h/seed43 240/294 subjects, 1282s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1282s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1334s
+[extract] readyneuro-747h/seed43 250/294 subjects, 1334s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1386s
+[extract] readyneuro-747h/seed43 260/294 subjects, 1386s
+[extract] readyneuro-747h/seed43 270/294 subjects, 1438s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1438s
+[extract] readyneuro-747h/seed42 280/294 subjects, 1493s
+[extract] readyneuro-747h/seed43 280/294 subjects, 1493s
+[extract] readyneuro-747h/seed42 290/294 subjects, 1545s
+[extract] readyneuro-747h/seed43 290/294 subjects, 1545s
+[extract] readyneuro-747h/seed42 294/294 subjects, 1566s
+[extract] readyneuro-747h/seed43 294/294 subjects, 1566s
+{
+ "runtime_seconds": 1566.333907365799,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-747h/seed43 {'checkpoint': 'readyneuro-747h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1569.6s
+{
+ "runtime_seconds": 1566.3157832622528,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-747h/seed42 {'checkpoint': 'readyneuro-747h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1569.6s
+[extract] part 0 R ckpt:readyneuro-747h/seed42 end 2026-12-13T08:58:25+09:00 rc=0
+[extract] part 0 A ckpt:readyneuro-747h/seed42 start 2026-12-13T08:58:25+09:00
+[extract] part 1 R ckpt:readyneuro-747h/seed43 end 2026-12-13T08:58:25+09:00 rc=0
+[extract] part 1 A ckpt:readyneuro-747h/seed43 start 2026-12-13T08:58:25+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed43/config.yaml",
+ "weights_sha256": "b60b4435fbd8d136e841e9d2a5904031fb27dacd7c308649d67f4d641780d86a",
+ "weights_sha256_expected": "b60b4435fbd8d136e841e9d2a5904031fb27dacd7c308649d67f4d641780d86a",
+ "weights_lfs_oid_in_pinned_tree": "b60b4435fbd8d136e841e9d2a5904031fb27dacd7c308649d67f4d641780d86a",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed43 10/294 subjects, 75s
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 75s
+[extract] readyneuro-747h/seed43 20/294 subjects, 148s
+[extract] readyneuro-747h/seed42 20/294 subjects, 148s
+[extract] readyneuro-747h/seed42 30/294 subjects, 220s
+[extract] readyneuro-747h/seed43 30/294 subjects, 220s
+[extract] readyneuro-747h/seed42 40/294 subjects, 292s
+[extract] readyneuro-747h/seed43 40/294 subjects, 292s
+[extract] readyneuro-747h/seed43 50/294 subjects, 366s
+[extract] readyneuro-747h/seed42 50/294 subjects, 366s
+[extract] readyneuro-747h/seed42 60/294 subjects, 438s
+[extract] readyneuro-747h/seed43 60/294 subjects, 438s
+[extract] readyneuro-747h/seed42 70/294 subjects, 510s
+[extract] readyneuro-747h/seed43 70/294 subjects, 510s
+[extract] readyneuro-747h/seed43 80/294 subjects, 582s
+[extract] readyneuro-747h/seed42 80/294 subjects, 582s
+[extract] readyneuro-747h/seed43 90/294 subjects, 655s
+[extract] readyneuro-747h/seed42 90/294 subjects, 655s
+[extract] readyneuro-747h/seed43 100/294 subjects, 726s
+[extract] readyneuro-747h/seed42 100/294 subjects, 726s
+[extract] readyneuro-747h/seed42 110/294 subjects, 799s
+[extract] readyneuro-747h/seed43 110/294 subjects, 799s
+[extract] readyneuro-747h/seed43 120/294 subjects, 871s
+[extract] readyneuro-747h/seed42 120/294 subjects, 871s
+[extract] readyneuro-747h/seed42 130/294 subjects, 944s
+[extract] readyneuro-747h/seed43 130/294 subjects, 944s
+[extract] readyneuro-747h/seed43 140/294 subjects, 1016s
+[extract] readyneuro-747h/seed42 140/294 subjects, 1016s
+[extract] readyneuro-747h/seed43 150/294 subjects, 1089s
+[extract] readyneuro-747h/seed42 150/294 subjects, 1089s
+[extract] readyneuro-747h/seed42 160/294 subjects, 1160s
+[extract] readyneuro-747h/seed43 160/294 subjects, 1160s
+[extract] readyneuro-747h/seed43 170/294 subjects, 1234s
+[extract] readyneuro-747h/seed42 170/294 subjects, 1234s
+[extract] readyneuro-747h/seed43 180/294 subjects, 1306s
+[extract] readyneuro-747h/seed42 180/294 subjects, 1306s
+[extract] readyneuro-747h/seed43 190/294 subjects, 1379s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1379s
+[extract] readyneuro-747h/seed43 200/294 subjects, 1452s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1452s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1524s
+[extract] readyneuro-747h/seed43 210/294 subjects, 1524s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1598s
+[extract] readyneuro-747h/seed43 220/294 subjects, 1598s
+[extract] readyneuro-747h/seed43 230/294 subjects, 1670s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1670s
+[extract] readyneuro-747h/seed43 240/294 subjects, 1742s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1742s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1815s
+[extract] readyneuro-747h/seed43 250/294 subjects, 1815s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1888s
+[extract] readyneuro-747h/seed43 260/294 subjects, 1888s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1961s
+[extract] readyneuro-747h/seed43 270/294 subjects, 1961s
+[extract] readyneuro-747h/seed42 280/294 subjects, 2034s
+[extract] readyneuro-747h/seed43 280/294 subjects, 2034s
+[extract] readyneuro-747h/seed42 290/294 subjects, 2106s
+[extract] readyneuro-747h/seed43 290/294 subjects, 2106s
+[extract] readyneuro-747h/seed43 294/294 subjects, 2135s
+[extract] readyneuro-747h/seed42 294/294 subjects, 2135s
+{
+ "runtime_seconds": 2134.820323705673,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-747h/seed42 {'checkpoint': 'readyneuro-747h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2138.1s
+{
+ "runtime_seconds": 2134.79248380661,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-747h/seed43 {'checkpoint': 'readyneuro-747h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2138.0s
+[extract] part 0 A ckpt:readyneuro-747h/seed42 end 2026-12-13T09:34:05+09:00 rc=0
+[extract] part 0 R ckpt:readyneuro-1520h/seed42 start 2026-12-13T09:34:05+09:00
+[extract] part 1 A ckpt:readyneuro-747h/seed43 end 2026-12-13T09:34:05+09:00 rc=0
+[extract] part 1 R ckpt:readyneuro-1520h/seed43 start 2026-12-13T09:34:05+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-1520h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed43/config.yaml",
+ "weights_sha256": "b8f6116fbfd957a8dbca9f1b69b4c3dafd3a3ec2f90393667e6b83e9a36af7d8",
+ "weights_sha256_expected": "b8f6116fbfd957a8dbca9f1b69b4c3dafd3a3ec2f90393667e6b83e9a36af7d8",
+ "weights_lfs_oid_in_pinned_tree": "b8f6116fbfd957a8dbca9f1b69b4c3dafd3a3ec2f90393667e6b83e9a36af7d8",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-1520h/seed43 10/294 subjects, 57s
+{
+ "checkpoint": "readyneuro-1520h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed42/config.yaml",
+ "weights_sha256": "85a445d28eb0ab26a859094079a1c5d0616fee42b4a1df608000b744b24ddfab",
+ "weights_sha256_expected": "85a445d28eb0ab26a859094079a1c5d0616fee42b4a1df608000b744b24ddfab",
+ "weights_lfs_oid_in_pinned_tree": "85a445d28eb0ab26a859094079a1c5d0616fee42b4a1df608000b744b24ddfab",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-1520h/seed42 10/294 subjects, 58s
+[extract] readyneuro-1520h/seed43 20/294 subjects, 110s
+[extract] readyneuro-1520h/seed42 20/294 subjects, 110s
+[extract] readyneuro-1520h/seed42 30/294 subjects, 163s
+[extract] readyneuro-1520h/seed43 30/294 subjects, 163s
+[extract] readyneuro-1520h/seed43 40/294 subjects, 217s
+[extract] readyneuro-1520h/seed42 40/294 subjects, 217s
+[extract] readyneuro-1520h/seed43 50/294 subjects, 268s
+[extract] readyneuro-1520h/seed42 50/294 subjects, 268s
+[extract] readyneuro-1520h/seed43 60/294 subjects, 321s
+[extract] readyneuro-1520h/seed42 60/294 subjects, 321s
+[extract] readyneuro-1520h/seed42 70/294 subjects, 373s
+[extract] readyneuro-1520h/seed43 70/294 subjects, 373s
+[extract] readyneuro-1520h/seed43 80/294 subjects, 431s
+[extract] readyneuro-1520h/seed42 80/294 subjects, 431s
+[extract] readyneuro-1520h/seed43 90/294 subjects, 485s
+[extract] readyneuro-1520h/seed42 90/294 subjects, 485s
+[extract] readyneuro-1520h/seed42 100/294 subjects, 536s
+[extract] readyneuro-1520h/seed43 100/294 subjects, 536s
+[extract] readyneuro-1520h/seed42 110/294 subjects, 588s
+[extract] readyneuro-1520h/seed43 110/294 subjects, 588s
+[extract] readyneuro-1520h/seed42 120/294 subjects, 641s
+[extract] readyneuro-1520h/seed43 120/294 subjects, 641s
+[extract] readyneuro-1520h/seed42 130/294 subjects, 697s
+[extract] readyneuro-1520h/seed43 130/294 subjects, 697s
+[extract] readyneuro-1520h/seed42 140/294 subjects, 749s
+[extract] readyneuro-1520h/seed43 140/294 subjects, 749s
+[extract] readyneuro-1520h/seed42 150/294 subjects, 802s
+[extract] readyneuro-1520h/seed43 150/294 subjects, 802s
+[extract] readyneuro-1520h/seed42 160/294 subjects, 855s
+[extract] readyneuro-1520h/seed43 160/294 subjects, 855s
+[extract] readyneuro-1520h/seed42 170/294 subjects, 908s
+[extract] readyneuro-1520h/seed43 170/294 subjects, 908s
+[extract] readyneuro-1520h/seed43 180/294 subjects, 963s
+[extract] readyneuro-1520h/seed42 180/294 subjects, 963s
+[extract] readyneuro-1520h/seed43 190/294 subjects, 1015s
+[extract] readyneuro-1520h/seed42 190/294 subjects, 1015s
+[extract] readyneuro-1520h/seed42 200/294 subjects, 1066s
+[extract] readyneuro-1520h/seed43 200/294 subjects, 1066s
+[extract] readyneuro-1520h/seed43 210/294 subjects, 1120s
+[extract] readyneuro-1520h/seed42 210/294 subjects, 1121s
+[extract] readyneuro-1520h/seed43 220/294 subjects, 1170s
+[extract] readyneuro-1520h/seed42 220/294 subjects, 1170s
+[extract] readyneuro-1520h/seed43 230/294 subjects, 1225s
+[extract] readyneuro-1520h/seed42 230/294 subjects, 1225s
+[extract] readyneuro-1520h/seed43 240/294 subjects, 1281s
+[extract] readyneuro-1520h/seed42 240/294 subjects, 1281s
+[extract] readyneuro-1520h/seed42 250/294 subjects, 1333s
+[extract] readyneuro-1520h/seed43 250/294 subjects, 1333s
+[extract] readyneuro-1520h/seed43 260/294 subjects, 1385s
+[extract] readyneuro-1520h/seed42 260/294 subjects, 1385s
+[extract] readyneuro-1520h/seed43 270/294 subjects, 1437s
+[extract] readyneuro-1520h/seed42 270/294 subjects, 1437s
+[extract] readyneuro-1520h/seed42 280/294 subjects, 1492s
+[extract] readyneuro-1520h/seed43 280/294 subjects, 1492s
+[extract] readyneuro-1520h/seed43 290/294 subjects, 1543s
+[extract] readyneuro-1520h/seed42 290/294 subjects, 1543s
+[extract] readyneuro-1520h/seed43 294/294 subjects, 1565s
+[extract] readyneuro-1520h/seed42 294/294 subjects, 1565s
+{
+ "runtime_seconds": 1564.574997663498,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-1520h/seed43 {'checkpoint': 'readyneuro-1520h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1567.8s
+{
+ "runtime_seconds": 1564.621868610382,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-1520h/seed42 {'checkpoint': 'readyneuro-1520h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1567.9s
+[extract] part 1 R ckpt:readyneuro-1520h/seed43 end 2026-12-13T10:00:15+09:00 rc=0
+[extract] part 1 A ckpt:readyneuro-1520h/seed43 start 2026-12-13T10:00:15+09:00
+[extract] part 0 R ckpt:readyneuro-1520h/seed42 end 2026-12-13T10:00:16+09:00 rc=0
+[extract] part 0 A ckpt:readyneuro-1520h/seed42 start 2026-12-13T10:00:16+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-1520h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed42/config.yaml",
+ "weights_sha256": "85a445d28eb0ab26a859094079a1c5d0616fee42b4a1df608000b744b24ddfab",
+ "weights_sha256_expected": "85a445d28eb0ab26a859094079a1c5d0616fee42b4a1df608000b744b24ddfab",
+ "weights_lfs_oid_in_pinned_tree": "85a445d28eb0ab26a859094079a1c5d0616fee42b4a1df608000b744b24ddfab",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-1520h/seed42 10/294 subjects, 75s
+{
+ "checkpoint": "readyneuro-1520h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed43/config.yaml",
+ "weights_sha256": "b8f6116fbfd957a8dbca9f1b69b4c3dafd3a3ec2f90393667e6b83e9a36af7d8",
+ "weights_sha256_expected": "b8f6116fbfd957a8dbca9f1b69b4c3dafd3a3ec2f90393667e6b83e9a36af7d8",
+ "weights_lfs_oid_in_pinned_tree": "b8f6116fbfd957a8dbca9f1b69b4c3dafd3a3ec2f90393667e6b83e9a36af7d8",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-1520h/seed43 10/294 subjects, 75s
+[extract] readyneuro-1520h/seed42 20/294 subjects, 148s
+[extract] readyneuro-1520h/seed43 20/294 subjects, 148s
+[extract] readyneuro-1520h/seed43 30/294 subjects, 219s
+[extract] readyneuro-1520h/seed42 30/294 subjects, 220s
+[extract] readyneuro-1520h/seed43 40/294 subjects, 291s
+[extract] readyneuro-1520h/seed42 40/294 subjects, 291s
+[extract] readyneuro-1520h/seed42 50/294 subjects, 364s
+[extract] readyneuro-1520h/seed43 50/294 subjects, 364s
+[extract] readyneuro-1520h/seed43 60/294 subjects, 436s
+[extract] readyneuro-1520h/seed42 60/294 subjects, 436s
+[extract] readyneuro-1520h/seed42 70/294 subjects, 507s
+[extract] readyneuro-1520h/seed43 70/294 subjects, 508s
+[extract] readyneuro-1520h/seed43 80/294 subjects, 579s
+[extract] readyneuro-1520h/seed42 80/294 subjects, 579s
+[extract] readyneuro-1520h/seed43 90/294 subjects, 651s
+[extract] readyneuro-1520h/seed42 90/294 subjects, 651s
+[extract] readyneuro-1520h/seed43 100/294 subjects, 723s
+[extract] readyneuro-1520h/seed42 100/294 subjects, 723s
+[extract] readyneuro-1520h/seed43 110/294 subjects, 795s
+[extract] readyneuro-1520h/seed42 110/294 subjects, 795s
+[extract] readyneuro-1520h/seed43 120/294 subjects, 867s
+[extract] readyneuro-1520h/seed42 120/294 subjects, 867s
+[extract] readyneuro-1520h/seed43 130/294 subjects, 939s
+[extract] readyneuro-1520h/seed42 130/294 subjects, 939s
+[extract] readyneuro-1520h/seed43 140/294 subjects, 1012s
+[extract] readyneuro-1520h/seed42 140/294 subjects, 1012s
+[extract] readyneuro-1520h/seed43 150/294 subjects, 1085s
+[extract] readyneuro-1520h/seed42 150/294 subjects, 1085s
+[extract] readyneuro-1520h/seed43 160/294 subjects, 1156s
+[extract] readyneuro-1520h/seed42 160/294 subjects, 1157s
+[extract] readyneuro-1520h/seed42 170/294 subjects, 1229s
+[extract] readyneuro-1520h/seed43 170/294 subjects, 1229s
+[extract] readyneuro-1520h/seed43 180/294 subjects, 1301s
+[extract] readyneuro-1520h/seed42 180/294 subjects, 1301s
+[extract] readyneuro-1520h/seed42 190/294 subjects, 1373s
+[extract] readyneuro-1520h/seed43 190/294 subjects, 1373s
+[extract] readyneuro-1520h/seed42 200/294 subjects, 1446s
+[extract] readyneuro-1520h/seed43 200/294 subjects, 1446s
+[extract] readyneuro-1520h/seed43 210/294 subjects, 1517s
+[extract] readyneuro-1520h/seed42 210/294 subjects, 1517s
+[extract] readyneuro-1520h/seed42 220/294 subjects, 1590s
+[extract] readyneuro-1520h/seed43 220/294 subjects, 1590s
+[extract] readyneuro-1520h/seed42 230/294 subjects, 1663s
+[extract] readyneuro-1520h/seed43 230/294 subjects, 1663s
+[extract] readyneuro-1520h/seed43 240/294 subjects, 1735s
+[extract] readyneuro-1520h/seed42 240/294 subjects, 1735s
+[extract] readyneuro-1520h/seed42 250/294 subjects, 1807s
+[extract] readyneuro-1520h/seed43 250/294 subjects, 1807s
+[extract] readyneuro-1520h/seed42 260/294 subjects, 1880s
+[extract] readyneuro-1520h/seed43 260/294 subjects, 1880s
+[extract] readyneuro-1520h/seed43 270/294 subjects, 1952s
+[extract] readyneuro-1520h/seed42 270/294 subjects, 1952s
+[extract] readyneuro-1520h/seed43 280/294 subjects, 2025s
+[extract] readyneuro-1520h/seed42 280/294 subjects, 2025s
+[extract] readyneuro-1520h/seed43 290/294 subjects, 2097s
+[extract] readyneuro-1520h/seed42 290/294 subjects, 2097s
+[extract] readyneuro-1520h/seed43 294/294 subjects, 2126s
+[extract] readyneuro-1520h/seed42 294/294 subjects, 2126s
+{
+ "runtime_seconds": 2125.916776418686,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-1520h/seed43 {'checkpoint': 'readyneuro-1520h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2129.2s
+{
+ "runtime_seconds": 2125.919783592224,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-1520h/seed42 {'checkpoint': 'readyneuro-1520h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2129.1s
+[extract] part 0 A ckpt:readyneuro-1520h/seed42 end 2026-12-13T10:35:47+09:00 rc=0
+[extract] part 0 R ckpt:readyneuro-2984h/seed42 start 2026-12-13T10:35:47+09:00
+[extract] part 1 A ckpt:readyneuro-1520h/seed43 end 2026-12-13T10:35:47+09:00 rc=0
+[extract] part 1 R ckpt:readyneuro-2984h/seed43 start 2026-12-13T10:35:47+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-2984h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed42/config.yaml",
+ "weights_sha256": "08a914c9036dc2383b723ced4c1d2b19ec17e3ab14d95da33af323dfbebd472d",
+ "weights_sha256_expected": "08a914c9036dc2383b723ced4c1d2b19ec17e3ab14d95da33af323dfbebd472d",
+ "weights_lfs_oid_in_pinned_tree": "08a914c9036dc2383b723ced4c1d2b19ec17e3ab14d95da33af323dfbebd472d",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-2984h/seed42 10/294 subjects, 58s
+{
+ "checkpoint": "readyneuro-2984h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed43/config.yaml",
+ "weights_sha256": "3dc7e5f8704a2d96fbdb3d8bda52ca9f36290e7f58c0705690d191b9618f4986",
+ "weights_sha256_expected": "3dc7e5f8704a2d96fbdb3d8bda52ca9f36290e7f58c0705690d191b9618f4986",
+ "weights_lfs_oid_in_pinned_tree": "3dc7e5f8704a2d96fbdb3d8bda52ca9f36290e7f58c0705690d191b9618f4986",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-2984h/seed43 10/294 subjects, 58s
+[extract] readyneuro-2984h/seed43 20/294 subjects, 111s
+[extract] readyneuro-2984h/seed42 20/294 subjects, 111s
+[extract] readyneuro-2984h/seed43 30/294 subjects, 163s
+[extract] readyneuro-2984h/seed42 30/294 subjects, 163s
+[extract] readyneuro-2984h/seed43 40/294 subjects, 218s
+[extract] readyneuro-2984h/seed42 40/294 subjects, 218s
+[extract] readyneuro-2984h/seed42 50/294 subjects, 269s
+[extract] readyneuro-2984h/seed43 50/294 subjects, 269s
+[extract] readyneuro-2984h/seed42 60/294 subjects, 321s
+[extract] readyneuro-2984h/seed43 60/294 subjects, 321s
+[extract] readyneuro-2984h/seed43 70/294 subjects, 373s
+[extract] readyneuro-2984h/seed42 70/294 subjects, 373s
+[extract] readyneuro-2984h/seed43 80/294 subjects, 430s
+[extract] readyneuro-2984h/seed42 80/294 subjects, 430s
+[extract] readyneuro-2984h/seed43 90/294 subjects, 485s
+[extract] readyneuro-2984h/seed42 90/294 subjects, 485s
+[extract] readyneuro-2984h/seed43 100/294 subjects, 536s
+[extract] readyneuro-2984h/seed42 100/294 subjects, 536s
+[extract] readyneuro-2984h/seed43 110/294 subjects, 588s
+[extract] readyneuro-2984h/seed42 110/294 subjects, 588s
+[extract] readyneuro-2984h/seed43 120/294 subjects, 642s
+[extract] readyneuro-2984h/seed42 120/294 subjects, 642s
+[extract] readyneuro-2984h/seed42 130/294 subjects, 697s
+[extract] readyneuro-2984h/seed43 130/294 subjects, 697s
+[extract] readyneuro-2984h/seed43 140/294 subjects, 749s
+[extract] readyneuro-2984h/seed42 140/294 subjects, 749s
+[extract] readyneuro-2984h/seed42 150/294 subjects, 802s
+[extract] readyneuro-2984h/seed43 150/294 subjects, 802s
+[extract] readyneuro-2984h/seed42 160/294 subjects, 855s
+[extract] readyneuro-2984h/seed43 160/294 subjects, 855s
+[extract] readyneuro-2984h/seed42 170/294 subjects, 908s
+[extract] readyneuro-2984h/seed43 170/294 subjects, 908s
+[extract] readyneuro-2984h/seed42 180/294 subjects, 964s
+[extract] readyneuro-2984h/seed43 180/294 subjects, 964s
+[extract] readyneuro-2984h/seed43 190/294 subjects, 1016s
+[extract] readyneuro-2984h/seed42 190/294 subjects, 1016s
+[extract] readyneuro-2984h/seed42 200/294 subjects, 1068s
+[extract] readyneuro-2984h/seed43 200/294 subjects, 1068s
+[extract] readyneuro-2984h/seed43 210/294 subjects, 1122s
+[extract] readyneuro-2984h/seed42 210/294 subjects, 1122s
+[extract] readyneuro-2984h/seed42 220/294 subjects, 1172s
+[extract] readyneuro-2984h/seed43 220/294 subjects, 1172s
+[extract] readyneuro-2984h/seed42 230/294 subjects, 1227s
+[extract] readyneuro-2984h/seed43 230/294 subjects, 1227s
+[extract] readyneuro-2984h/seed43 240/294 subjects, 1284s
+[extract] readyneuro-2984h/seed42 240/294 subjects, 1284s
+[extract] readyneuro-2984h/seed42 250/294 subjects, 1336s
+[extract] readyneuro-2984h/seed43 250/294 subjects, 1336s
+[extract] readyneuro-2984h/seed43 260/294 subjects, 1389s
+[extract] readyneuro-2984h/seed42 260/294 subjects, 1389s
+[extract] readyneuro-2984h/seed42 270/294 subjects, 1441s
+[extract] readyneuro-2984h/seed43 270/294 subjects, 1441s
+[extract] readyneuro-2984h/seed42 280/294 subjects, 1496s
+[extract] readyneuro-2984h/seed43 280/294 subjects, 1496s
+[extract] readyneuro-2984h/seed43 290/294 subjects, 1548s
+[extract] readyneuro-2984h/seed42 290/294 subjects, 1548s
+[extract] readyneuro-2984h/seed43 294/294 subjects, 1569s
+[extract] readyneuro-2984h/seed42 294/294 subjects, 1569s
+{
+ "runtime_seconds": 1569.2468936443329,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-2984h/seed43 {'checkpoint': 'readyneuro-2984h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1572.5s
+{
+ "runtime_seconds": 1569.3259491920471,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-2984h/seed42 {'checkpoint': 'readyneuro-2984h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1572.6s
+[extract] part 1 R ckpt:readyneuro-2984h/seed43 end 2026-12-13T11:02:02+09:00 rc=0
+[extract] part 1 A ckpt:readyneuro-2984h/seed43 start 2026-12-13T11:02:02+09:00
+[extract] part 0 R ckpt:readyneuro-2984h/seed42 end 2026-12-13T11:02:02+09:00 rc=0
+[extract] part 0 A ckpt:readyneuro-2984h/seed42 start 2026-12-13T11:02:02+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-2984h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed42/config.yaml",
+ "weights_sha256": "08a914c9036dc2383b723ced4c1d2b19ec17e3ab14d95da33af323dfbebd472d",
+ "weights_sha256_expected": "08a914c9036dc2383b723ced4c1d2b19ec17e3ab14d95da33af323dfbebd472d",
+ "weights_lfs_oid_in_pinned_tree": "08a914c9036dc2383b723ced4c1d2b19ec17e3ab14d95da33af323dfbebd472d",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-2984h/seed42 10/294 subjects, 75s
+{
+ "checkpoint": "readyneuro-2984h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed43/config.yaml",
+ "weights_sha256": "3dc7e5f8704a2d96fbdb3d8bda52ca9f36290e7f58c0705690d191b9618f4986",
+ "weights_sha256_expected": "3dc7e5f8704a2d96fbdb3d8bda52ca9f36290e7f58c0705690d191b9618f4986",
+ "weights_lfs_oid_in_pinned_tree": "3dc7e5f8704a2d96fbdb3d8bda52ca9f36290e7f58c0705690d191b9618f4986",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-2984h/seed43 10/294 subjects, 75s
+[extract] readyneuro-2984h/seed43 20/294 subjects, 147s
+[extract] readyneuro-2984h/seed42 20/294 subjects, 147s
+[extract] readyneuro-2984h/seed43 30/294 subjects, 219s
+[extract] readyneuro-2984h/seed42 30/294 subjects, 219s
+[extract] readyneuro-2984h/seed42 40/294 subjects, 291s
+[extract] readyneuro-2984h/seed43 40/294 subjects, 291s
+[extract] readyneuro-2984h/seed42 50/294 subjects, 363s
+[extract] readyneuro-2984h/seed43 50/294 subjects, 364s
+[extract] readyneuro-2984h/seed43 60/294 subjects, 435s
+[extract] readyneuro-2984h/seed42 60/294 subjects, 435s
+[extract] readyneuro-2984h/seed42 70/294 subjects, 507s
+[extract] readyneuro-2984h/seed43 70/294 subjects, 507s
+[extract] readyneuro-2984h/seed42 80/294 subjects, 579s
+[extract] readyneuro-2984h/seed43 80/294 subjects, 579s
+[extract] readyneuro-2984h/seed43 90/294 subjects, 652s
+[extract] readyneuro-2984h/seed42 90/294 subjects, 652s
+[extract] readyneuro-2984h/seed42 100/294 subjects, 723s
+[extract] readyneuro-2984h/seed43 100/294 subjects, 723s
+[extract] readyneuro-2984h/seed42 110/294 subjects, 796s
+[extract] readyneuro-2984h/seed43 110/294 subjects, 796s
+[extract] readyneuro-2984h/seed42 120/294 subjects, 868s
+[extract] readyneuro-2984h/seed43 120/294 subjects, 868s
+[extract] readyneuro-2984h/seed42 130/294 subjects, 941s
+[extract] readyneuro-2984h/seed43 130/294 subjects, 941s
+[extract] readyneuro-2984h/seed42 140/294 subjects, 1013s
+[extract] readyneuro-2984h/seed43 140/294 subjects, 1013s
+[extract] readyneuro-2984h/seed43 150/294 subjects, 1086s
+[extract] readyneuro-2984h/seed42 150/294 subjects, 1086s
+[extract] readyneuro-2984h/seed43 160/294 subjects, 1157s
+[extract] readyneuro-2984h/seed42 160/294 subjects, 1157s
+[extract] readyneuro-2984h/seed43 170/294 subjects, 1230s
+[extract] readyneuro-2984h/seed42 170/294 subjects, 1230s
+[extract] readyneuro-2984h/seed42 180/294 subjects, 1302s
+[extract] readyneuro-2984h/seed43 180/294 subjects, 1302s
+[extract] readyneuro-2984h/seed42 190/294 subjects, 1375s
+[extract] readyneuro-2984h/seed43 190/294 subjects, 1375s
+[extract] readyneuro-2984h/seed43 200/294 subjects, 1448s
+[extract] readyneuro-2984h/seed42 200/294 subjects, 1448s
+[extract] readyneuro-2984h/seed42 210/294 subjects, 1520s
+[extract] readyneuro-2984h/seed43 210/294 subjects, 1521s
+[extract] readyneuro-2984h/seed43 220/294 subjects, 1594s
+[extract] readyneuro-2984h/seed42 220/294 subjects, 1594s
+[extract] readyneuro-2984h/seed43 230/294 subjects, 1667s
+[extract] readyneuro-2984h/seed42 230/294 subjects, 1666s
+[extract] readyneuro-2984h/seed43 240/294 subjects, 1739s
+[extract] readyneuro-2984h/seed42 240/294 subjects, 1739s
+[extract] readyneuro-2984h/seed43 250/294 subjects, 1811s
+[extract] readyneuro-2984h/seed42 250/294 subjects, 1811s
+[extract] readyneuro-2984h/seed42 260/294 subjects, 1884s
+[extract] readyneuro-2984h/seed43 260/294 subjects, 1885s
+[extract] readyneuro-2984h/seed43 270/294 subjects, 1958s
+[extract] readyneuro-2984h/seed42 270/294 subjects, 1958s
+[extract] readyneuro-2984h/seed43 280/294 subjects, 2031s
+[extract] readyneuro-2984h/seed42 280/294 subjects, 2030s
+[extract] readyneuro-2984h/seed43 290/294 subjects, 2102s
+[extract] readyneuro-2984h/seed42 290/294 subjects, 2102s
+[extract] readyneuro-2984h/seed43 294/294 subjects, 2131s
+[extract] readyneuro-2984h/seed42 294/294 subjects, 2131s
+{
+ "runtime_seconds": 2130.963979959488,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-2984h/seed43 {'checkpoint': 'readyneuro-2984h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2134.2s
+{
+ "runtime_seconds": 2130.9027581214905,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-2984h/seed42 {'checkpoint': 'readyneuro-2984h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2134.1s
+[extract] part 0 A ckpt:readyneuro-2984h/seed42 end 2026-12-13T11:37:38+09:00 rc=0
+[extract] part 0 R ckpt:readyneuro-5919h/seed42 start 2026-12-13T11:37:38+09:00
+[extract] part 1 A ckpt:readyneuro-2984h/seed43 end 2026-12-13T11:37:38+09:00 rc=0
+[extract] part 1 R ckpt:readyneuro-5919h/seed43 start 2026-12-13T11:37:38+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-5919h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed42/config.yaml",
+ "weights_sha256": "4687cd00fe98c73cd113f99ce9ddc08638cbdf8a769223223412b12b12f898e7",
+ "weights_sha256_expected": "4687cd00fe98c73cd113f99ce9ddc08638cbdf8a769223223412b12b12f898e7",
+ "weights_lfs_oid_in_pinned_tree": "4687cd00fe98c73cd113f99ce9ddc08638cbdf8a769223223412b12b12f898e7",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-5919h/seed42 10/294 subjects, 57s
+{
+ "checkpoint": "readyneuro-5919h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed43/config.yaml",
+ "weights_sha256": "ce5638a20709cabe47c879cffff2b8e36b881d3a3669b84630ac407afb47c423",
+ "weights_sha256_expected": "ce5638a20709cabe47c879cffff2b8e36b881d3a3669b84630ac407afb47c423",
+ "weights_lfs_oid_in_pinned_tree": "ce5638a20709cabe47c879cffff2b8e36b881d3a3669b84630ac407afb47c423",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-5919h/seed43 10/294 subjects, 57s
+[extract] readyneuro-5919h/seed42 20/294 subjects, 110s
+[extract] readyneuro-5919h/seed43 20/294 subjects, 110s
+[extract] readyneuro-5919h/seed42 30/294 subjects, 163s
+[extract] readyneuro-5919h/seed43 30/294 subjects, 163s
+[extract] readyneuro-5919h/seed42 40/294 subjects, 217s
+[extract] readyneuro-5919h/seed43 40/294 subjects, 217s
+[extract] readyneuro-5919h/seed42 50/294 subjects, 268s
+[extract] readyneuro-5919h/seed43 50/294 subjects, 268s
+[extract] readyneuro-5919h/seed42 60/294 subjects, 320s
+[extract] readyneuro-5919h/seed43 60/294 subjects, 320s
+[extract] readyneuro-5919h/seed42 70/294 subjects, 372s
+[extract] readyneuro-5919h/seed43 70/294 subjects, 372s
+[extract] readyneuro-5919h/seed42 80/294 subjects, 429s
+[extract] readyneuro-5919h/seed43 80/294 subjects, 429s
+[extract] readyneuro-5919h/seed42 90/294 subjects, 483s
+[extract] readyneuro-5919h/seed43 90/294 subjects, 483s
+[extract] readyneuro-5919h/seed43 100/294 subjects, 534s
+[extract] readyneuro-5919h/seed42 100/294 subjects, 534s
+[extract] readyneuro-5919h/seed42 110/294 subjects, 586s
+[extract] readyneuro-5919h/seed43 110/294 subjects, 586s
+[extract] readyneuro-5919h/seed42 120/294 subjects, 640s
+[extract] readyneuro-5919h/seed43 120/294 subjects, 640s
+[extract] readyneuro-5919h/seed43 130/294 subjects, 695s
+[extract] readyneuro-5919h/seed42 130/294 subjects, 695s
+[extract] readyneuro-5919h/seed42 140/294 subjects, 747s
+[extract] readyneuro-5919h/seed43 140/294 subjects, 747s
+[extract] readyneuro-5919h/seed42 150/294 subjects, 800s
+[extract] readyneuro-5919h/seed43 150/294 subjects, 800s
+[extract] readyneuro-5919h/seed43 160/294 subjects, 852s
+[extract] readyneuro-5919h/seed42 160/294 subjects, 852s
+[extract] readyneuro-5919h/seed42 170/294 subjects, 905s
+[extract] readyneuro-5919h/seed43 170/294 subjects, 905s
+[extract] readyneuro-5919h/seed43 180/294 subjects, 961s
+[extract] readyneuro-5919h/seed42 180/294 subjects, 961s
+[extract] readyneuro-5919h/seed43 190/294 subjects, 1012s
+[extract] readyneuro-5919h/seed42 190/294 subjects, 1012s
+[extract] readyneuro-5919h/seed43 200/294 subjects, 1064s
+[extract] readyneuro-5919h/seed42 200/294 subjects, 1064s
+[extract] readyneuro-5919h/seed42 210/294 subjects, 1119s
+[extract] readyneuro-5919h/seed43 210/294 subjects, 1119s
+[extract] readyneuro-5919h/seed42 220/294 subjects, 1168s
+[extract] readyneuro-5919h/seed43 220/294 subjects, 1168s
+[extract] readyneuro-5919h/seed42 230/294 subjects, 1223s
+[extract] readyneuro-5919h/seed43 230/294 subjects, 1223s
+[extract] readyneuro-5919h/seed42 240/294 subjects, 1279s
+[extract] readyneuro-5919h/seed43 240/294 subjects, 1279s
+[extract] readyneuro-5919h/seed43 250/294 subjects, 1331s
+[extract] readyneuro-5919h/seed42 250/294 subjects, 1331s
+[extract] readyneuro-5919h/seed42 260/294 subjects, 1383s
+[extract] readyneuro-5919h/seed43 260/294 subjects, 1383s
+[extract] readyneuro-5919h/seed42 270/294 subjects, 1436s
+[extract] readyneuro-5919h/seed43 270/294 subjects, 1436s
+[extract] readyneuro-5919h/seed43 280/294 subjects, 1490s
+[extract] readyneuro-5919h/seed42 280/294 subjects, 1490s
+[extract] readyneuro-5919h/seed43 290/294 subjects, 1542s
+[extract] readyneuro-5919h/seed42 290/294 subjects, 1542s
+[extract] readyneuro-5919h/seed42 294/294 subjects, 1563s
+[extract] readyneuro-5919h/seed43 294/294 subjects, 1563s
+{
+ "runtime_seconds": 1562.8444085121155,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-5919h/seed43 {'checkpoint': 'readyneuro-5919h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1566.1s
+{
+ "runtime_seconds": 1562.8418967723846,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-5919h/seed42 {'checkpoint': 'readyneuro-5919h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1566.1s
+[extract] part 1 R ckpt:readyneuro-5919h/seed43 end 2026-12-13T12:03:47+09:00 rc=0
+[extract] part 1 A ckpt:readyneuro-5919h/seed43 start 2026-12-13T12:03:47+09:00
+[extract] part 0 R ckpt:readyneuro-5919h/seed42 end 2026-12-13T12:03:47+09:00 rc=0
+[extract] part 0 A ckpt:readyneuro-5919h/seed42 start 2026-12-13T12:03:47+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-5919h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed43/config.yaml",
+ "weights_sha256": "ce5638a20709cabe47c879cffff2b8e36b881d3a3669b84630ac407afb47c423",
+ "weights_sha256_expected": "ce5638a20709cabe47c879cffff2b8e36b881d3a3669b84630ac407afb47c423",
+ "weights_lfs_oid_in_pinned_tree": "ce5638a20709cabe47c879cffff2b8e36b881d3a3669b84630ac407afb47c423",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-5919h/seed43 10/294 subjects, 75s
+{
+ "checkpoint": "readyneuro-5919h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed42/config.yaml",
+ "weights_sha256": "4687cd00fe98c73cd113f99ce9ddc08638cbdf8a769223223412b12b12f898e7",
+ "weights_sha256_expected": "4687cd00fe98c73cd113f99ce9ddc08638cbdf8a769223223412b12b12f898e7",
+ "weights_lfs_oid_in_pinned_tree": "4687cd00fe98c73cd113f99ce9ddc08638cbdf8a769223223412b12b12f898e7",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-5919h/seed42 10/294 subjects, 75s
+[extract] readyneuro-5919h/seed43 20/294 subjects, 148s
+[extract] readyneuro-5919h/seed42 20/294 subjects, 148s
+[extract] readyneuro-5919h/seed42 30/294 subjects, 220s
+[extract] readyneuro-5919h/seed43 30/294 subjects, 220s
+[extract] readyneuro-5919h/seed43 40/294 subjects, 292s
+[extract] readyneuro-5919h/seed42 40/294 subjects, 292s
+[extract] readyneuro-5919h/seed42 50/294 subjects, 365s
+[extract] readyneuro-5919h/seed43 50/294 subjects, 365s
+[extract] readyneuro-5919h/seed43 60/294 subjects, 437s
+[extract] readyneuro-5919h/seed42 60/294 subjects, 437s
+[extract] readyneuro-5919h/seed42 70/294 subjects, 509s
+[extract] readyneuro-5919h/seed43 70/294 subjects, 509s
+[extract] readyneuro-5919h/seed42 80/294 subjects, 581s
+[extract] readyneuro-5919h/seed43 80/294 subjects, 581s
+[extract] readyneuro-5919h/seed43 90/294 subjects, 654s
+[extract] readyneuro-5919h/seed42 90/294 subjects, 654s
+[extract] readyneuro-5919h/seed42 100/294 subjects, 726s
+[extract] readyneuro-5919h/seed43 100/294 subjects, 726s
+[extract] readyneuro-5919h/seed43 110/294 subjects, 799s
+[extract] readyneuro-5919h/seed42 110/294 subjects, 799s
+[extract] readyneuro-5919h/seed43 120/294 subjects, 870s
+[extract] readyneuro-5919h/seed42 120/294 subjects, 870s
+[extract] readyneuro-5919h/seed43 130/294 subjects, 943s
+[extract] readyneuro-5919h/seed42 130/294 subjects, 943s
+[extract] readyneuro-5919h/seed43 140/294 subjects, 1016s
+[extract] readyneuro-5919h/seed42 140/294 subjects, 1016s
+[extract] readyneuro-5919h/seed43 150/294 subjects, 1088s
+[extract] readyneuro-5919h/seed42 150/294 subjects, 1088s
+[extract] readyneuro-5919h/seed42 160/294 subjects, 1160s
+[extract] readyneuro-5919h/seed43 160/294 subjects, 1160s
+[extract] readyneuro-5919h/seed43 170/294 subjects, 1232s
+[extract] readyneuro-5919h/seed42 170/294 subjects, 1232s
+[extract] readyneuro-5919h/seed42 180/294 subjects, 1304s
+[extract] readyneuro-5919h/seed43 180/294 subjects, 1304s
+[extract] readyneuro-5919h/seed42 190/294 subjects, 1378s
+[extract] readyneuro-5919h/seed43 190/294 subjects, 1378s
+[extract] readyneuro-5919h/seed43 200/294 subjects, 1450s
+[extract] readyneuro-5919h/seed42 200/294 subjects, 1450s
+[extract] readyneuro-5919h/seed42 210/294 subjects, 1523s
+[extract] readyneuro-5919h/seed43 210/294 subjects, 1523s
+[extract] readyneuro-5919h/seed43 220/294 subjects, 1596s
+[extract] readyneuro-5919h/seed42 220/294 subjects, 1596s
+[extract] readyneuro-5919h/seed43 230/294 subjects, 1667s
+[extract] readyneuro-5919h/seed42 230/294 subjects, 1667s
+[extract] readyneuro-5919h/seed42 240/294 subjects, 1740s
+[extract] readyneuro-5919h/seed43 240/294 subjects, 1740s
+[extract] readyneuro-5919h/seed43 250/294 subjects, 1812s
+[extract] readyneuro-5919h/seed42 250/294 subjects, 1812s
+[extract] readyneuro-5919h/seed43 260/294 subjects, 1885s
+[extract] readyneuro-5919h/seed42 260/294 subjects, 1885s
+[extract] readyneuro-5919h/seed43 270/294 subjects, 1958s
+[extract] readyneuro-5919h/seed42 270/294 subjects, 1958s
+[extract] readyneuro-5919h/seed42 280/294 subjects, 2031s
+[extract] readyneuro-5919h/seed43 280/294 subjects, 2031s
+[extract] readyneuro-5919h/seed42 290/294 subjects, 2102s
+[extract] readyneuro-5919h/seed43 290/294 subjects, 2102s
+[extract] readyneuro-5919h/seed43 294/294 subjects, 2131s
+[extract] readyneuro-5919h/seed42 294/294 subjects, 2131s
+{
+ "runtime_seconds": 2130.9192633628845,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-5919h/seed43 {'checkpoint': 'readyneuro-5919h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2134.2s
+{
+ "runtime_seconds": 2130.914001941681,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-5919h/seed42 {'checkpoint': 'readyneuro-5919h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2134.1s
+[extract] part 0 A ckpt:readyneuro-5919h/seed42 end 2026-12-13T12:39:23+09:00 rc=0
+[extract] part 0 R ckpt:readyneuro-11837h/seed42 start 2026-12-13T12:39:23+09:00
+[extract] part 1 A ckpt:readyneuro-5919h/seed43 end 2026-12-13T12:39:23+09:00 rc=0
+[extract] part 1 R ckpt:readyneuro-11837h/seed43 start 2026-12-13T12:39:23+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-11837h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed43/config.yaml",
+ "weights_sha256": "1b0645295866811e8034accd6395c3184cc3b90ed5ef3852c53332f431817053",
+ "weights_sha256_expected": "1b0645295866811e8034accd6395c3184cc3b90ed5ef3852c53332f431817053",
+ "weights_lfs_oid_in_pinned_tree": "1b0645295866811e8034accd6395c3184cc3b90ed5ef3852c53332f431817053",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-11837h/seed43 10/294 subjects, 58s
+{
+ "checkpoint": "readyneuro-11837h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed42/config.yaml",
+ "weights_sha256": "b28d65e2e1ccc1952e759afcd0d5a088950f30bf24050ff68eb7bc36664f774e",
+ "weights_sha256_expected": "b28d65e2e1ccc1952e759afcd0d5a088950f30bf24050ff68eb7bc36664f774e",
+ "weights_lfs_oid_in_pinned_tree": "b28d65e2e1ccc1952e759afcd0d5a088950f30bf24050ff68eb7bc36664f774e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-11837h/seed42 10/294 subjects, 58s
+[extract] readyneuro-11837h/seed43 20/294 subjects, 110s
+[extract] readyneuro-11837h/seed42 20/294 subjects, 110s
+[extract] readyneuro-11837h/seed43 30/294 subjects, 163s
+[extract] readyneuro-11837h/seed42 30/294 subjects, 163s
+[extract] readyneuro-11837h/seed43 40/294 subjects, 217s
+[extract] readyneuro-11837h/seed42 40/294 subjects, 217s
+[extract] readyneuro-11837h/seed43 50/294 subjects, 269s
+[extract] readyneuro-11837h/seed42 50/294 subjects, 269s
+[extract] readyneuro-11837h/seed43 60/294 subjects, 320s
+[extract] readyneuro-11837h/seed42 60/294 subjects, 320s
+[extract] readyneuro-11837h/seed43 70/294 subjects, 372s
+[extract] readyneuro-11837h/seed42 70/294 subjects, 372s
+[extract] readyneuro-11837h/seed43 80/294 subjects, 429s
+[extract] readyneuro-11837h/seed42 80/294 subjects, 429s
+[extract] readyneuro-11837h/seed42 90/294 subjects, 483s
+[extract] readyneuro-11837h/seed43 90/294 subjects, 483s
+[extract] readyneuro-11837h/seed43 100/294 subjects, 534s
+[extract] readyneuro-11837h/seed42 100/294 subjects, 534s
+[extract] readyneuro-11837h/seed43 110/294 subjects, 586s
+[extract] readyneuro-11837h/seed42 110/294 subjects, 586s
+[extract] readyneuro-11837h/seed43 120/294 subjects, 640s
+[extract] readyneuro-11837h/seed42 120/294 subjects, 640s
+[extract] readyneuro-11837h/seed43 130/294 subjects, 695s
+[extract] readyneuro-11837h/seed42 130/294 subjects, 695s
+[extract] readyneuro-11837h/seed43 140/294 subjects, 748s
+[extract] readyneuro-11837h/seed42 140/294 subjects, 748s
+[extract] readyneuro-11837h/seed43 150/294 subjects, 801s
+[extract] readyneuro-11837h/seed42 150/294 subjects, 801s
+[extract] readyneuro-11837h/seed43 160/294 subjects, 853s
+[extract] readyneuro-11837h/seed42 160/294 subjects, 853s
+[extract] readyneuro-11837h/seed43 170/294 subjects, 905s
+[extract] readyneuro-11837h/seed42 170/294 subjects, 906s
+[extract] readyneuro-11837h/seed43 180/294 subjects, 961s
+[extract] readyneuro-11837h/seed42 180/294 subjects, 961s
+[extract] readyneuro-11837h/seed43 190/294 subjects, 1012s
+[extract] readyneuro-11837h/seed42 190/294 subjects, 1013s
+[extract] readyneuro-11837h/seed43 200/294 subjects, 1064s
+[extract] readyneuro-11837h/seed42 200/294 subjects, 1064s
+[extract] readyneuro-11837h/seed43 210/294 subjects, 1118s
+[extract] readyneuro-11837h/seed42 210/294 subjects, 1118s
+[extract] readyneuro-11837h/seed43 220/294 subjects, 1168s
+[extract] readyneuro-11837h/seed42 220/294 subjects, 1168s
+[extract] readyneuro-11837h/seed43 230/294 subjects, 1222s
+[extract] readyneuro-11837h/seed42 230/294 subjects, 1222s
+[extract] readyneuro-11837h/seed43 240/294 subjects, 1279s
+[extract] readyneuro-11837h/seed42 240/294 subjects, 1279s
+[extract] readyneuro-11837h/seed43 250/294 subjects, 1331s
+[extract] readyneuro-11837h/seed42 250/294 subjects, 1331s
+[extract] readyneuro-11837h/seed43 260/294 subjects, 1383s
+[extract] readyneuro-11837h/seed42 260/294 subjects, 1383s
+[extract] readyneuro-11837h/seed43 270/294 subjects, 1435s
+[extract] readyneuro-11837h/seed42 270/294 subjects, 1435s
+[extract] readyneuro-11837h/seed43 280/294 subjects, 1490s
+[extract] readyneuro-11837h/seed42 280/294 subjects, 1490s
+[extract] readyneuro-11837h/seed43 290/294 subjects, 1541s
+[extract] readyneuro-11837h/seed42 290/294 subjects, 1541s
+[extract] readyneuro-11837h/seed43 294/294 subjects, 1563s
+[extract] readyneuro-11837h/seed42 294/294 subjects, 1563s
+{
+ "runtime_seconds": 1562.7676343917847,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-11837h/seed43 {'checkpoint': 'readyneuro-11837h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1566.0s
+{
+ "runtime_seconds": 1562.8365914821625,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-11837h/seed42 {'checkpoint': 'readyneuro-11837h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1566.1s
+[extract] part 1 R ckpt:readyneuro-11837h/seed43 end 2026-12-13T13:05:32+09:00 rc=0
+[extract] part 1 A ckpt:readyneuro-11837h/seed43 start 2026-12-13T13:05:32+09:00
+[extract] part 0 R ckpt:readyneuro-11837h/seed42 end 2026-12-13T13:05:32+09:00 rc=0
+[extract] part 0 A ckpt:readyneuro-11837h/seed42 start 2026-12-13T13:05:32+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-11837h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed42/config.yaml",
+ "weights_sha256": "b28d65e2e1ccc1952e759afcd0d5a088950f30bf24050ff68eb7bc36664f774e",
+ "weights_sha256_expected": "b28d65e2e1ccc1952e759afcd0d5a088950f30bf24050ff68eb7bc36664f774e",
+ "weights_lfs_oid_in_pinned_tree": "b28d65e2e1ccc1952e759afcd0d5a088950f30bf24050ff68eb7bc36664f774e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-11837h/seed42 10/294 subjects, 75s
+{
+ "checkpoint": "readyneuro-11837h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed43/config.yaml",
+ "weights_sha256": "1b0645295866811e8034accd6395c3184cc3b90ed5ef3852c53332f431817053",
+ "weights_sha256_expected": "1b0645295866811e8034accd6395c3184cc3b90ed5ef3852c53332f431817053",
+ "weights_lfs_oid_in_pinned_tree": "1b0645295866811e8034accd6395c3184cc3b90ed5ef3852c53332f431817053",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-11837h/seed43 10/294 subjects, 75s
+[extract] readyneuro-11837h/seed43 20/294 subjects, 148s
+[extract] readyneuro-11837h/seed42 20/294 subjects, 148s
+[extract] readyneuro-11837h/seed43 30/294 subjects, 220s
+[extract] readyneuro-11837h/seed42 30/294 subjects, 220s
+[extract] readyneuro-11837h/seed42 40/294 subjects, 293s
+[extract] readyneuro-11837h/seed43 40/294 subjects, 293s
+[extract] readyneuro-11837h/seed43 50/294 subjects, 365s
+[extract] readyneuro-11837h/seed42 50/294 subjects, 365s
+[extract] readyneuro-11837h/seed43 60/294 subjects, 437s
+[extract] readyneuro-11837h/seed42 60/294 subjects, 437s
+[extract] readyneuro-11837h/seed43 70/294 subjects, 510s
+[extract] readyneuro-11837h/seed42 70/294 subjects, 509s
+[extract] readyneuro-11837h/seed43 80/294 subjects, 581s
+[extract] readyneuro-11837h/seed42 80/294 subjects, 581s
+[extract] readyneuro-11837h/seed42 90/294 subjects, 654s
+[extract] readyneuro-11837h/seed43 90/294 subjects, 654s
+[extract] readyneuro-11837h/seed43 100/294 subjects, 725s
+[extract] readyneuro-11837h/seed42 100/294 subjects, 725s
+[extract] readyneuro-11837h/seed42 110/294 subjects, 797s
+[extract] readyneuro-11837h/seed43 110/294 subjects, 798s
+[extract] readyneuro-11837h/seed42 120/294 subjects, 869s
+[extract] readyneuro-11837h/seed43 120/294 subjects, 869s
+[extract] readyneuro-11837h/seed43 130/294 subjects, 942s
+[extract] readyneuro-11837h/seed42 130/294 subjects, 942s
+[extract] readyneuro-11837h/seed42 140/294 subjects, 1015s
+[extract] readyneuro-11837h/seed43 140/294 subjects, 1015s
+[extract] readyneuro-11837h/seed42 150/294 subjects, 1087s
+[extract] readyneuro-11837h/seed43 150/294 subjects, 1087s
+[extract] readyneuro-11837h/seed42 160/294 subjects, 1159s
+[extract] readyneuro-11837h/seed43 160/294 subjects, 1159s
+[extract] readyneuro-11837h/seed42 170/294 subjects, 1232s
+[extract] readyneuro-11837h/seed43 170/294 subjects, 1232s
+[extract] readyneuro-11837h/seed42 180/294 subjects, 1304s
+[extract] readyneuro-11837h/seed43 180/294 subjects, 1304s
+[extract] readyneuro-11837h/seed43 190/294 subjects, 1377s
+[extract] readyneuro-11837h/seed42 190/294 subjects, 1377s
+[extract] readyneuro-11837h/seed43 200/294 subjects, 1449s
+[extract] readyneuro-11837h/seed42 200/294 subjects, 1449s
+[extract] readyneuro-11837h/seed43 210/294 subjects, 1522s
+[extract] readyneuro-11837h/seed42 210/294 subjects, 1522s
+[extract] readyneuro-11837h/seed43 220/294 subjects, 1595s
+[extract] readyneuro-11837h/seed42 220/294 subjects, 1595s
+[extract] readyneuro-11837h/seed42 230/294 subjects, 1667s
+[extract] readyneuro-11837h/seed43 230/294 subjects, 1667s
+[extract] readyneuro-11837h/seed43 240/294 subjects, 1739s
+[extract] readyneuro-11837h/seed42 240/294 subjects, 1739s
+[extract] readyneuro-11837h/seed43 250/294 subjects, 1812s
+[extract] readyneuro-11837h/seed42 250/294 subjects, 1812s
+[extract] readyneuro-11837h/seed43 260/294 subjects, 1886s
+[extract] readyneuro-11837h/seed42 260/294 subjects, 1886s
+[extract] readyneuro-11837h/seed43 270/294 subjects, 1960s
+[extract] readyneuro-11837h/seed42 270/294 subjects, 1960s
+[extract] readyneuro-11837h/seed42 280/294 subjects, 2033s
+[extract] readyneuro-11837h/seed43 280/294 subjects, 2033s
+[extract] readyneuro-11837h/seed43 290/294 subjects, 2105s
+[extract] readyneuro-11837h/seed42 290/294 subjects, 2105s
+[extract] readyneuro-11837h/seed43 294/294 subjects, 2134s
+[extract] readyneuro-11837h/seed42 294/294 subjects, 2134s
+{
+ "runtime_seconds": 2134.3024876117706,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-11837h/seed43 {'checkpoint': 'readyneuro-11837h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2137.5s
+{
+ "runtime_seconds": 2134.302474498749,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-11837h/seed42 {'checkpoint': 'readyneuro-11837h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2137.5s
+[extract] part 1 A ckpt:readyneuro-11837h/seed43 end 2026-12-13T13:41:12+09:00 rc=0
+[extract] part 1 R ckpt:readyneuro-22373h/seed43 start 2026-12-13T13:41:12+09:00
+[extract] part 0 A ckpt:readyneuro-11837h/seed42 end 2026-12-13T13:41:12+09:00 rc=0
+[extract] part 0 R ckpt:readyneuro-22373h/seed42 start 2026-12-13T13:41:12+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-22373h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed43/config.yaml",
+ "weights_sha256": "38e6244b31f361b8fb51d7cae1702b24495ec5da851c253c612d07d2f85abb65",
+ "weights_sha256_expected": "38e6244b31f361b8fb51d7cae1702b24495ec5da851c253c612d07d2f85abb65",
+ "weights_lfs_oid_in_pinned_tree": "38e6244b31f361b8fb51d7cae1702b24495ec5da851c253c612d07d2f85abb65",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed43 10/294 subjects, 58s
+{
+ "checkpoint": "readyneuro-22373h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/config.yaml",
+ "weights_sha256": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "weights_sha256_expected": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "weights_lfs_oid_in_pinned_tree": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed42 10/294 subjects, 57s
+[extract] readyneuro-22373h/seed43 20/294 subjects, 111s
+[extract] readyneuro-22373h/seed42 20/294 subjects, 111s
+[extract] readyneuro-22373h/seed43 30/294 subjects, 164s
+[extract] readyneuro-22373h/seed42 30/294 subjects, 163s
+[extract] readyneuro-22373h/seed43 40/294 subjects, 218s
+[extract] readyneuro-22373h/seed42 40/294 subjects, 218s
+[extract] readyneuro-22373h/seed43 50/294 subjects, 270s
+[extract] readyneuro-22373h/seed42 50/294 subjects, 270s
+[extract] readyneuro-22373h/seed43 60/294 subjects, 322s
+[extract] readyneuro-22373h/seed42 60/294 subjects, 322s
+[extract] readyneuro-22373h/seed42 70/294 subjects, 374s
+[extract] readyneuro-22373h/seed43 70/294 subjects, 374s
+[extract] readyneuro-22373h/seed43 80/294 subjects, 432s
+[extract] readyneuro-22373h/seed42 80/294 subjects, 432s
+[extract] readyneuro-22373h/seed43 90/294 subjects, 487s
+[extract] readyneuro-22373h/seed42 90/294 subjects, 487s
+[extract] readyneuro-22373h/seed42 100/294 subjects, 538s
+[extract] readyneuro-22373h/seed43 100/294 subjects, 538s
+[extract] readyneuro-22373h/seed43 110/294 subjects, 590s
+[extract] readyneuro-22373h/seed42 110/294 subjects, 590s
+[extract] readyneuro-22373h/seed42 120/294 subjects, 644s
+[extract] readyneuro-22373h/seed43 120/294 subjects, 644s
+[extract] readyneuro-22373h/seed42 130/294 subjects, 700s
+[extract] readyneuro-22373h/seed43 130/294 subjects, 700s
+[extract] readyneuro-22373h/seed43 140/294 subjects, 752s
+[extract] readyneuro-22373h/seed42 140/294 subjects, 752s
+[extract] readyneuro-22373h/seed43 150/294 subjects, 806s
+[extract] readyneuro-22373h/seed42 150/294 subjects, 806s
+[extract] readyneuro-22373h/seed42 160/294 subjects, 858s
+[extract] readyneuro-22373h/seed43 160/294 subjects, 858s
+[extract] readyneuro-22373h/seed43 170/294 subjects, 911s
+[extract] readyneuro-22373h/seed42 170/294 subjects, 911s
+[extract] readyneuro-22373h/seed42 180/294 subjects, 967s
+[extract] readyneuro-22373h/seed43 180/294 subjects, 967s
+[extract] readyneuro-22373h/seed42 190/294 subjects, 1018s
+[extract] readyneuro-22373h/seed43 190/294 subjects, 1018s
+[extract] readyneuro-22373h/seed42 200/294 subjects, 1069s
+[extract] readyneuro-22373h/seed43 200/294 subjects, 1070s
+[extract] readyneuro-22373h/seed43 210/294 subjects, 1124s
+[extract] readyneuro-22373h/seed42 210/294 subjects, 1124s
+[extract] readyneuro-22373h/seed43 220/294 subjects, 1174s
+[extract] readyneuro-22373h/seed42 220/294 subjects, 1174s
+[extract] readyneuro-22373h/seed42 230/294 subjects, 1228s
+[extract] readyneuro-22373h/seed43 230/294 subjects, 1228s
+[extract] readyneuro-22373h/seed42 240/294 subjects, 1285s
+[extract] readyneuro-22373h/seed43 240/294 subjects, 1285s
+[extract] readyneuro-22373h/seed43 250/294 subjects, 1337s
+[extract] readyneuro-22373h/seed42 250/294 subjects, 1337s
+[extract] readyneuro-22373h/seed42 260/294 subjects, 1389s
+[extract] readyneuro-22373h/seed43 260/294 subjects, 1389s
+[extract] readyneuro-22373h/seed43 270/294 subjects, 1441s
+[extract] readyneuro-22373h/seed42 270/294 subjects, 1441s
+[extract] readyneuro-22373h/seed42 280/294 subjects, 1495s
+[extract] readyneuro-22373h/seed43 280/294 subjects, 1495s
+[extract] readyneuro-22373h/seed42 290/294 subjects, 1547s
+[extract] readyneuro-22373h/seed43 290/294 subjects, 1547s
+[extract] readyneuro-22373h/seed43 294/294 subjects, 1568s
+[extract] readyneuro-22373h/seed42 294/294 subjects, 1568s
+{
+ "runtime_seconds": 1567.9917252063751,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-22373h/seed42 {'checkpoint': 'readyneuro-22373h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1571.2s
+{
+ "runtime_seconds": 1568.0189979076385,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-22373h/seed43 {'checkpoint': 'readyneuro-22373h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1571.3s
+[extract] part 1 R ckpt:readyneuro-22373h/seed43 end 2026-12-13T14:07:25+09:00 rc=0
+[extract] part 1 A ckpt:readyneuro-22373h/seed43 start 2026-12-13T14:07:25+09:00
+[extract] part 0 R ckpt:readyneuro-22373h/seed42 end 2026-12-13T14:07:25+09:00 rc=0
+[extract] part 0 A ckpt:readyneuro-22373h/seed42 start 2026-12-13T14:07:25+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-22373h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed43/config.yaml",
+ "weights_sha256": "38e6244b31f361b8fb51d7cae1702b24495ec5da851c253c612d07d2f85abb65",
+ "weights_sha256_expected": "38e6244b31f361b8fb51d7cae1702b24495ec5da851c253c612d07d2f85abb65",
+ "weights_lfs_oid_in_pinned_tree": "38e6244b31f361b8fb51d7cae1702b24495ec5da851c253c612d07d2f85abb65",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed43 10/294 subjects, 75s
+{
+ "checkpoint": "readyneuro-22373h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/config.yaml",
+ "weights_sha256": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "weights_sha256_expected": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "weights_lfs_oid_in_pinned_tree": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed42 10/294 subjects, 75s
+[extract] readyneuro-22373h/seed43 20/294 subjects, 148s
+[extract] readyneuro-22373h/seed42 20/294 subjects, 148s
+[extract] readyneuro-22373h/seed43 30/294 subjects, 220s
+[extract] readyneuro-22373h/seed42 30/294 subjects, 220s
+[extract] readyneuro-22373h/seed43 40/294 subjects, 293s
+[extract] readyneuro-22373h/seed42 40/294 subjects, 293s
+[extract] readyneuro-22373h/seed43 50/294 subjects, 365s
+[extract] readyneuro-22373h/seed42 50/294 subjects, 365s
+[extract] readyneuro-22373h/seed43 60/294 subjects, 437s
+[extract] readyneuro-22373h/seed42 60/294 subjects, 437s
+[extract] readyneuro-22373h/seed43 70/294 subjects, 509s
+[extract] readyneuro-22373h/seed42 70/294 subjects, 509s
+[extract] readyneuro-22373h/seed43 80/294 subjects, 580s
+[extract] readyneuro-22373h/seed42 80/294 subjects, 580s
+[extract] readyneuro-22373h/seed43 90/294 subjects, 653s
+[extract] readyneuro-22373h/seed42 90/294 subjects, 653s
+[extract] readyneuro-22373h/seed43 100/294 subjects, 724s
+[extract] readyneuro-22373h/seed42 100/294 subjects, 724s
+[extract] readyneuro-22373h/seed43 110/294 subjects, 796s
+[extract] readyneuro-22373h/seed42 110/294 subjects, 796s
+[extract] readyneuro-22373h/seed43 120/294 subjects, 868s
+[extract] readyneuro-22373h/seed42 120/294 subjects, 868s
+[extract] readyneuro-22373h/seed43 130/294 subjects, 940s
+[extract] readyneuro-22373h/seed42 130/294 subjects, 940s
+[extract] readyneuro-22373h/seed43 140/294 subjects, 1012s
+[extract] readyneuro-22373h/seed42 140/294 subjects, 1012s
+[extract] readyneuro-22373h/seed42 150/294 subjects, 1085s
+[extract] readyneuro-22373h/seed43 150/294 subjects, 1085s
+[extract] readyneuro-22373h/seed42 160/294 subjects, 1157s
+[extract] readyneuro-22373h/seed43 160/294 subjects, 1157s
+[extract] readyneuro-22373h/seed42 170/294 subjects, 1230s
+[extract] readyneuro-22373h/seed43 170/294 subjects, 1230s
+[extract] readyneuro-22373h/seed42 180/294 subjects, 1302s
+[extract] readyneuro-22373h/seed43 180/294 subjects, 1302s
+[extract] readyneuro-22373h/seed43 190/294 subjects, 1375s
+[extract] readyneuro-22373h/seed42 190/294 subjects, 1375s
+[extract] readyneuro-22373h/seed42 200/294 subjects, 1447s
+[extract] readyneuro-22373h/seed43 200/294 subjects, 1447s
+[extract] readyneuro-22373h/seed43 210/294 subjects, 1519s
+[extract] readyneuro-22373h/seed42 210/294 subjects, 1519s
+[extract] readyneuro-22373h/seed43 220/294 subjects, 1593s
+[extract] readyneuro-22373h/seed42 220/294 subjects, 1593s
+[extract] readyneuro-22373h/seed43 230/294 subjects, 1665s
+[extract] readyneuro-22373h/seed42 230/294 subjects, 1665s
+[extract] readyneuro-22373h/seed43 240/294 subjects, 1737s
+[extract] readyneuro-22373h/seed42 240/294 subjects, 1737s
+[extract] readyneuro-22373h/seed43 250/294 subjects, 1809s
+[extract] readyneuro-22373h/seed42 250/294 subjects, 1809s
+[extract] readyneuro-22373h/seed43 260/294 subjects, 1882s
+[extract] readyneuro-22373h/seed42 260/294 subjects, 1883s
+[extract] readyneuro-22373h/seed43 270/294 subjects, 1956s
+[extract] readyneuro-22373h/seed42 270/294 subjects, 1956s
+[extract] readyneuro-22373h/seed43 280/294 subjects, 2028s
+[extract] readyneuro-22373h/seed42 280/294 subjects, 2028s
+[extract] readyneuro-22373h/seed43 290/294 subjects, 2100s
+[extract] readyneuro-22373h/seed42 290/294 subjects, 2100s
+[extract] readyneuro-22373h/seed42 294/294 subjects, 2129s
+[extract] readyneuro-22373h/seed43 294/294 subjects, 2129s
+{
+ "runtime_seconds": 2128.988963365555,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-22373h/seed43 {'checkpoint': 'readyneuro-22373h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2132.2s
+{
+ "runtime_seconds": 2128.967435836792,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-22373h/seed42 {'checkpoint': 'readyneuro-22373h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2132.2s
+[extract] part 0 A ckpt:readyneuro-22373h/seed42 end 2026-12-13T14:43:00+09:00 rc=0
+[extract] part 0 R ckpt:readyneuro-22373h/seed44 start 2026-12-13T14:43:00+09:00
+[extract] part 1 A ckpt:readyneuro-22373h/seed43 end 2026-12-13T14:43:00+09:00 rc=0
+[extract] part 1 R random:101 start 2026-12-13T14:43:00+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 58s
+{
+ "checkpoint": "readyneuro-22373h/seed44",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed44/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed44/config.yaml",
+ "weights_sha256": "5a3fc45dc41dc55a824b59103caed7700cb4cb442700aac557a8b0a6618753f4",
+ "weights_sha256_expected": "5a3fc45dc41dc55a824b59103caed7700cb4cb442700aac557a8b0a6618753f4",
+ "weights_lfs_oid_in_pinned_tree": "5a3fc45dc41dc55a824b59103caed7700cb4cb442700aac557a8b0a6618753f4",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed44 10/294 subjects, 57s
+[extract] readyneuro-22373h/seed44 20/294 subjects, 110s
+[extract] readyneuro-747h/seed42 20/294 subjects, 111s
+[extract] readyneuro-22373h/seed44 30/294 subjects, 163s
+[extract] readyneuro-747h/seed42 30/294 subjects, 164s
+[extract] readyneuro-747h/seed42 40/294 subjects, 218s
+[extract] readyneuro-22373h/seed44 40/294 subjects, 217s
+[extract] readyneuro-747h/seed42 50/294 subjects, 269s
+[extract] readyneuro-22373h/seed44 50/294 subjects, 269s
+[extract] readyneuro-747h/seed42 60/294 subjects, 321s
+[extract] readyneuro-22373h/seed44 60/294 subjects, 321s
+[extract] readyneuro-747h/seed42 70/294 subjects, 373s
+[extract] readyneuro-22373h/seed44 70/294 subjects, 373s
+[extract] readyneuro-22373h/seed44 80/294 subjects, 431s
+[extract] readyneuro-747h/seed42 80/294 subjects, 431s
+[extract] readyneuro-22373h/seed44 90/294 subjects, 485s
+[extract] readyneuro-747h/seed42 90/294 subjects, 485s
+[extract] readyneuro-747h/seed42 100/294 subjects, 536s
+[extract] readyneuro-22373h/seed44 100/294 subjects, 535s
+[extract] readyneuro-22373h/seed44 110/294 subjects, 587s
+[extract] readyneuro-747h/seed42 110/294 subjects, 588s
+[extract] readyneuro-22373h/seed44 120/294 subjects, 641s
+[extract] readyneuro-747h/seed42 120/294 subjects, 642s
+[extract] readyneuro-22373h/seed44 130/294 subjects, 697s
+[extract] readyneuro-747h/seed42 130/294 subjects, 697s
+[extract] readyneuro-747h/seed42 140/294 subjects, 749s
+[extract] readyneuro-22373h/seed44 140/294 subjects, 749s
+[extract] readyneuro-22373h/seed44 150/294 subjects, 802s
+[extract] readyneuro-747h/seed42 150/294 subjects, 802s
+[extract] readyneuro-747h/seed42 160/294 subjects, 855s
+[extract] readyneuro-22373h/seed44 160/294 subjects, 855s
+[extract] readyneuro-22373h/seed44 170/294 subjects, 908s
+[extract] readyneuro-747h/seed42 170/294 subjects, 908s
+[extract] readyneuro-747h/seed42 180/294 subjects, 964s
+[extract] readyneuro-22373h/seed44 180/294 subjects, 964s
+[extract] readyneuro-22373h/seed44 190/294 subjects, 1015s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1016s
+[extract] readyneuro-22373h/seed44 200/294 subjects, 1067s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1067s
+[extract] readyneuro-22373h/seed44 210/294 subjects, 1122s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1122s
+[extract] readyneuro-22373h/seed44 220/294 subjects, 1171s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1172s
+[extract] readyneuro-22373h/seed44 230/294 subjects, 1226s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1226s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1284s
+[extract] readyneuro-22373h/seed44 240/294 subjects, 1283s
+[extract] readyneuro-22373h/seed44 250/294 subjects, 1335s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1336s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1388s
+[extract] readyneuro-22373h/seed44 260/294 subjects, 1387s
+[extract] readyneuro-22373h/seed44 270/294 subjects, 1440s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1440s
+[extract] readyneuro-22373h/seed44 280/294 subjects, 1494s
+[extract] readyneuro-747h/seed42 280/294 subjects, 1495s
+[extract] readyneuro-747h/seed42 290/294 subjects, 1546s
+[extract] readyneuro-22373h/seed44 290/294 subjects, 1546s
+[extract] readyneuro-22373h/seed44 294/294 subjects, 1567s
+[extract] readyneuro-747h/seed42 294/294 subjects, 1567s
+{
+ "runtime_seconds": 1567.0889024734497,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:readyneuro-22373h/seed44 {'checkpoint': 'readyneuro-22373h/seed44', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1570.8s
+{
+ "runtime_seconds": 1567.4878206253052,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R random:101 {'seed': 101, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '35ab8bfcfd68fe082a26ad93b338ab420ffe9a4b2c861b83d5607691fefc8038', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 1570.7s
+[extract] part 0 R ckpt:readyneuro-22373h/seed44 end 2026-12-13T15:09:13+09:00 rc=0
+[extract] part 0 A ckpt:readyneuro-22373h/seed44 start 2026-12-13T15:09:13+09:00
+[extract] part 1 R random:101 end 2026-12-13T15:09:13+09:00 rc=0
+[extract] part 1 A random:101 start 2026-12-13T15:09:13+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 74s
+{
+ "checkpoint": "readyneuro-22373h/seed44",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed44/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed44/config.yaml",
+ "weights_sha256": "5a3fc45dc41dc55a824b59103caed7700cb4cb442700aac557a8b0a6618753f4",
+ "weights_sha256_expected": "5a3fc45dc41dc55a824b59103caed7700cb4cb442700aac557a8b0a6618753f4",
+ "weights_lfs_oid_in_pinned_tree": "5a3fc45dc41dc55a824b59103caed7700cb4cb442700aac557a8b0a6618753f4",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed44 10/294 subjects, 74s
+[extract] readyneuro-747h/seed42 20/294 subjects, 148s
+[extract] readyneuro-22373h/seed44 20/294 subjects, 148s
+[extract] readyneuro-22373h/seed44 30/294 subjects, 220s
+[extract] readyneuro-747h/seed42 30/294 subjects, 220s
+[extract] readyneuro-747h/seed42 40/294 subjects, 293s
+[extract] readyneuro-22373h/seed44 40/294 subjects, 293s
+[extract] readyneuro-747h/seed42 50/294 subjects, 365s
+[extract] readyneuro-22373h/seed44 50/294 subjects, 365s
+[extract] readyneuro-747h/seed42 60/294 subjects, 438s
+[extract] readyneuro-22373h/seed44 60/294 subjects, 438s
+[extract] readyneuro-747h/seed42 70/294 subjects, 510s
+[extract] readyneuro-22373h/seed44 70/294 subjects, 510s
+[extract] readyneuro-747h/seed42 80/294 subjects, 581s
+[extract] readyneuro-22373h/seed44 80/294 subjects, 581s
+[extract] readyneuro-22373h/seed44 90/294 subjects, 654s
+[extract] readyneuro-747h/seed42 90/294 subjects, 654s
+[extract] readyneuro-22373h/seed44 100/294 subjects, 725s
+[extract] readyneuro-747h/seed42 100/294 subjects, 725s
+[extract] readyneuro-747h/seed42 110/294 subjects, 798s
+[extract] readyneuro-22373h/seed44 110/294 subjects, 798s
+[extract] readyneuro-22373h/seed44 120/294 subjects, 870s
+[extract] readyneuro-747h/seed42 120/294 subjects, 870s
+[extract] readyneuro-747h/seed42 130/294 subjects, 942s
+[extract] readyneuro-22373h/seed44 130/294 subjects, 942s
+[extract] readyneuro-22373h/seed44 140/294 subjects, 1015s
+[extract] readyneuro-747h/seed42 140/294 subjects, 1015s
+[extract] readyneuro-22373h/seed44 150/294 subjects, 1087s
+[extract] readyneuro-747h/seed42 150/294 subjects, 1087s
+[extract] readyneuro-747h/seed42 160/294 subjects, 1160s
+[extract] readyneuro-22373h/seed44 160/294 subjects, 1160s
+[extract] readyneuro-747h/seed42 170/294 subjects, 1233s
+[extract] readyneuro-22373h/seed44 170/294 subjects, 1233s
+[extract] readyneuro-747h/seed42 180/294 subjects, 1306s
+[extract] readyneuro-22373h/seed44 180/294 subjects, 1306s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1379s
+[extract] readyneuro-22373h/seed44 190/294 subjects, 1379s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1451s
+[extract] readyneuro-22373h/seed44 200/294 subjects, 1451s
+[extract] readyneuro-22373h/seed44 210/294 subjects, 1523s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1523s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1597s
+[extract] readyneuro-22373h/seed44 220/294 subjects, 1597s
+[extract] readyneuro-22373h/seed44 230/294 subjects, 1669s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1669s
+[extract] readyneuro-22373h/seed44 240/294 subjects, 1741s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1741s
+[extract] readyneuro-22373h/seed44 250/294 subjects, 1813s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1813s
+[extract] readyneuro-22373h/seed44 260/294 subjects, 1886s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1886s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1959s
+[extract] readyneuro-22373h/seed44 270/294 subjects, 1959s
+[extract] readyneuro-747h/seed42 280/294 subjects, 2032s
+[extract] readyneuro-22373h/seed44 280/294 subjects, 2032s
+[extract] readyneuro-747h/seed42 290/294 subjects, 2104s
+[extract] readyneuro-22373h/seed44 290/294 subjects, 2104s
+[extract] readyneuro-747h/seed42 294/294 subjects, 2133s
+[extract] readyneuro-22373h/seed44 294/294 subjects, 2133s
+{
+ "runtime_seconds": 2133.2876420021057,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:readyneuro-22373h/seed44 {'checkpoint': 'readyneuro-22373h/seed44', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2136.5s
+{
+ "runtime_seconds": 2133.2696096897125,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A random:101 {'seed': 101, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '35ab8bfcfd68fe082a26ad93b338ab420ffe9a4b2c861b83d5607691fefc8038', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 2136.5s
+[extract] part 1 A random:101 end 2026-12-13T15:44:52+09:00 rc=0
+[extract] part 1 R random:303 start 2026-12-13T15:44:52+09:00
+[extract] part 0 A ckpt:readyneuro-22373h/seed44 end 2026-12-13T15:44:52+09:00 rc=0
+[extract] part 0 R random:202 start 2026-12-13T15:44:52+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 59s
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 59s
+[extract] readyneuro-747h/seed42 20/294 subjects, 111s
+[extract] readyneuro-747h/seed42 20/294 subjects, 112s
+[extract] readyneuro-747h/seed42 30/294 subjects, 164s
+[extract] readyneuro-747h/seed42 30/294 subjects, 165s
+[extract] readyneuro-747h/seed42 40/294 subjects, 219s
+[extract] readyneuro-747h/seed42 40/294 subjects, 219s
+[extract] readyneuro-747h/seed42 50/294 subjects, 270s
+[extract] readyneuro-747h/seed42 50/294 subjects, 270s
+[extract] readyneuro-747h/seed42 60/294 subjects, 323s
+[extract] readyneuro-747h/seed42 60/294 subjects, 323s
+[extract] readyneuro-747h/seed42 70/294 subjects, 375s
+[extract] readyneuro-747h/seed42 70/294 subjects, 375s
+[extract] readyneuro-747h/seed42 80/294 subjects, 432s
+[extract] readyneuro-747h/seed42 80/294 subjects, 432s
+[extract] readyneuro-747h/seed42 90/294 subjects, 487s
+[extract] readyneuro-747h/seed42 90/294 subjects, 487s
+[extract] readyneuro-747h/seed42 100/294 subjects, 538s
+[extract] readyneuro-747h/seed42 100/294 subjects, 538s
+[extract] readyneuro-747h/seed42 110/294 subjects, 590s
+[extract] readyneuro-747h/seed42 110/294 subjects, 590s
+[extract] readyneuro-747h/seed42 120/294 subjects, 644s
+[extract] readyneuro-747h/seed42 120/294 subjects, 644s
+[extract] readyneuro-747h/seed42 130/294 subjects, 699s
+[extract] readyneuro-747h/seed42 130/294 subjects, 699s
+[extract] readyneuro-747h/seed42 140/294 subjects, 751s
+[extract] readyneuro-747h/seed42 140/294 subjects, 751s
+[extract] readyneuro-747h/seed42 150/294 subjects, 805s
+[extract] readyneuro-747h/seed42 150/294 subjects, 805s
+[extract] readyneuro-747h/seed42 160/294 subjects, 857s
+[extract] readyneuro-747h/seed42 160/294 subjects, 857s
+[extract] readyneuro-747h/seed42 170/294 subjects, 910s
+[extract] readyneuro-747h/seed42 170/294 subjects, 910s
+[extract] readyneuro-747h/seed42 180/294 subjects, 966s
+[extract] readyneuro-747h/seed42 180/294 subjects, 966s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1018s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1018s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1070s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1070s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1124s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1124s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1175s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1175s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1229s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1229s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1285s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1285s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1337s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1337s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1389s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1389s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1442s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1442s
+[extract] readyneuro-747h/seed42 280/294 subjects, 1496s
+[extract] readyneuro-747h/seed42 280/294 subjects, 1496s
+[extract] readyneuro-747h/seed42 290/294 subjects, 1548s
+[extract] readyneuro-747h/seed42 290/294 subjects, 1548s
+[extract] readyneuro-747h/seed42 294/294 subjects, 1569s
+[extract] readyneuro-747h/seed42 294/294 subjects, 1569s
+{
+ "runtime_seconds": 1569.391039609909,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R random:202 {'seed': 202, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '654240538fe28ca56b23cc9d57254777fb0ec268c9b1daf098a55206505b9e8a', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 1572.6s
+{
+ "runtime_seconds": 1569.3904266357422,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R random:303 {'seed': 303, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '57b6ca9e0aa55bf984fb405c50cf3620d030c88604e3ba465566bb69c7442fff', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 1572.6s
+[extract] part 1 R random:303 end 2026-12-13T16:11:07+09:00 rc=0
+[extract] part 1 A random:303 start 2026-12-13T16:11:07+09:00
+[extract] part 0 R random:202 end 2026-12-13T16:11:07+09:00 rc=0
+[extract] part 0 A random:202 start 2026-12-13T16:11:07+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 76s
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 76s
+[extract] readyneuro-747h/seed42 20/294 subjects, 148s
+[extract] readyneuro-747h/seed42 20/294 subjects, 148s
+[extract] readyneuro-747h/seed42 30/294 subjects, 221s
+[extract] readyneuro-747h/seed42 30/294 subjects, 221s
+[extract] readyneuro-747h/seed42 40/294 subjects, 293s
+[extract] readyneuro-747h/seed42 40/294 subjects, 293s
+[extract] readyneuro-747h/seed42 50/294 subjects, 367s
+[extract] readyneuro-747h/seed42 50/294 subjects, 367s
+[extract] readyneuro-747h/seed42 60/294 subjects, 438s
+[extract] readyneuro-747h/seed42 60/294 subjects, 438s
+[extract] readyneuro-747h/seed42 70/294 subjects, 510s
+[extract] readyneuro-747h/seed42 70/294 subjects, 510s
+[extract] readyneuro-747h/seed42 80/294 subjects, 582s
+[extract] readyneuro-747h/seed42 80/294 subjects, 582s
+[extract] readyneuro-747h/seed42 90/294 subjects, 654s
+[extract] readyneuro-747h/seed42 90/294 subjects, 654s
+[extract] readyneuro-747h/seed42 100/294 subjects, 726s
+[extract] readyneuro-747h/seed42 100/294 subjects, 726s
+[extract] readyneuro-747h/seed42 110/294 subjects, 798s
+[extract] readyneuro-747h/seed42 110/294 subjects, 798s
+[extract] readyneuro-747h/seed42 120/294 subjects, 870s
+[extract] readyneuro-747h/seed42 120/294 subjects, 870s
+[extract] readyneuro-747h/seed42 130/294 subjects, 943s
+[extract] readyneuro-747h/seed42 130/294 subjects, 943s
+[extract] readyneuro-747h/seed42 140/294 subjects, 1015s
+[extract] readyneuro-747h/seed42 140/294 subjects, 1015s
+[extract] readyneuro-747h/seed42 150/294 subjects, 1088s
+[extract] readyneuro-747h/seed42 150/294 subjects, 1088s
+[extract] readyneuro-747h/seed42 160/294 subjects, 1159s
+[extract] readyneuro-747h/seed42 160/294 subjects, 1159s
+[extract] readyneuro-747h/seed42 170/294 subjects, 1232s
+[extract] readyneuro-747h/seed42 170/294 subjects, 1232s
+[extract] readyneuro-747h/seed42 180/294 subjects, 1304s
+[extract] readyneuro-747h/seed42 180/294 subjects, 1304s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1377s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1377s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1449s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1449s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1521s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1521s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1595s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1595s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1666s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1666s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1738s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1738s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1811s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1811s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1885s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1885s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1958s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1958s
+[extract] readyneuro-747h/seed42 280/294 subjects, 2030s
+[extract] readyneuro-747h/seed42 280/294 subjects, 2030s
+[extract] readyneuro-747h/seed42 290/294 subjects, 2103s
+[extract] readyneuro-747h/seed42 290/294 subjects, 2103s
+[extract] readyneuro-747h/seed42 294/294 subjects, 2131s
+[extract] readyneuro-747h/seed42 294/294 subjects, 2131s
+{
+ "runtime_seconds": 2131.219099521637,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A random:303 {'seed': 303, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '57b6ca9e0aa55bf984fb405c50cf3620d030c88604e3ba465566bb69c7442fff', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 2134.5s
+{
+ "runtime_seconds": 2131.259519100189,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A random:202 {'seed': 202, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '654240538fe28ca56b23cc9d57254777fb0ec268c9b1daf098a55206505b9e8a', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 2134.5s
+[extract] part 1 A random:303 end 2026-12-13T16:46:44+09:00 rc=0
+[extract] part 1 R random:505 start 2026-12-13T16:46:44+09:00
+[extract] part 0 A random:202 end 2026-12-13T16:46:44+09:00 rc=0
+[extract] part 0 R random:404 start 2026-12-13T16:46:44+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 59s
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 59s
+[extract] readyneuro-747h/seed42 20/294 subjects, 112s
+[extract] readyneuro-747h/seed42 20/294 subjects, 112s
+[extract] readyneuro-747h/seed42 30/294 subjects, 165s
+[extract] readyneuro-747h/seed42 30/294 subjects, 165s
+[extract] readyneuro-747h/seed42 40/294 subjects, 219s
+[extract] readyneuro-747h/seed42 40/294 subjects, 219s
+[extract] readyneuro-747h/seed42 50/294 subjects, 271s
+[extract] readyneuro-747h/seed42 50/294 subjects, 271s
+[extract] readyneuro-747h/seed42 60/294 subjects, 323s
+[extract] readyneuro-747h/seed42 60/294 subjects, 323s
+[extract] readyneuro-747h/seed42 70/294 subjects, 375s
+[extract] readyneuro-747h/seed42 70/294 subjects, 375s
+[extract] readyneuro-747h/seed42 80/294 subjects, 433s
+[extract] readyneuro-747h/seed42 80/294 subjects, 433s
+[extract] readyneuro-747h/seed42 90/294 subjects, 487s
+[extract] readyneuro-747h/seed42 90/294 subjects, 487s
+[extract] readyneuro-747h/seed42 100/294 subjects, 538s
+[extract] readyneuro-747h/seed42 100/294 subjects, 538s
+[extract] readyneuro-747h/seed42 110/294 subjects, 590s
+[extract] readyneuro-747h/seed42 110/294 subjects, 590s
+[extract] readyneuro-747h/seed42 120/294 subjects, 644s
+[extract] readyneuro-747h/seed42 120/294 subjects, 644s
+[extract] readyneuro-747h/seed42 130/294 subjects, 699s
+[extract] readyneuro-747h/seed42 130/294 subjects, 699s
+[extract] readyneuro-747h/seed42 140/294 subjects, 751s
+[extract] readyneuro-747h/seed42 140/294 subjects, 751s
+[extract] readyneuro-747h/seed42 150/294 subjects, 804s
+[extract] readyneuro-747h/seed42 150/294 subjects, 804s
+[extract] readyneuro-747h/seed42 160/294 subjects, 857s
+[extract] readyneuro-747h/seed42 160/294 subjects, 857s
+[extract] readyneuro-747h/seed42 170/294 subjects, 910s
+[extract] readyneuro-747h/seed42 170/294 subjects, 910s
+[extract] readyneuro-747h/seed42 180/294 subjects, 966s
+[extract] readyneuro-747h/seed42 180/294 subjects, 966s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1018s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1018s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1069s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1069s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1124s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1124s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1174s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1174s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1229s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1229s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1285s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1285s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1337s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1337s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1389s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1389s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1442s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1442s
+[extract] readyneuro-747h/seed42 280/294 subjects, 1496s
+[extract] readyneuro-747h/seed42 280/294 subjects, 1496s
+[extract] readyneuro-747h/seed42 290/294 subjects, 1548s
+[extract] readyneuro-747h/seed42 290/294 subjects, 1548s
+[extract] readyneuro-747h/seed42 294/294 subjects, 1569s
+[extract] readyneuro-747h/seed42 294/294 subjects, 1569s
+{
+ "runtime_seconds": 1568.9078271389008,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R random:505 {'seed': 505, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '3fdc14b9326ac15606a5a9f786109da9b1ccbe457ae6535f1a890352a5a5c6e5', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 1572.2s
+{
+ "runtime_seconds": 1568.8986270427704,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R random:404 {'seed': 404, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': 'b695d872cfe6c6c1b84d0835d1e7c1f8fbb28af94d7ed7dbfec8355c7a8e12ea', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 1572.1s
+[extract] part 0 R random:404 end 2026-12-13T17:12:58+09:00 rc=0
+[extract] part 0 A random:404 start 2026-12-13T17:12:58+09:00
+[extract] part 1 R random:505 end 2026-12-13T17:12:58+09:00 rc=0
+[extract] part 1 A random:505 start 2026-12-13T17:12:58+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 76s
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/294 subjects, 76s
+[extract] readyneuro-747h/seed42 20/294 subjects, 149s
+[extract] readyneuro-747h/seed42 20/294 subjects, 149s
+[extract] readyneuro-747h/seed42 30/294 subjects, 221s
+[extract] readyneuro-747h/seed42 30/294 subjects, 221s
+[extract] readyneuro-747h/seed42 40/294 subjects, 293s
+[extract] readyneuro-747h/seed42 40/294 subjects, 293s
+[extract] readyneuro-747h/seed42 50/294 subjects, 366s
+[extract] readyneuro-747h/seed42 50/294 subjects, 366s
+[extract] readyneuro-747h/seed42 60/294 subjects, 438s
+[extract] readyneuro-747h/seed42 60/294 subjects, 438s
+[extract] readyneuro-747h/seed42 70/294 subjects, 510s
+[extract] readyneuro-747h/seed42 70/294 subjects, 510s
+[extract] readyneuro-747h/seed42 80/294 subjects, 581s
+[extract] readyneuro-747h/seed42 80/294 subjects, 581s
+[extract] readyneuro-747h/seed42 90/294 subjects, 654s
+[extract] readyneuro-747h/seed42 90/294 subjects, 654s
+[extract] readyneuro-747h/seed42 100/294 subjects, 726s
+[extract] readyneuro-747h/seed42 100/294 subjects, 726s
+[extract] readyneuro-747h/seed42 110/294 subjects, 798s
+[extract] readyneuro-747h/seed42 110/294 subjects, 798s
+[extract] readyneuro-747h/seed42 120/294 subjects, 870s
+[extract] readyneuro-747h/seed42 120/294 subjects, 870s
+[extract] readyneuro-747h/seed42 130/294 subjects, 943s
+[extract] readyneuro-747h/seed42 130/294 subjects, 943s
+[extract] readyneuro-747h/seed42 140/294 subjects, 1015s
+[extract] readyneuro-747h/seed42 140/294 subjects, 1015s
+[extract] readyneuro-747h/seed42 150/294 subjects, 1088s
+[extract] readyneuro-747h/seed42 150/294 subjects, 1088s
+[extract] readyneuro-747h/seed42 160/294 subjects, 1159s
+[extract] readyneuro-747h/seed42 160/294 subjects, 1159s
+[extract] readyneuro-747h/seed42 170/294 subjects, 1232s
+[extract] readyneuro-747h/seed42 170/294 subjects, 1232s
+[extract] readyneuro-747h/seed42 180/294 subjects, 1304s
+[extract] readyneuro-747h/seed42 180/294 subjects, 1304s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1377s
+[extract] readyneuro-747h/seed42 190/294 subjects, 1377s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1450s
+[extract] readyneuro-747h/seed42 200/294 subjects, 1450s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1522s
+[extract] readyneuro-747h/seed42 210/294 subjects, 1522s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1595s
+[extract] readyneuro-747h/seed42 220/294 subjects, 1595s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1667s
+[extract] readyneuro-747h/seed42 230/294 subjects, 1667s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1739s
+[extract] readyneuro-747h/seed42 240/294 subjects, 1739s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1812s
+[extract] readyneuro-747h/seed42 250/294 subjects, 1812s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1885s
+[extract] readyneuro-747h/seed42 260/294 subjects, 1885s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1958s
+[extract] readyneuro-747h/seed42 270/294 subjects, 1958s
+[extract] readyneuro-747h/seed42 280/294 subjects, 2031s
+[extract] readyneuro-747h/seed42 280/294 subjects, 2031s
+[extract] readyneuro-747h/seed42 290/294 subjects, 2102s
+[extract] readyneuro-747h/seed42 290/294 subjects, 2102s
+[extract] readyneuro-747h/seed42 294/294 subjects, 2131s
+[extract] readyneuro-747h/seed42 294/294 subjects, 2131s
+{
+ "runtime_seconds": 2130.978319168091,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A random:404 {'seed': 404, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': 'b695d872cfe6c6c1b84d0835d1e7c1f8fbb28af94d7ed7dbfec8355c7a8e12ea', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 2134.2s
+{
+ "runtime_seconds": 2130.9588243961334,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A random:505 {'seed': 505, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '3fdc14b9326ac15606a5a9f786109da9b1ccbe457ae6535f1a890352a5a5c6e5', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 2134.2s
+[extract] part 1 A random:505 end 2026-12-13T17:48:35+09:00 rc=0
+[extract] part 1 R ckpt:hcpya-native/seed43 start 2026-12-13T17:48:35+09:00
+[extract] part 0 A random:404 end 2026-12-13T17:48:35+09:00 rc=0
+[extract] part 0 R ckpt:hcpya-native/seed42 start 2026-12-13T17:48:35+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-native/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed43/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed43/config.yaml",
+ "weights_sha256": "1c3962718e8b40f26e1de00cc68a16616f0a8a6de7ee3e82f70765c0334e8cfc",
+ "weights_sha256_expected": "1c3962718e8b40f26e1de00cc68a16616f0a8a6de7ee3e82f70765c0334e8cfc",
+ "weights_lfs_oid_in_pinned_tree": "1c3962718e8b40f26e1de00cc68a16616f0a8a6de7ee3e82f70765c0334e8cfc",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed43 10/294 subjects, 57s
+{
+ "checkpoint": "hcpya-native/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/config.yaml",
+ "weights_sha256": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "weights_sha256_expected": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "weights_lfs_oid_in_pinned_tree": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed42 10/294 subjects, 57s
+[extract] hcpya-native/seed42 20/294 subjects, 110s
+[extract] hcpya-native/seed43 20/294 subjects, 110s
+[extract] hcpya-native/seed42 30/294 subjects, 163s
+[extract] hcpya-native/seed43 30/294 subjects, 162s
+[extract] hcpya-native/seed42 40/294 subjects, 217s
+[extract] hcpya-native/seed43 40/294 subjects, 216s
+[extract] hcpya-native/seed43 50/294 subjects, 267s
+[extract] hcpya-native/seed42 50/294 subjects, 268s
+[extract] hcpya-native/seed42 60/294 subjects, 320s
+[extract] hcpya-native/seed43 60/294 subjects, 319s
+[extract] hcpya-native/seed43 70/294 subjects, 371s
+[extract] hcpya-native/seed42 70/294 subjects, 372s
+[extract] hcpya-native/seed42 80/294 subjects, 430s
+[extract] hcpya-native/seed43 80/294 subjects, 429s
+[extract] hcpya-native/seed42 90/294 subjects, 484s
+[extract] hcpya-native/seed43 90/294 subjects, 483s
+[extract] hcpya-native/seed43 100/294 subjects, 534s
+[extract] hcpya-native/seed42 100/294 subjects, 535s
+[extract] hcpya-native/seed42 110/294 subjects, 587s
+[extract] hcpya-native/seed43 110/294 subjects, 586s
+[extract] hcpya-native/seed42 120/294 subjects, 641s
+[extract] hcpya-native/seed43 120/294 subjects, 640s
+[extract] hcpya-native/seed42 130/294 subjects, 696s
+[extract] hcpya-native/seed43 130/294 subjects, 695s
+[extract] hcpya-native/seed42 140/294 subjects, 748s
+[extract] hcpya-native/seed43 140/294 subjects, 747s
+[extract] hcpya-native/seed42 150/294 subjects, 801s
+[extract] hcpya-native/seed43 150/294 subjects, 800s
+[extract] hcpya-native/seed43 160/294 subjects, 852s
+[extract] hcpya-native/seed42 160/294 subjects, 853s
+[extract] hcpya-native/seed43 170/294 subjects, 905s
+[extract] hcpya-native/seed42 170/294 subjects, 906s
+[extract] hcpya-native/seed42 180/294 subjects, 962s
+[extract] hcpya-native/seed43 180/294 subjects, 961s
+[extract] hcpya-native/seed43 190/294 subjects, 1013s
+[extract] hcpya-native/seed42 190/294 subjects, 1014s
+[extract] hcpya-native/seed42 200/294 subjects, 1065s
+[extract] hcpya-native/seed43 200/294 subjects, 1065s
+[extract] hcpya-native/seed43 210/294 subjects, 1119s
+[extract] hcpya-native/seed42 210/294 subjects, 1120s
+[extract] hcpya-native/seed42 220/294 subjects, 1170s
+[extract] hcpya-native/seed43 220/294 subjects, 1169s
+[extract] hcpya-native/seed42 230/294 subjects, 1225s
+[extract] hcpya-native/seed43 230/294 subjects, 1224s
+[extract] hcpya-native/seed42 240/294 subjects, 1282s
+[extract] hcpya-native/seed43 240/294 subjects, 1281s
+[extract] hcpya-native/seed42 250/294 subjects, 1334s
+[extract] hcpya-native/seed43 250/294 subjects, 1333s
+[extract] hcpya-native/seed42 260/294 subjects, 1385s
+[extract] hcpya-native/seed43 260/294 subjects, 1385s
+[extract] hcpya-native/seed42 270/294 subjects, 1438s
+[extract] hcpya-native/seed43 270/294 subjects, 1437s
+[extract] hcpya-native/seed43 280/294 subjects, 1491s
+[extract] hcpya-native/seed42 280/294 subjects, 1492s
+[extract] hcpya-native/seed43 290/294 subjects, 1543s
+[extract] hcpya-native/seed42 290/294 subjects, 1544s
+[extract] hcpya-native/seed42 294/294 subjects, 1565s
+[extract] hcpya-native/seed43 294/294 subjects, 1564s
+{
+ "runtime_seconds": 1564.8678600788116,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:hcpya-native/seed42 {'checkpoint': 'hcpya-native/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1568.1s
+{
+ "runtime_seconds": 1564.2058408260345,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:hcpya-native/seed43 {'checkpoint': 'hcpya-native/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1568.1s
+[extract] part 1 R ckpt:hcpya-native/seed43 end 2026-12-13T18:14:45+09:00 rc=0
+[extract] part 1 A ckpt:hcpya-native/seed43 start 2026-12-13T18:14:45+09:00
+[extract] part 0 R ckpt:hcpya-native/seed42 end 2026-12-13T18:14:45+09:00 rc=0
+[extract] part 0 A ckpt:hcpya-native/seed42 start 2026-12-13T18:14:45+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-native/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed43/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed43/config.yaml",
+ "weights_sha256": "1c3962718e8b40f26e1de00cc68a16616f0a8a6de7ee3e82f70765c0334e8cfc",
+ "weights_sha256_expected": "1c3962718e8b40f26e1de00cc68a16616f0a8a6de7ee3e82f70765c0334e8cfc",
+ "weights_lfs_oid_in_pinned_tree": "1c3962718e8b40f26e1de00cc68a16616f0a8a6de7ee3e82f70765c0334e8cfc",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed43 10/294 subjects, 75s
+{
+ "checkpoint": "hcpya-native/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/config.yaml",
+ "weights_sha256": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "weights_sha256_expected": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "weights_lfs_oid_in_pinned_tree": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed42 10/294 subjects, 75s
+[extract] hcpya-native/seed43 20/294 subjects, 148s
+[extract] hcpya-native/seed42 20/294 subjects, 148s
+[extract] hcpya-native/seed43 30/294 subjects, 220s
+[extract] hcpya-native/seed42 30/294 subjects, 220s
+[extract] hcpya-native/seed42 40/294 subjects, 292s
+[extract] hcpya-native/seed43 40/294 subjects, 292s
+[extract] hcpya-native/seed43 50/294 subjects, 365s
+[extract] hcpya-native/seed42 50/294 subjects, 365s
+[extract] hcpya-native/seed43 60/294 subjects, 437s
+[extract] hcpya-native/seed42 60/294 subjects, 437s
+[extract] hcpya-native/seed43 70/294 subjects, 509s
+[extract] hcpya-native/seed42 70/294 subjects, 509s
+[extract] hcpya-native/seed43 80/294 subjects, 580s
+[extract] hcpya-native/seed42 80/294 subjects, 580s
+[extract] hcpya-native/seed43 90/294 subjects, 652s
+[extract] hcpya-native/seed42 90/294 subjects, 652s
+[extract] hcpya-native/seed43 100/294 subjects, 723s
+[extract] hcpya-native/seed42 100/294 subjects, 723s
+[extract] hcpya-native/seed43 110/294 subjects, 796s
+[extract] hcpya-native/seed42 110/294 subjects, 796s
+[extract] hcpya-native/seed43 120/294 subjects, 868s
+[extract] hcpya-native/seed42 120/294 subjects, 869s
+[extract] hcpya-native/seed43 130/294 subjects, 942s
+[extract] hcpya-native/seed42 130/294 subjects, 942s
+[extract] hcpya-native/seed43 140/294 subjects, 1015s
+[extract] hcpya-native/seed42 140/294 subjects, 1015s
+[extract] hcpya-native/seed43 150/294 subjects, 1088s
+[extract] hcpya-native/seed42 150/294 subjects, 1088s
+[extract] hcpya-native/seed43 160/294 subjects, 1160s
+[extract] hcpya-native/seed42 160/294 subjects, 1160s
+[extract] hcpya-native/seed43 170/294 subjects, 1233s
+[extract] hcpya-native/seed42 170/294 subjects, 1233s
+[extract] hcpya-native/seed42 180/294 subjects, 1305s
+[extract] hcpya-native/seed43 180/294 subjects, 1305s
+[extract] hcpya-native/seed42 190/294 subjects, 1378s
+[extract] hcpya-native/seed43 190/294 subjects, 1378s
+[extract] hcpya-native/seed43 200/294 subjects, 1451s
+[extract] hcpya-native/seed42 200/294 subjects, 1451s
+[extract] hcpya-native/seed43 210/294 subjects, 1523s
+[extract] hcpya-native/seed42 210/294 subjects, 1523s
+[extract] hcpya-native/seed43 220/294 subjects, 1597s
+[extract] hcpya-native/seed42 220/294 subjects, 1597s
+[extract] hcpya-native/seed43 230/294 subjects, 1669s
+[extract] hcpya-native/seed42 230/294 subjects, 1669s
+[extract] hcpya-native/seed43 240/294 subjects, 1741s
+[extract] hcpya-native/seed42 240/294 subjects, 1741s
+[extract] hcpya-native/seed42 250/294 subjects, 1814s
+[extract] hcpya-native/seed43 250/294 subjects, 1814s
+[extract] hcpya-native/seed43 260/294 subjects, 1887s
+[extract] hcpya-native/seed42 260/294 subjects, 1888s
+[extract] hcpya-native/seed43 270/294 subjects, 1961s
+[extract] hcpya-native/seed42 270/294 subjects, 1961s
+[extract] hcpya-native/seed43 280/294 subjects, 2033s
+[extract] hcpya-native/seed42 280/294 subjects, 2033s
+[extract] hcpya-native/seed42 290/294 subjects, 2105s
+[extract] hcpya-native/seed43 290/294 subjects, 2105s
+[extract] hcpya-native/seed43 294/294 subjects, 2134s
+[extract] hcpya-native/seed42 294/294 subjects, 2134s
+{
+ "runtime_seconds": 2134.036880970001,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:hcpya-native/seed42 {'checkpoint': 'hcpya-native/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2137.3s
+{
+ "runtime_seconds": 2134.0350501537323,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:hcpya-native/seed43 {'checkpoint': 'hcpya-native/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2137.3s
+[extract] part 1 A ckpt:hcpya-native/seed43 end 2026-12-13T18:50:25+09:00 rc=0
+[extract] part 1 R ckpt:hcpya-mni/seed42 start 2026-12-13T18:50:25+09:00
+[extract] part 0 A ckpt:hcpya-native/seed42 end 2026-12-13T18:50:25+09:00 rc=0
+[extract] part 0 R ckpt:hcpya-native/seed44 start 2026-12-13T18:50:25+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-native/seed44",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed44/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed44/config.yaml",
+ "weights_sha256": "799bd55ed0a6820bd164f5e83f6d37dd4cb0f98259cc897b9333cf44398f647d",
+ "weights_sha256_expected": "799bd55ed0a6820bd164f5e83f6d37dd4cb0f98259cc897b9333cf44398f647d",
+ "weights_lfs_oid_in_pinned_tree": "799bd55ed0a6820bd164f5e83f6d37dd4cb0f98259cc897b9333cf44398f647d",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed44 10/294 subjects, 57s
+{
+ "checkpoint": "hcpya-mni/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/config.yaml",
+ "weights_sha256": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "weights_sha256_expected": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "weights_lfs_oid_in_pinned_tree": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed42 10/294 subjects, 58s
+[extract] hcpya-native/seed44 20/294 subjects, 110s
+[extract] hcpya-mni/seed42 20/294 subjects, 111s
+[extract] hcpya-native/seed44 30/294 subjects, 163s
+[extract] hcpya-mni/seed42 30/294 subjects, 164s
+[extract] hcpya-mni/seed42 40/294 subjects, 219s
+[extract] hcpya-native/seed44 40/294 subjects, 218s
+[extract] hcpya-mni/seed42 50/294 subjects, 270s
+[extract] hcpya-native/seed44 50/294 subjects, 269s
+[extract] hcpya-mni/seed42 60/294 subjects, 322s
+[extract] hcpya-native/seed44 60/294 subjects, 321s
+[extract] hcpya-mni/seed42 70/294 subjects, 373s
+[extract] hcpya-native/seed44 70/294 subjects, 373s
+[extract] hcpya-mni/seed42 80/294 subjects, 431s
+[extract] hcpya-native/seed44 80/294 subjects, 430s
+[extract] hcpya-mni/seed42 90/294 subjects, 485s
+[extract] hcpya-native/seed44 90/294 subjects, 484s
+[extract] hcpya-native/seed44 100/294 subjects, 535s
+[extract] hcpya-mni/seed42 100/294 subjects, 536s
+[extract] hcpya-mni/seed42 110/294 subjects, 588s
+[extract] hcpya-native/seed44 110/294 subjects, 587s
+[extract] hcpya-mni/seed42 120/294 subjects, 642s
+[extract] hcpya-native/seed44 120/294 subjects, 641s
+[extract] hcpya-mni/seed42 130/294 subjects, 697s
+[extract] hcpya-native/seed44 130/294 subjects, 696s
+[extract] hcpya-mni/seed42 140/294 subjects, 750s
+[extract] hcpya-native/seed44 140/294 subjects, 749s
+[extract] hcpya-native/seed44 150/294 subjects, 802s
+[extract] hcpya-mni/seed42 150/294 subjects, 803s
+[extract] hcpya-native/seed44 160/294 subjects, 855s
+[extract] hcpya-mni/seed42 160/294 subjects, 856s
+[extract] hcpya-native/seed44 170/294 subjects, 908s
+[extract] hcpya-mni/seed42 170/294 subjects, 909s
+[extract] hcpya-native/seed44 180/294 subjects, 964s
+[extract] hcpya-mni/seed42 180/294 subjects, 965s
+[extract] hcpya-mni/seed42 190/294 subjects, 1017s
+[extract] hcpya-native/seed44 190/294 subjects, 1016s
+[extract] hcpya-native/seed44 200/294 subjects, 1067s
+[extract] hcpya-mni/seed42 200/294 subjects, 1068s
+[extract] hcpya-mni/seed42 210/294 subjects, 1123s
+[extract] hcpya-native/seed44 210/294 subjects, 1122s
+[extract] hcpya-mni/seed42 220/294 subjects, 1173s
+[extract] hcpya-native/seed44 220/294 subjects, 1172s
+[extract] hcpya-native/seed44 230/294 subjects, 1227s
+[extract] hcpya-mni/seed42 230/294 subjects, 1228s
+[extract] hcpya-mni/seed42 240/294 subjects, 1284s
+[extract] hcpya-native/seed44 240/294 subjects, 1283s
+[extract] hcpya-mni/seed42 250/294 subjects, 1336s
+[extract] hcpya-native/seed44 250/294 subjects, 1335s
+[extract] hcpya-native/seed44 260/294 subjects, 1387s
+[extract] hcpya-mni/seed42 260/294 subjects, 1388s
+[extract] hcpya-mni/seed42 270/294 subjects, 1440s
+[extract] hcpya-native/seed44 270/294 subjects, 1439s
+[extract] hcpya-mni/seed42 280/294 subjects, 1494s
+[extract] hcpya-native/seed44 280/294 subjects, 1493s
+[extract] hcpya-mni/seed42 290/294 subjects, 1546s
+[extract] hcpya-native/seed44 290/294 subjects, 1545s
+[extract] hcpya-mni/seed42 294/294 subjects, 1567s
+[extract] hcpya-native/seed44 294/294 subjects, 1566s
+{
+ "runtime_seconds": 1567.055503129959,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:hcpya-mni/seed42 {'checkpoint': 'hcpya-mni/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1570.3s
+{
+ "runtime_seconds": 1566.205778837204,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:hcpya-native/seed44 {'checkpoint': 'hcpya-native/seed44', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1570.3s
+[extract] part 1 R ckpt:hcpya-mni/seed42 end 2026-12-13T19:16:38+09:00 rc=0
+[extract] part 1 A ckpt:hcpya-mni/seed42 start 2026-12-13T19:16:38+09:00
+[extract] part 0 R ckpt:hcpya-native/seed44 end 2026-12-13T19:16:38+09:00 rc=0
+[extract] part 0 A ckpt:hcpya-native/seed44 start 2026-12-13T19:16:38+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-native/seed44",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed44/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed44/config.yaml",
+ "weights_sha256": "799bd55ed0a6820bd164f5e83f6d37dd4cb0f98259cc897b9333cf44398f647d",
+ "weights_sha256_expected": "799bd55ed0a6820bd164f5e83f6d37dd4cb0f98259cc897b9333cf44398f647d",
+ "weights_lfs_oid_in_pinned_tree": "799bd55ed0a6820bd164f5e83f6d37dd4cb0f98259cc897b9333cf44398f647d",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed44 10/294 subjects, 75s
+{
+ "checkpoint": "hcpya-mni/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/config.yaml",
+ "weights_sha256": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "weights_sha256_expected": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "weights_lfs_oid_in_pinned_tree": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed42 10/294 subjects, 75s
+[extract] hcpya-mni/seed42 20/294 subjects, 147s
+[extract] hcpya-native/seed44 20/294 subjects, 148s
+[extract] hcpya-mni/seed42 30/294 subjects, 219s
+[extract] hcpya-native/seed44 30/294 subjects, 219s
+[extract] hcpya-mni/seed42 40/294 subjects, 292s
+[extract] hcpya-native/seed44 40/294 subjects, 292s
+[extract] hcpya-native/seed44 50/294 subjects, 364s
+[extract] hcpya-mni/seed42 50/294 subjects, 364s
+[extract] hcpya-mni/seed42 60/294 subjects, 436s
+[extract] hcpya-native/seed44 60/294 subjects, 436s
+[extract] hcpya-mni/seed42 70/294 subjects, 508s
+[extract] hcpya-native/seed44 70/294 subjects, 508s
+[extract] hcpya-mni/seed42 80/294 subjects, 579s
+[extract] hcpya-native/seed44 80/294 subjects, 579s
+[extract] hcpya-mni/seed42 90/294 subjects, 652s
+[extract] hcpya-native/seed44 90/294 subjects, 652s
+[extract] hcpya-mni/seed42 100/294 subjects, 723s
+[extract] hcpya-native/seed44 100/294 subjects, 723s
+[extract] hcpya-mni/seed42 110/294 subjects, 795s
+[extract] hcpya-native/seed44 110/294 subjects, 795s
+[extract] hcpya-mni/seed42 120/294 subjects, 867s
+[extract] hcpya-native/seed44 120/294 subjects, 867s
+[extract] hcpya-mni/seed42 130/294 subjects, 940s
+[extract] hcpya-native/seed44 130/294 subjects, 940s
+[extract] hcpya-mni/seed42 140/294 subjects, 1013s
+[extract] hcpya-native/seed44 140/294 subjects, 1013s
+[extract] hcpya-native/seed44 150/294 subjects, 1086s
+[extract] hcpya-mni/seed42 150/294 subjects, 1086s
+[extract] hcpya-mni/seed42 160/294 subjects, 1157s
+[extract] hcpya-native/seed44 160/294 subjects, 1157s
+[extract] hcpya-mni/seed42 170/294 subjects, 1230s
+[extract] hcpya-native/seed44 170/294 subjects, 1230s
+[extract] hcpya-mni/seed42 180/294 subjects, 1301s
+[extract] hcpya-native/seed44 180/294 subjects, 1301s
+[extract] hcpya-mni/seed42 190/294 subjects, 1374s
+[extract] hcpya-native/seed44 190/294 subjects, 1374s
+[extract] hcpya-mni/seed42 200/294 subjects, 1446s
+[extract] hcpya-native/seed44 200/294 subjects, 1446s
+[extract] hcpya-mni/seed42 210/294 subjects, 1518s
+[extract] hcpya-native/seed44 210/294 subjects, 1518s
+[extract] hcpya-mni/seed42 220/294 subjects, 1591s
+[extract] hcpya-native/seed44 220/294 subjects, 1591s
+[extract] hcpya-mni/seed42 230/294 subjects, 1663s
+[extract] hcpya-native/seed44 230/294 subjects, 1663s
+[extract] hcpya-mni/seed42 240/294 subjects, 1735s
+[extract] hcpya-native/seed44 240/294 subjects, 1735s
+[extract] hcpya-mni/seed42 250/294 subjects, 1808s
+[extract] hcpya-native/seed44 250/294 subjects, 1808s
+[extract] hcpya-mni/seed42 260/294 subjects, 1881s
+[extract] hcpya-native/seed44 260/294 subjects, 1881s
+[extract] hcpya-mni/seed42 270/294 subjects, 1953s
+[extract] hcpya-native/seed44 270/294 subjects, 1953s
+[extract] hcpya-mni/seed42 280/294 subjects, 2026s
+[extract] hcpya-native/seed44 280/294 subjects, 2026s
+[extract] hcpya-mni/seed42 290/294 subjects, 2098s
+[extract] hcpya-native/seed44 290/294 subjects, 2098s
+[extract] hcpya-mni/seed42 294/294 subjects, 2127s
+[extract] hcpya-native/seed44 294/294 subjects, 2127s
+{
+ "runtime_seconds": 2126.6842081546783,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:hcpya-mni/seed42 {'checkpoint': 'hcpya-mni/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2129.9s
+{
+ "runtime_seconds": 2126.733319759369,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:hcpya-native/seed44 {'checkpoint': 'hcpya-native/seed44', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2130.0s
+[extract] part 0 A ckpt:hcpya-native/seed44 end 2026-12-13T19:52:10+09:00 rc=0
+[extract] part 0 R ckpt:hcpya-mni/seed43 start 2026-12-13T19:52:10+09:00
+[extract] part 1 A ckpt:hcpya-mni/seed42 end 2026-12-13T19:52:10+09:00 rc=0
+[extract] part 1 R ckpt:hcpya-mni/seed44 start 2026-12-13T19:52:10+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-mni/seed44",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed44/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed44/config.yaml",
+ "weights_sha256": "10c1045d8bbb2c190437915cd63a0b3f99c12f536f72bee7286b9281fdd20a61",
+ "weights_sha256_expected": "10c1045d8bbb2c190437915cd63a0b3f99c12f536f72bee7286b9281fdd20a61",
+ "weights_lfs_oid_in_pinned_tree": "10c1045d8bbb2c190437915cd63a0b3f99c12f536f72bee7286b9281fdd20a61",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed44 10/294 subjects, 57s
+{
+ "checkpoint": "hcpya-mni/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed43/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed43/config.yaml",
+ "weights_sha256": "232d14f8bd34268dc0aa47ca335e6afe374b4879d33e36c004b24293526dfa77",
+ "weights_sha256_expected": "232d14f8bd34268dc0aa47ca335e6afe374b4879d33e36c004b24293526dfa77",
+ "weights_lfs_oid_in_pinned_tree": "232d14f8bd34268dc0aa47ca335e6afe374b4879d33e36c004b24293526dfa77",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed43 10/294 subjects, 57s
+[extract] hcpya-mni/seed43 20/294 subjects, 110s
+[extract] hcpya-mni/seed44 20/294 subjects, 111s
+[extract] hcpya-mni/seed43 30/294 subjects, 163s
+[extract] hcpya-mni/seed44 30/294 subjects, 163s
+[extract] hcpya-mni/seed44 40/294 subjects, 218s
+[extract] hcpya-mni/seed43 40/294 subjects, 218s
+[extract] hcpya-mni/seed44 50/294 subjects, 269s
+[extract] hcpya-mni/seed43 50/294 subjects, 269s
+[extract] hcpya-mni/seed43 60/294 subjects, 321s
+[extract] hcpya-mni/seed44 60/294 subjects, 321s
+[extract] hcpya-mni/seed44 70/294 subjects, 373s
+[extract] hcpya-mni/seed43 70/294 subjects, 373s
+[extract] hcpya-mni/seed44 80/294 subjects, 431s
+[extract] hcpya-mni/seed43 80/294 subjects, 430s
+[extract] hcpya-mni/seed43 90/294 subjects, 485s
+[extract] hcpya-mni/seed44 90/294 subjects, 485s
+[extract] hcpya-mni/seed44 100/294 subjects, 536s
+[extract] hcpya-mni/seed43 100/294 subjects, 536s
+[extract] hcpya-mni/seed43 110/294 subjects, 588s
+[extract] hcpya-mni/seed44 110/294 subjects, 588s
+[extract] hcpya-mni/seed44 120/294 subjects, 642s
+[extract] hcpya-mni/seed43 120/294 subjects, 641s
+[extract] hcpya-mni/seed44 130/294 subjects, 697s
+[extract] hcpya-mni/seed43 130/294 subjects, 696s
+[extract] hcpya-mni/seed43 140/294 subjects, 749s
+[extract] hcpya-mni/seed44 140/294 subjects, 749s
+[extract] hcpya-mni/seed44 150/294 subjects, 802s
+[extract] hcpya-mni/seed43 150/294 subjects, 802s
+[extract] hcpya-mni/seed43 160/294 subjects, 855s
+[extract] hcpya-mni/seed44 160/294 subjects, 856s
+[extract] hcpya-mni/seed43 170/294 subjects, 908s
+[extract] hcpya-mni/seed44 170/294 subjects, 909s
+[extract] hcpya-mni/seed43 180/294 subjects, 964s
+[extract] hcpya-mni/seed44 180/294 subjects, 964s
+[extract] hcpya-mni/seed44 190/294 subjects, 1016s
+[extract] hcpya-mni/seed43 190/294 subjects, 1015s
+[extract] hcpya-mni/seed43 200/294 subjects, 1067s
+[extract] hcpya-mni/seed44 200/294 subjects, 1067s
+[extract] hcpya-mni/seed44 210/294 subjects, 1122s
+[extract] hcpya-mni/seed43 210/294 subjects, 1121s
+[extract] hcpya-mni/seed44 220/294 subjects, 1172s
+[extract] hcpya-mni/seed43 220/294 subjects, 1171s
+[extract] hcpya-mni/seed43 230/294 subjects, 1226s
+[extract] hcpya-mni/seed44 230/294 subjects, 1227s
+[extract] hcpya-mni/seed44 240/294 subjects, 1284s
+[extract] hcpya-mni/seed43 240/294 subjects, 1283s
+[extract] hcpya-mni/seed43 250/294 subjects, 1335s
+[extract] hcpya-mni/seed44 250/294 subjects, 1336s
+[extract] hcpya-mni/seed44 260/294 subjects, 1387s
+[extract] hcpya-mni/seed43 260/294 subjects, 1387s
+[extract] hcpya-mni/seed43 270/294 subjects, 1439s
+[extract] hcpya-mni/seed44 270/294 subjects, 1440s
+[extract] hcpya-mni/seed44 280/294 subjects, 1495s
+[extract] hcpya-mni/seed43 280/294 subjects, 1494s
+[extract] hcpya-mni/seed44 290/294 subjects, 1546s
+[extract] hcpya-mni/seed43 290/294 subjects, 1546s
+[extract] hcpya-mni/seed44 294/294 subjects, 1567s
+[extract] hcpya-mni/seed43 294/294 subjects, 1567s
+{
+ "runtime_seconds": 1567.519325017929,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:hcpya-mni/seed44 {'checkpoint': 'hcpya-mni/seed44', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1570.8s
+{
+ "runtime_seconds": 1567.1060752868652,
+ "peak_vram_gib": 1.4637641906738281,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] R ckpt:hcpya-mni/seed43 {'checkpoint': 'hcpya-mni/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 1570.8s
+[extract] part 1 R ckpt:hcpya-mni/seed44 end 2026-12-13T20:18:23+09:00 rc=0
+[extract] part 1 A ckpt:hcpya-mni/seed44 start 2026-12-13T20:18:23+09:00
+[extract] part 0 R ckpt:hcpya-mni/seed43 end 2026-12-13T20:18:23+09:00 rc=0
+[extract] part 0 A ckpt:hcpya-mni/seed43 start 2026-12-13T20:18:23+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-mni/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed43/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed43/config.yaml",
+ "weights_sha256": "232d14f8bd34268dc0aa47ca335e6afe374b4879d33e36c004b24293526dfa77",
+ "weights_sha256_expected": "232d14f8bd34268dc0aa47ca335e6afe374b4879d33e36c004b24293526dfa77",
+ "weights_lfs_oid_in_pinned_tree": "232d14f8bd34268dc0aa47ca335e6afe374b4879d33e36c004b24293526dfa77",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed43 10/294 subjects, 75s
+{
+ "checkpoint": "hcpya-mni/seed44",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed44/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed44/config.yaml",
+ "weights_sha256": "10c1045d8bbb2c190437915cd63a0b3f99c12f536f72bee7286b9281fdd20a61",
+ "weights_sha256_expected": "10c1045d8bbb2c190437915cd63a0b3f99c12f536f72bee7286b9281fdd20a61",
+ "weights_lfs_oid_in_pinned_tree": "10c1045d8bbb2c190437915cd63a0b3f99c12f536f72bee7286b9281fdd20a61",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed44 10/294 subjects, 75s
+[extract] hcpya-mni/seed44 20/294 subjects, 147s
+[extract] hcpya-mni/seed43 20/294 subjects, 147s
+[extract] hcpya-mni/seed43 30/294 subjects, 219s
+[extract] hcpya-mni/seed44 30/294 subjects, 219s
+[extract] hcpya-mni/seed44 40/294 subjects, 292s
+[extract] hcpya-mni/seed43 40/294 subjects, 292s
+[extract] hcpya-mni/seed43 50/294 subjects, 364s
+[extract] hcpya-mni/seed44 50/294 subjects, 364s
+[extract] hcpya-mni/seed43 60/294 subjects, 437s
+[extract] hcpya-mni/seed44 60/294 subjects, 437s
+[extract] hcpya-mni/seed44 70/294 subjects, 509s
+[extract] hcpya-mni/seed43 70/294 subjects, 509s
+[extract] hcpya-mni/seed44 80/294 subjects, 581s
+[extract] hcpya-mni/seed43 80/294 subjects, 581s
+[extract] hcpya-mni/seed43 90/294 subjects, 654s
+[extract] hcpya-mni/seed44 90/294 subjects, 654s
+[extract] hcpya-mni/seed44 100/294 subjects, 726s
+[extract] hcpya-mni/seed43 100/294 subjects, 726s
+[extract] hcpya-mni/seed43 110/294 subjects, 798s
+[extract] hcpya-mni/seed44 110/294 subjects, 798s
+[extract] hcpya-mni/seed44 120/294 subjects, 870s
+[extract] hcpya-mni/seed43 120/294 subjects, 870s
+[extract] hcpya-mni/seed44 130/294 subjects, 943s
+[extract] hcpya-mni/seed43 130/294 subjects, 943s
+[extract] hcpya-mni/seed43 140/294 subjects, 1015s
+[extract] hcpya-mni/seed44 140/294 subjects, 1015s
+[extract] hcpya-mni/seed44 150/294 subjects, 1088s
+[extract] hcpya-mni/seed43 150/294 subjects, 1088s
+[extract] hcpya-mni/seed44 160/294 subjects, 1159s
+[extract] hcpya-mni/seed43 160/294 subjects, 1159s
+[extract] hcpya-mni/seed44 170/294 subjects, 1232s
+[extract] hcpya-mni/seed43 170/294 subjects, 1232s
+[extract] hcpya-mni/seed43 180/294 subjects, 1304s
+[extract] hcpya-mni/seed44 180/294 subjects, 1304s
+[extract] hcpya-mni/seed44 190/294 subjects, 1376s
+[extract] hcpya-mni/seed43 190/294 subjects, 1376s
+[extract] hcpya-mni/seed43 200/294 subjects, 1449s
+[extract] hcpya-mni/seed44 200/294 subjects, 1449s
+[extract] hcpya-mni/seed43 210/294 subjects, 1522s
+[extract] hcpya-mni/seed44 210/294 subjects, 1522s
+[extract] hcpya-mni/seed43 220/294 subjects, 1595s
+[extract] hcpya-mni/seed44 220/294 subjects, 1595s
+[extract] hcpya-mni/seed43 230/294 subjects, 1668s
+[extract] hcpya-mni/seed44 230/294 subjects, 1668s
+[extract] hcpya-mni/seed43 240/294 subjects, 1740s
+[extract] hcpya-mni/seed44 240/294 subjects, 1740s
+[extract] hcpya-mni/seed43 250/294 subjects, 1813s
+[extract] hcpya-mni/seed44 250/294 subjects, 1813s
+[extract] hcpya-mni/seed43 260/294 subjects, 1887s
+[extract] hcpya-mni/seed44 260/294 subjects, 1887s
+[extract] hcpya-mni/seed43 270/294 subjects, 1960s
+[extract] hcpya-mni/seed44 270/294 subjects, 1960s
+[extract] hcpya-mni/seed43 280/294 subjects, 2034s
+[extract] hcpya-mni/seed44 280/294 subjects, 2034s
+[extract] hcpya-mni/seed44 290/294 subjects, 2106s
+[extract] hcpya-mni/seed43 290/294 subjects, 2106s
+[extract] hcpya-mni/seed44 294/294 subjects, 2135s
+[extract] hcpya-mni/seed43 294/294 subjects, 2135s
+{
+ "runtime_seconds": 2135.510371208191,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:hcpya-mni/seed43 {'checkpoint': 'hcpya-mni/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2138.8s
+{
+ "runtime_seconds": 2135.511160135269,
+ "peak_vram_gib": 1.480720043182373,
+ "determinism": [
+  {
+   "shard": "ds007857__mindb100",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 294,
+ "n_forwards": 7644
+}
+[extract] A ckpt:hcpya-mni/seed44 {'checkpoint': 'hcpya-mni/seed44', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 2138.8s
+[extract] part 0 A ckpt:hcpya-mni/seed43 end 2026-12-13T20:54:04+09:00 rc=0
+[extract] part 1 A ckpt:hcpya-mni/seed44 end 2026-12-13T20:54:04+09:00 rc=0
+[extract] DONE {0: 0, 1: 0}

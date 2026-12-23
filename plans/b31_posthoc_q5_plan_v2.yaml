@@ -1,0 +1,57 @@
+plan_id: b31-posthoc-q5-v2
+status: post hoc
+created: "2026-12-01"
+source_instruction: CC_instruction_b31_posthoc_q1_run_q5_prep_v1.md (section C)
+kept_unchanged: [artifacts/b31_posthoc_q5_plan_v1.md, "artifacts/b31_posthoc_set2_plan_v1.yaml Q5 (tag b31-posthoc-set2-freeze-v1)"]
+freeze_tag: b31-posthoc-q5-freeze-v1
+new_subject_data_touched_before_freeze: false
+code: scripts/b31_posthoc_q5_v1.py
+tests: research_tests/test_b31_posthoc_q5.py
+run_plan: artifacts/b31_posthoc_q5_run_plan_v1.md
+unchanged_from_set2:
+  cohort: artifacts/b31_posthoc_q5_new_subjects_v1.csv (96 subjects, 14 studies; not changed after model output)
+  probe: "per checkpoint, C chosen within the 105 using the frozen outer folds as CV, refit on all 105; same probe family, preprocessing, C grid"
+  evaluation: new subjects only; no cross-validation
+  metrics: [balanced accuracy over studies with >=1 new subject, number correct]
+  permutation: Q4 statistic and permutation on new subjects only
+C1:
+  added_test:
+    d_i: "mean c_is over 5919, 11837, 22373 h - mean over 747, 1520, 2984 h (exact rational)"
+    test: exact two-sided binomial sign test, probability 0.5, d_i != 0 only
+  reading:
+    replicated_only_if_both:
+      - "permutation two-sided p <= 0.05 AND direction lower with larger scale"
+      - "sign test two-sided p <= 0.05 AND more negative than positive d_i"
+    label_replicated: ordered difference across public checkpoints replicated in independent holdout subjects
+    otherwise: not replicated
+    too_few: "fewer than 6 subjects with d_i != 0 -> not replicated (too few informative subjects), regardless of the permutation result"
+  reason: nested checkpoints make scale exchangeability doubtful; stricter criterion fixed before new data
+  wording: never "change with pretraining scale"
+details:
+  selection:
+    functions: ["b31_primary_v1.qc_subject (SHARDS -> new raw tree)", "b31_primary_v1_freeze.run_rule_v2", "b31_primary_v1_freeze.even_blocks"]
+    exclusion: "qc_subject invalid, no stored rest_plain run, or M < 18 for the chosen run; reason recorded; no model output used"
+    output: artifacts/b31_posthoc_q5/new_subjects_selection/
+    requires: saved raw verification report all OK
+  extraction:
+    path: "frozen pilot main() via frozen wrapper patch_pilot_module/registry/gpu_info/prepare_out_dir"
+    replaced: [frozen_plan, SHARDS, EMBED_ROOT, "qa_clips (new cohort only)"]
+    qa_clips_new: "first 3 studies (sorted) among included new subjects; smallest original rank; K18 clip_index 0"
+    output_root: /data1/test/readyneuro/embeddings/b31_q5_holdout_extension_v1
+    forbidden_roots: [/data1/test/readyneuro/embeddings/b31_primary_v1, /data1/test/readyneuro/embeddings/b31_posthoc_baseline_v1, /data1/test/readyneuro/embeddings/b31_reextract_qc_v1]
+    one_process_per_checkpoint: true
+  equivalence:
+    cpu: "pilot 105: selection CSVs == frozen (shared columns); qc_subject == frozen state; x sha256 of every forwarded block == frozen qc.json input_sha256; coord == frozen D2 input path"
+    gpu: "pilot 105, readyneuro-747h/seed42 via the new path -> /data1/test/readyneuro/embeddings/b31_q5_pilot_equiv_v1; every array of clips/*.npz and qa_tokens/*.npy bitwise == frozen"
+    pass: "NEW-SUBJECT PIPELINE EQUIVALENCE: PASS (bitwise)"
+    fail: "NEW-SUBJECT PIPELINE EQUIVALENCE: NOT BITWISE -> stop, no new-subject extraction (enforced in code)"
+  probe:
+    features: mean1024_K18 subject vectors (primary frozen subject_level; new = aggregate_subject over K18 clips in clip_index order)
+    c_selection: "5-fold CV over frozen outer folds within the 105, mean balanced accuracy, ties -> smallest C (b31_probe_lib.select_c)"
+    refit: b31_probe_lib.make_pipeline(C), random_state 0, all 105
+    balanced_accuracy: mean per-study recall over the studies present among included new subjects
+  permutation: {n: 100000, seed: 20261130, batch: 10000, null_mean_exact: "3.5 * n * 21", p: "(count(|L_perm - mean| >= |L_obs - mean| - 1e-9) + 1) / (n + 1)"}
+  verification_E1: "extraction_run.json; npz/qc == included subjects; blocks, run keys, patch counts, checkpoint sha256; no NaN/Inf; determinism bitwise; weights verified; sha256 manifest; log without Traceback/Error/FAILED and with DONE; decided from the saved report"
+limitations: [uneven subjects per study, low power (8 of 105 varied in Q4), 2-3 seeds per scale, study exposure increases with scale]
+outputs: [artifacts/b31_posthoc_q5_results_v1.md, artifacts/b31_posthoc_q5_results_v1.json]
+results_tag: b31-posthoc-q5-results-v1

@@ -1,0 +1,47 @@
+{
+ "status": "exploratory (pattern found in the same data); p is not confirmatory",
+ "scales_hours_in_order": [
+  747,
+  1520,
+  2984,
+  5919,
+  11837,
+  22373
+ ],
+ "weights": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "L_observed": 7648.5,
+ "null_mean_exact": 7717.5,
+ "null_mean_empirical": 7717.53979,
+ "null_sd_empirical": 17.152669959977075,
+ "direction": "lower with larger scale",
+ "p_two_sided_exploratory": 1.999980000199998e-05,
+ "n_permutations": 100000,
+ "seed": 20261130,
+ "batch": 10000,
+ "n_subjects_varying_across_scales": 8,
+ "rank_sums_R_s": {
+  "747": 377.5,
+  "1520": 375.5,
+  "2984": 366.0,
+  "5919": 365.0,
+  "11837": 364.0,
+  "22373": 357.0
+ },
+ "mean_c_by_scale": {
+  "747": 0.9428571428571428,
+  "1520": 0.9380952380952381,
+  "2984": 0.9142857142857143,
+  "5919": 0.9095238095238095,
+  "11837": 0.9095238095238095,
+  "22373": 0.9015873015873016
+ },
+ "follow_up": "SCALE-TREND FOLLOW-UP = ELIGIBLE",
+ "rule": "p > 0.10 -> NO-GO; p <= 0.10 -> ELIGIBLE (fixed 2026-11-30 before computation)"
+}

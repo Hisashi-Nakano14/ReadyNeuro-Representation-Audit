@@ -1,0 +1,14 @@
+{
+ "seed": 202,
+ "started": "2026-11-30T10:24:44.552150",
+ "prior_state": "absent",
+ "return_code": 0,
+ "architecture_config_from": "readyneuro-747h/seed42",
+ "weights_loaded": false,
+ "encoder_state_dict_sha256_at_init": "654240538fe28ca56b23cc9d57254777fb0ec268c9b1daf098a55206505b9e8a",
+ "load_weights_called_with": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "physical_gpu_index": 1,
+ "device_name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+ "gpu_mapping": "none (v2)",
+ "note": "extraction_run.json / qc.json fields 'checkpoint' and 'checkpoint_sha256' refer to the architecture source; NO weights were loaded (see this file)"
+}

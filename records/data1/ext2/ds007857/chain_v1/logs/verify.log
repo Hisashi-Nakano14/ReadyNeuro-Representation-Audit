@@ -1,0 +1,2 @@
+=== 2026-12-13T20:54:13+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_ds007857_chain_v1.py _stage verify --config /data1/test/readyneuro/ext2/ds007857/chain_v1/ds_chain_config.json
+[verify] 48 / 48 model outputs ok; all_ok=True

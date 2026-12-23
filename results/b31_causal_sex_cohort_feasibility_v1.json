@@ -1,0 +1,168 @@
+{
+ "decision": "SEX-BALANCED CAUSAL COHORT = NO-GO",
+ "tiers": [
+  {
+   "tier": "A+",
+   "per_sex_quota": 10,
+   "eligible_studies": 2,
+   "required_studies": 12,
+   "subjects_if_adopted": 40,
+   "eligible_study_ids": [
+    "ds004169",
+    "ds007522"
+   ],
+   "meets_rule": false
+  },
+  {
+   "tier": "A",
+   "per_sex_quota": 5,
+   "eligible_studies": 3,
+   "required_studies": 8,
+   "subjects_if_adopted": 30,
+   "eligible_study_ids": [
+    "ds004169",
+    "ds004856",
+    "ds007522"
+   ],
+   "meets_rule": false
+  },
+  {
+   "tier": "B",
+   "per_sex_quota": 4,
+   "eligible_studies": 4,
+   "required_studies": 10,
+   "subjects_if_adopted": 32,
+   "eligible_study_ids": [
+    "ds000201",
+    "ds004169",
+    "ds004856",
+    "ds007522"
+   ],
+   "meets_rule": false
+  }
+ ],
+ "candidates": 168,
+ "b31_subjects": 208,
+ "exclusions_by_reason": {
+  "sex not binary/unknown": 32,
+  "no plain-rest run listed": 7,
+  "known training-person overlap": 2
+ },
+ "candidates_per_study": {
+  "ds000030": {
+   "F": 3,
+   "M": 2,
+   "b31_total": 5
+  },
+  "ds000201": {
+   "F": 5,
+   "M": 4,
+   "b31_total": 9
+  },
+  "ds000221": {
+   "F": 2,
+   "M": 6,
+   "b31_total": 8
+  },
+  "ds002785": {
+   "F": 4,
+   "M": 3,
+   "b31_total": 8
+  },
+  "ds002790": {
+   "F": 3,
+   "M": 2,
+   "b31_total": 5
+  },
+  "ds002843": {
+   "F": 1,
+   "M": 5,
+   "b31_total": 6
+  },
+  "ds003346": {
+   "F": 2,
+   "M": 2,
+   "b31_total": 5
+  },
+  "ds003592": {
+   "F": 5,
+   "M": 1,
+   "b31_total": 6
+  },
+  "ds004169": {
+   "F": 19,
+   "M": 10,
+   "b31_total": 32
+  },
+  "ds004718": {
+   "F": 3,
+   "M": 2,
+   "b31_total": 5
+  },
+  "ds004856": {
+   "F": 11,
+   "M": 7,
+   "b31_total": 20
+  },
+  "ds004884": {
+   "F": 1,
+   "M": 4,
+   "b31_total": 7
+  },
+  "ds005237": {
+   "F": 6,
+   "M": 2,
+   "b31_total": 8
+  },
+  "ds005270": {
+   "F": 5,
+   "M": 1,
+   "b31_total": 6
+  },
+  "ds005613": {
+   "F": 3,
+   "M": 3,
+   "b31_total": 6
+  },
+  "ds005713": {
+   "F": 1,
+   "M": 1,
+   "b31_total": 5
+  },
+  "ds006148": {
+   "F": 0,
+   "M": 0,
+   "b31_total": 10
+  },
+  "ds006303": {
+   "F": 3,
+   "M": 3,
+   "b31_total": 6
+  },
+  "ds007286": {
+   "F": 0,
+   "M": 0,
+   "b31_total": 18
+  },
+  "ds007522": {
+   "F": 18,
+   "M": 10,
+   "b31_total": 28
+  },
+  "ds008162": {
+   "F": 4,
+   "M": 1,
+   "b31_total": 5
+  }
+ },
+ "known_overlap_excluded": [
+  [
+   "ds005713",
+   "sub-029fu"
+  ],
+  [
+   "ds005713",
+   "sub-080"
+  ]
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "ds001890": "README describes mice (triple-transgenic 3xTGAD); OpenNeuro species undeclared, so kept under the pre-registered builder species rule (I4)",
+ "ds009028": "README describes awake mice (SIAT awake-mouse MRI); species undeclared, kept under rule I4",
+ "ds004068": "spinal cord MRI; README of ds004386 states the same 48 participants (both unused studies)",
+ "ds004386": "spinal cord resting-state fMRI; README states the same 48 participants as ds004068 (unused, not a condition-6 exclusion)",
+ "ds008557": "references ds007544 (Naturalistic Social Mind); possible participant overlap between two candidate studies (not stated)",
+ "ds007544": "ds008557 references this dataset (NSM); possible participant overlap between two candidate studies (not stated)"
+}

@@ -1,0 +1,283 @@
+{
+ "created": "2026-12-08T12:55:27+0900",
+ "seconds": 50.5,
+ "all_ok": true,
+ "kernels": {
+  "unchanged": {
+   "path": "/data1/test/readyneuro/sources/ReadyNeuro/preprocess/openneuro.py",
+   "sha256": "fe16ba0f33ea93cf6ebff29fd80896f74ce2dd45426da812852eb77e2b87cacc"
+  },
+  "changed": {
+   "path": "/data1/test/readyneuro/sources/ReadyNeuro_ext2_v1/preprocess/openneuro.py",
+   "sha256": "efbb9a325f16472067ff54af524b37d9a5bdff0e6f93d86aa578ff7732565355"
+  }
+ },
+ "python": "3.14.8",
+ "synthetic_only": true,
+ "tests": [
+  {
+   "name": "T1 LTA->FSL->apply equals LTA applied directly",
+   "ok": true,
+   "cases": [
+    {
+     "pair": "PIR_1x1x1.1_to_LAS_1mm",
+     "matrix": "affine_scale_shear",
+     "lta_type": "ras",
+     "det_linear": 1.0937520000000003,
+     "max_abs_matrix_error": 9.8679391173917e-06,
+     "max_abs_image_error": 0.005523681640625,
+     "image_error_tolerance": 1.0367557373046876,
+     "ok": true
+    },
+    {
+     "pair": "PIR_1x1x1.1_to_LAS_1mm",
+     "matrix": "affine_scale_shear",
+     "lta_type": "vox",
+     "det_linear": 1.0937520000000003,
+     "max_abs_matrix_error": 9.052957492539093e-06,
+     "max_abs_image_error": 0.00653076171875,
+     "image_error_tolerance": 1.0367557373046876,
+     "ok": true
+    },
+    {
+     "pair": "PIR_1x1x1.1_to_LAS_1mm",
+     "matrix": "rigid",
+     "lta_type": "ras",
+     "det_linear": 0.9999999999999998,
+     "max_abs_matrix_error": 1.1121052330587133e-05,
+     "max_abs_image_error": 0.00836181640625,
+     "image_error_tolerance": 1.0367557373046876,
+     "ok": true
+    },
+    {
+     "pair": "PIR_1x1x1.1_to_LAS_1mm",
+     "matrix": "rigid",
+     "lta_type": "vox",
+     "det_linear": 0.9999999999999998,
+     "max_abs_matrix_error": 5.71246123692859e-06,
+     "max_abs_image_error": 0.00701904296875,
+     "image_error_tolerance": 1.0367557373046876,
+     "ok": true
+    },
+    {
+     "pair": "oblique_RAS_2.5x3x3.5_to_LPS_1.5mm",
+     "matrix": "affine_scale_shear",
+     "lta_type": "ras",
+     "det_linear": 1.0937520000000003,
+     "max_abs_matrix_error": 1.366919336875938e-05,
+     "max_abs_image_error": 0.0035400390625,
+     "image_error_tolerance": 1.029591064453125,
+     "ok": true
+    },
+    {
+     "pair": "oblique_RAS_2.5x3x3.5_to_LPS_1.5mm",
+     "matrix": "affine_scale_shear",
+     "lta_type": "vox",
+     "det_linear": 1.0937520000000003,
+     "max_abs_matrix_error": 1.6178579539727345e-05,
+     "max_abs_image_error": 0.00531005859375,
+     "image_error_tolerance": 1.029591064453125,
+     "ok": true
+    },
+    {
+     "pair": "oblique_RAS_2.5x3x3.5_to_LPS_1.5mm",
+     "matrix": "rigid",
+     "lta_type": "ras",
+     "det_linear": 0.9999999999999998,
+     "max_abs_matrix_error": 1.3410941135383325e-05,
+     "max_abs_image_error": 0.0037841796875,
+     "image_error_tolerance": 1.029591064453125,
+     "ok": true
+    },
+    {
+     "pair": "oblique_RAS_2.5x3x3.5_to_LPS_1.5mm",
+     "matrix": "rigid",
+     "lta_type": "vox",
+     "det_linear": 0.9999999999999998,
+     "max_abs_matrix_error": 2.0161376318439395e-05,
+     "max_abs_image_error": 0.004486083984375,
+     "image_error_tolerance": 1.029591064453125,
+     "ok": true
+    },
+    {
+     "pair": "LAS_1mm_to_PIR_2mm",
+     "matrix": "affine_scale_shear",
+     "lta_type": "ras",
+     "det_linear": 1.0937520000000003,
+     "max_abs_matrix_error": 7.59235237779432e-06,
+     "max_abs_image_error": 0.00799560546875,
+     "image_error_tolerance": 1.0368416748046876,
+     "ok": true
+    },
+    {
+     "pair": "LAS_1mm_to_PIR_2mm",
+     "matrix": "affine_scale_shear",
+     "lta_type": "vox",
+     "det_linear": 1.0937520000000003,
+     "max_abs_matrix_error": 7.592352377683298e-06,
+     "max_abs_image_error": 0.00799560546875,
+     "image_error_tolerance": 1.0368416748046876,
+     "ok": true
+    },
+    {
+     "pair": "LAS_1mm_to_PIR_2mm",
+     "matrix": "rigid",
+     "lta_type": "ras",
+     "det_linear": 0.9999999999999998,
+     "max_abs_matrix_error": 6.797915176992575e-06,
+     "max_abs_image_error": 0.0045166015625,
+     "image_error_tolerance": 1.0368416748046876,
+     "ok": true
+    },
+    {
+     "pair": "LAS_1mm_to_PIR_2mm",
+     "matrix": "rigid",
+     "lta_type": "vox",
+     "det_linear": 0.9999999999999998,
+     "max_abs_matrix_error": 1.3821734768271199e-05,
+     "max_abs_image_error": 0.00872802734375,
+     "image_error_tolerance": 1.0368416748046876,
+     "ok": true
+    }
+   ],
+   "tolerances": "matrix: max |fsl_to_ras(mat) - inv(LTA RAS matrix)| <= 1e-3; image: max |difference| <= 1e-3 x max|src|"
+  },
+  {
+   "name": "T2 command lines",
+   "ok": true,
+   "unchanged": [
+    "mri_synthmorph register -m rigid -j 1 -t /x/out.lta /x/moving.nii.gz /x/fixed.nii.gz",
+    "        lta_convert --inlta /x/out.lta --outfsl /x/out.mat --src /x/moving.nii.gz --trg /x/fixed.nii.gz"
+   ],
+   "affine": [
+    "mri_synthmorph register -m affine -j 1 -t /x/out.lta /x/moving.nii.gz /x/fixed.nii.gz",
+    "        lta_convert --inlta /x/out.lta --outfsl /x/out.mat --src /x/moving.nii.gz --trg /x/fixed.nii.gz"
+   ]
+  },
+  {
+   "name": "T3 rigid: unchanged kernel == changed kernel (no keys / rigid given)",
+   "ok": true,
+   "runs": {
+    "unchanged_kernel": {
+     "return_code": 0,
+     "seconds": 10.7,
+     "stderr_tail": ""
+    },
+    "changed_kernel_no_new_keys": {
+     "return_code": 0,
+     "seconds": 10.7,
+     "stderr_tail": ""
+    },
+    "changed_kernel_rigid_given_transform_dir": {
+     "return_code": 0,
+     "seconds": 10.7,
+     "stderr_tail": ""
+    }
+   },
+   "n_files_compared": 44,
+   "identical_to_unchanged": {
+    "unchanged_kernel": true,
+    "changed_kernel_no_new_keys": true,
+    "changed_kernel_rigid_given_transform_dir": true
+   },
+   "files_compared": [
+    "bids/sub-dsSYN0101/anat/sub-dsSYN0101_space-native_desc-aseg_dseg.nii.gz",
+    "bids/sub-dsSYN0101/anat/sub-dsSYN0101_space-native_desc-brain_mask.nii.gz",
+    "bids/sub-dsSYN0101/anat/sub-dsSYN0101_space-native_desc-preproc_T1w.nii.gz",
+    "bids/sub-dsSYN0101/anat/sub-dsSYN0101_space-native_label-GM_mask.nii.gz",
+    "bids/sub-dsSYN0101/anat/sub-dsSYN0101_space-native_label-corticalGM_mask.nii.gz",
+    "bids/sub-dsSYN0101/func/sub-dsSYN0101_run-00_space-native_desc-brain_mask.nii.gz",
+    "bids/sub-dsSYN0101/func/sub-dsSYN0101_run-00_space-native_desc-preproc_bold.nii",
+    "bids/sub-dsSYN0101/func/sub-dsSYN0101_run-00_space-native_label-GM_mask.nii.gz",
+    "bids/sub-dsSYN0101/func/sub-dsSYN0101_run-00_space-native_label-corticalGM_mask.nii.gz",
+    "bids/sub-dsSYN0101/func/sub-dsSYN0101_space-native_desc-aseg_dseg.nii.gz",
+    "bids/sub-dsSYN0101/sub-dsSYN0101_desc-fmridata.json",
+    "raw/T1w.nii.gz",
+    "raw/run-00_bold.nii.gz",
+    "raw/work/epi2t1_00.lta",
+    "raw/work/epi2t1_00.mat",
+    "raw/work/moco00.mat/MAT_0000",
+    "raw/work/moco00.mat/MAT_0001",
+    "raw/work/moco00.mat/MAT_0002",
+    "raw/work/moco00.mat/MAT_0003",
+    "raw/work/moco00.mat/MAT_0004",
+    "raw/work/moco00.mat/MAT_0005",
+    "raw/work/moco00.mat/MAT_0006",
+    "raw/work/moco00.mat/MAT_0007",
+    "raw/work/moco00.mat/MAT_0008",
+    "raw/work/moco00.mat/MAT_0009",
+    "raw/work/moco00.mat/MAT_0010",
+    "raw/work/moco00.mat/MAT_0011",
+    "raw/work/moco00.mat/MAT_0012",
+    "raw/work/moco00.mat/MAT_0013",
+    "raw/work/moco00.mat/MAT_0014",
+    "raw/work/moco00.mat/MAT_0015",
+    "raw/work/moco00.mat/MAT_0016",
+    "raw/work/moco00.mat/MAT_0017",
+    "raw/work/moco00.mat/MAT_0018",
+    "raw/work/moco00.mat/MAT_0019",
+    "raw/work/moco00_mean_reg.nii.gz",
+    "raw/work/run_00000.json",
+    "raw/work/seg.nii.gz",
+    "raw/work/seg_bold.nii.gz",
+    "raw/work/t1_1mm.nii.gz",
+    "raw/work/t1_brain.nii.gz",
+    "raw/work/t1_n4.nii.gz",
+    "raw/work/t1_to_mni.lta",
+    "raw/work/t1_to_mni.mat"
+   ],
+   "transforms_saved_when_asked": [
+    "epi2t1_00.lta",
+    "epi2t1_00.mat",
+    "mni_to_mean_run-00_ras.txt",
+    "mni_to_t1_ras.txt",
+    "run-00.json",
+    "t1_to_mni.json",
+    "t1_to_mni.lta",
+    "t1_to_mni.mat"
+   ]
+  },
+  {
+   "name": "T4 affine: own space name, transforms saved, saved matrix = inverse of the T1->template affine",
+   "ok": true,
+   "return_code": 0,
+   "seconds": 10.8,
+   "stderr_tail": "",
+   "space_named_files": [
+    "bids/sub-dsSYN0101/anat/sub-dsSYN0101_space-MNI152NLin2009cAsym_affine_desc-aseg_dseg.nii.gz",
+    "bids/sub-dsSYN0101/anat/sub-dsSYN0101_space-MNI152NLin2009cAsym_affine_desc-brain_mask.nii.gz",
+    "bids/sub-dsSYN0101/anat/sub-dsSYN0101_space-MNI152NLin2009cAsym_affine_desc-preproc_T1w.nii.gz",
+    "bids/sub-dsSYN0101/anat/sub-dsSYN0101_space-MNI152NLin2009cAsym_affine_label-GM_mask.nii.gz",
+    "bids/sub-dsSYN0101/anat/sub-dsSYN0101_space-MNI152NLin2009cAsym_affine_label-corticalGM_mask.nii.gz",
+    "bids/sub-dsSYN0101/func/sub-dsSYN0101_run-00_space-MNI152NLin2009cAsym_affine_desc-brain_mask.nii.gz",
+    "bids/sub-dsSYN0101/func/sub-dsSYN0101_run-00_space-MNI152NLin2009cAsym_affine_desc-preproc_bold.nii",
+    "bids/sub-dsSYN0101/func/sub-dsSYN0101_run-00_space-MNI152NLin2009cAsym_affine_label-GM_mask.nii.gz",
+    "bids/sub-dsSYN0101/func/sub-dsSYN0101_run-00_space-MNI152NLin2009cAsym_affine_label-corticalGM_mask.nii.gz",
+    "bids/sub-dsSYN0101/func/sub-dsSYN0101_space-MNI152NLin2009cAsym_affine_desc-aseg_dseg.nii.gz"
+   ],
+   "sidecar_spaces": [
+    "MNI152NLin2009cAsym_affine"
+   ],
+   "max_abs_error_saved_vs_inverse_fake_affine": 1.1401772807007049e-05,
+   "det_T1_to_template": 1.093751961440349,
+   "det_fake_affine": 1.0937520000000003,
+   "func_brain_mask_voxels_in_fov": 176821,
+   "transforms_saved": [
+    "epi2t1_00.lta",
+    "epi2t1_00.mat",
+    "mni_to_mean_run-00_ras.txt",
+    "mni_to_t1_ras.txt",
+    "run-00.json",
+    "t1_to_mni.json",
+    "t1_to_mni.lta",
+    "t1_to_mni.mat"
+   ]
+  },
+  {
+   "name": "T5 affine with a native deliverable is refused",
+   "ok": true,
+   "return_code": 1,
+   "stderr_last_line": "ValueError: t1_to_template_model 'affine' writes space 'MNI152NLin2009cAsym_affine', but the item's deliverables ask for ['native']"
+  }
+ ]
+}

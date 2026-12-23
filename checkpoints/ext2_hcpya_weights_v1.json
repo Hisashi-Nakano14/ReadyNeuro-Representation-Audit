@@ -1,0 +1,177 @@
+{
+ "created": "2026-12-08T11:37:58+0900",
+ "repo": "medarc/CortexMAE-ReadyNeuro",
+ "revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "cache_dir": "/data1/test/readyneuro/ext2/hf_cache",
+ "torch": "2.11.0+cu128",
+ "device": "cpu",
+ "fetched": [
+  {
+   "file": "hcpya-native/seed43/config.yaml",
+   "already_cached": false,
+   "seconds": 0.6,
+   "path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed43/config.yaml",
+   "bytes": 361
+  },
+  {
+   "file": "hcpya-native/seed43/model.safetensors",
+   "already_cached": false,
+   "seconds": 16.5,
+   "path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed43/model.safetensors",
+   "bytes": 1211731968
+  },
+  {
+   "file": "hcpya-native/seed44/config.yaml",
+   "already_cached": false,
+   "seconds": 0.4,
+   "path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed44/config.yaml",
+   "bytes": 361
+  },
+  {
+   "file": "hcpya-native/seed44/model.safetensors",
+   "already_cached": false,
+   "seconds": 11.1,
+   "path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed44/model.safetensors",
+   "bytes": 1211731968
+  },
+  {
+   "file": "hcpya-mni/seed43/config.yaml",
+   "already_cached": false,
+   "seconds": 0.4,
+   "path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed43/config.yaml",
+   "bytes": 361
+  },
+  {
+   "file": "hcpya-mni/seed43/model.safetensors",
+   "already_cached": false,
+   "seconds": 10.7,
+   "path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed43/model.safetensors",
+   "bytes": 1211731968
+  },
+  {
+   "file": "hcpya-mni/seed44/config.yaml",
+   "already_cached": false,
+   "seconds": 0.4,
+   "path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed44/config.yaml",
+   "bytes": 361
+  },
+  {
+   "file": "hcpya-mni/seed44/model.safetensors",
+   "already_cached": false,
+   "seconds": 11.4,
+   "path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed44/model.safetensors",
+   "bytes": 1211731968
+  }
+ ],
+ "results": [
+  {
+   "folder": "hcpya-native/seed42",
+   "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/model.safetensors",
+   "bytes": 1211731968,
+   "weights_sha256": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+   "manifest_run": "hcp-native-s42",
+   "manifest_step": "200000",
+   "sha256_matches_manifest": true,
+   "sha256_matches_tree_lfs_oid": true,
+   "config_blob_matches_tree": true,
+   "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+   "n_tensors": 196,
+   "metadata_step": "200000",
+   "step_ok": true,
+   "strict_load_cpu": "ok",
+   "load_seconds": 1.9,
+   "ok": true
+  },
+  {
+   "folder": "hcpya-native/seed43",
+   "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed43/model.safetensors",
+   "bytes": 1211731968,
+   "weights_sha256": "1c3962718e8b40f26e1de00cc68a16616f0a8a6de7ee3e82f70765c0334e8cfc",
+   "manifest_run": "hcp-native-s43",
+   "manifest_step": "200000",
+   "sha256_matches_manifest": true,
+   "sha256_matches_tree_lfs_oid": true,
+   "config_blob_matches_tree": true,
+   "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+   "n_tensors": 196,
+   "metadata_step": "200000",
+   "step_ok": true,
+   "strict_load_cpu": "ok",
+   "load_seconds": 1.4,
+   "ok": true
+  },
+  {
+   "folder": "hcpya-native/seed44",
+   "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed44/model.safetensors",
+   "bytes": 1211731968,
+   "weights_sha256": "799bd55ed0a6820bd164f5e83f6d37dd4cb0f98259cc897b9333cf44398f647d",
+   "manifest_run": "hcp-native-s44",
+   "manifest_step": "200000",
+   "sha256_matches_manifest": true,
+   "sha256_matches_tree_lfs_oid": true,
+   "config_blob_matches_tree": true,
+   "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+   "n_tensors": 196,
+   "metadata_step": "200000",
+   "step_ok": true,
+   "strict_load_cpu": "ok",
+   "load_seconds": 1.4,
+   "ok": true
+  },
+  {
+   "folder": "hcpya-mni/seed42",
+   "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/model.safetensors",
+   "bytes": 1211731968,
+   "weights_sha256": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+   "manifest_run": "hcp-mni-s42",
+   "manifest_step": "200000",
+   "sha256_matches_manifest": true,
+   "sha256_matches_tree_lfs_oid": true,
+   "config_blob_matches_tree": true,
+   "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+   "n_tensors": 196,
+   "metadata_step": "200000",
+   "step_ok": true,
+   "strict_load_cpu": "ok",
+   "load_seconds": 1.4,
+   "ok": true
+  },
+  {
+   "folder": "hcpya-mni/seed43",
+   "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed43/model.safetensors",
+   "bytes": 1211731968,
+   "weights_sha256": "232d14f8bd34268dc0aa47ca335e6afe374b4879d33e36c004b24293526dfa77",
+   "manifest_run": "hcp-mni-s43",
+   "manifest_step": "200000",
+   "sha256_matches_manifest": true,
+   "sha256_matches_tree_lfs_oid": true,
+   "config_blob_matches_tree": true,
+   "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+   "n_tensors": 196,
+   "metadata_step": "200000",
+   "step_ok": true,
+   "strict_load_cpu": "ok",
+   "load_seconds": 1.4,
+   "ok": true
+  },
+  {
+   "folder": "hcpya-mni/seed44",
+   "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed44/model.safetensors",
+   "bytes": 1211731968,
+   "weights_sha256": "10c1045d8bbb2c190437915cd63a0b3f99c12f536f72bee7286b9281fdd20a61",
+   "manifest_run": "hcp-mni-s44",
+   "manifest_step": "200000",
+   "sha256_matches_manifest": true,
+   "sha256_matches_tree_lfs_oid": true,
+   "config_blob_matches_tree": true,
+   "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+   "n_tensors": 196,
+   "metadata_step": "200000",
+   "step_ok": true,
+   "strict_load_cpu": "ok",
+   "load_seconds": 1.4,
+   "ok": true
+  }
+ ],
+ "all_ok": true
+}

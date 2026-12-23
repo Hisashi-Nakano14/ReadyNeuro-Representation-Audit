@@ -1,0 +1,2670 @@
+=== 2026-12-11T16:49:31+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A
+[extract] A part 0 ckpt:readyneuro-22373h/seed42 start 2026-12-11T16:49:31+09:00
+[extract] A part 1 ckpt:readyneuro-747h/seed42 start 2026-12-11T16:49:31+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-22373h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/config.yaml",
+ "weights_sha256": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "weights_sha256_expected": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "weights_lfs_oid_in_pinned_tree": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed42 10/648 subjects, 40s
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/648 subjects, 40s
+[extract] readyneuro-747h/seed42 20/648 subjects, 77s
+[extract] readyneuro-22373h/seed42 20/648 subjects, 77s
+[extract] readyneuro-22373h/seed42 30/648 subjects, 116s
+[extract] readyneuro-747h/seed42 30/648 subjects, 116s
+[extract] readyneuro-747h/seed42 40/648 subjects, 153s
+[extract] readyneuro-22373h/seed42 40/648 subjects, 153s
+[extract] readyneuro-747h/seed42 50/648 subjects, 190s
+[extract] readyneuro-22373h/seed42 50/648 subjects, 190s
+[extract] readyneuro-747h/seed42 60/648 subjects, 250s
+[extract] readyneuro-22373h/seed42 60/648 subjects, 250s
+[extract] readyneuro-747h/seed42 70/648 subjects, 328s
+[extract] readyneuro-22373h/seed42 70/648 subjects, 328s
+[extract] readyneuro-22373h/seed42 80/648 subjects, 411s
+[extract] readyneuro-747h/seed42 80/648 subjects, 411s
+[extract] readyneuro-22373h/seed42 90/648 subjects, 498s
+[extract] readyneuro-747h/seed42 90/648 subjects, 498s
+[extract] readyneuro-747h/seed42 100/648 subjects, 585s
+[extract] readyneuro-22373h/seed42 100/648 subjects, 585s
+[extract] readyneuro-22373h/seed42 110/648 subjects, 672s
+[extract] readyneuro-747h/seed42 110/648 subjects, 672s
+[extract] readyneuro-22373h/seed42 120/648 subjects, 757s
+[extract] readyneuro-747h/seed42 120/648 subjects, 757s
+[extract] readyneuro-747h/seed42 130/648 subjects, 840s
+[extract] readyneuro-22373h/seed42 130/648 subjects, 840s
+[extract] readyneuro-22373h/seed42 140/648 subjects, 923s
+[extract] readyneuro-747h/seed42 140/648 subjects, 923s
+[extract] readyneuro-22373h/seed42 150/648 subjects, 1007s
+[extract] readyneuro-747h/seed42 150/648 subjects, 1007s
+[extract] readyneuro-22373h/seed42 160/648 subjects, 1090s
+[extract] readyneuro-747h/seed42 160/648 subjects, 1090s
+[extract] readyneuro-22373h/seed42 170/648 subjects, 1173s
+[extract] readyneuro-747h/seed42 170/648 subjects, 1173s
+[extract] readyneuro-747h/seed42 180/648 subjects, 1256s
+[extract] readyneuro-22373h/seed42 180/648 subjects, 1256s
+[extract] readyneuro-747h/seed42 190/648 subjects, 1338s
+[extract] readyneuro-22373h/seed42 190/648 subjects, 1338s
+[extract] readyneuro-22373h/seed42 200/648 subjects, 1416s
+[extract] readyneuro-747h/seed42 200/648 subjects, 1416s
+[extract] readyneuro-747h/seed42 210/648 subjects, 1501s
+[extract] readyneuro-22373h/seed42 210/648 subjects, 1501s
+[extract] readyneuro-747h/seed42 220/648 subjects, 1583s
+[extract] readyneuro-22373h/seed42 220/648 subjects, 1583s
+[extract] readyneuro-747h/seed42 230/648 subjects, 1662s
+[extract] readyneuro-22373h/seed42 230/648 subjects, 1662s
+[extract] readyneuro-747h/seed42 240/648 subjects, 1745s
+[extract] readyneuro-22373h/seed42 240/648 subjects, 1745s
+[extract] readyneuro-22373h/seed42 250/648 subjects, 1831s
+[extract] readyneuro-747h/seed42 250/648 subjects, 1831s
+[extract] readyneuro-22373h/seed42 260/648 subjects, 1915s
+[extract] readyneuro-747h/seed42 260/648 subjects, 1915s
+[extract] readyneuro-747h/seed42 270/648 subjects, 2002s
+[extract] readyneuro-22373h/seed42 270/648 subjects, 2002s
+[extract] readyneuro-747h/seed42 280/648 subjects, 2087s
+[extract] readyneuro-22373h/seed42 280/648 subjects, 2087s
+[extract] readyneuro-747h/seed42 290/648 subjects, 2171s
+[extract] readyneuro-22373h/seed42 290/648 subjects, 2171s
+[extract] readyneuro-747h/seed42 300/648 subjects, 2250s
+[extract] readyneuro-22373h/seed42 300/648 subjects, 2250s
+[extract] readyneuro-22373h/seed42 310/648 subjects, 2335s
+[extract] readyneuro-747h/seed42 310/648 subjects, 2336s
+[extract] readyneuro-747h/seed42 320/648 subjects, 2415s
+[extract] readyneuro-22373h/seed42 320/648 subjects, 2415s
+[extract] readyneuro-22373h/seed42 330/648 subjects, 2496s
+[extract] readyneuro-747h/seed42 330/648 subjects, 2496s
+[extract] readyneuro-22373h/seed42 340/648 subjects, 2577s
+[extract] readyneuro-747h/seed42 340/648 subjects, 2577s
+[extract] readyneuro-22373h/seed42 350/648 subjects, 2639s
+[extract] readyneuro-747h/seed42 350/648 subjects, 2639s
+[extract] readyneuro-747h/seed42 360/648 subjects, 2694s
+[extract] readyneuro-22373h/seed42 360/648 subjects, 2694s
+[extract] readyneuro-747h/seed42 370/648 subjects, 2749s
+[extract] readyneuro-22373h/seed42 370/648 subjects, 2749s
+[extract] readyneuro-747h/seed42 380/648 subjects, 2804s
+[extract] readyneuro-22373h/seed42 380/648 subjects, 2804s
+[extract] readyneuro-747h/seed42 390/648 subjects, 2861s
+[extract] readyneuro-22373h/seed42 390/648 subjects, 2861s
+[extract] readyneuro-747h/seed42 400/648 subjects, 2918s
+[extract] readyneuro-22373h/seed42 400/648 subjects, 2918s
+[extract] readyneuro-747h/seed42 410/648 subjects, 2975s
+[extract] readyneuro-22373h/seed42 410/648 subjects, 2975s
+[extract] readyneuro-22373h/seed42 420/648 subjects, 3042s
+[extract] readyneuro-747h/seed42 420/648 subjects, 3042s
+[extract] readyneuro-22373h/seed42 430/648 subjects, 3135s
+[extract] readyneuro-747h/seed42 430/648 subjects, 3135s
+[extract] readyneuro-747h/seed42 440/648 subjects, 3228s
+[extract] readyneuro-22373h/seed42 440/648 subjects, 3228s
+[extract] readyneuro-747h/seed42 450/648 subjects, 3314s
+[extract] readyneuro-22373h/seed42 450/648 subjects, 3314s
+[extract] readyneuro-747h/seed42 460/648 subjects, 3378s
+[extract] readyneuro-22373h/seed42 460/648 subjects, 3378s
+[extract] readyneuro-747h/seed42 470/648 subjects, 3441s
+[extract] readyneuro-22373h/seed42 470/648 subjects, 3441s
+[extract] readyneuro-747h/seed42 480/648 subjects, 3506s
+[extract] readyneuro-22373h/seed42 480/648 subjects, 3506s
+[extract] readyneuro-22373h/seed42 490/648 subjects, 3570s
+[extract] readyneuro-747h/seed42 490/648 subjects, 3570s
+[extract] readyneuro-747h/seed42 500/648 subjects, 3634s
+[extract] readyneuro-22373h/seed42 500/648 subjects, 3634s
+[extract] readyneuro-747h/seed42 510/648 subjects, 3726s
+[extract] readyneuro-22373h/seed42 510/648 subjects, 3726s
+[extract] readyneuro-747h/seed42 520/648 subjects, 3846s
+[extract] readyneuro-22373h/seed42 520/648 subjects, 3846s
+[extract] readyneuro-747h/seed42 530/648 subjects, 3953s
+[extract] readyneuro-22373h/seed42 530/648 subjects, 3953s
+[extract] readyneuro-747h/seed42 540/648 subjects, 4066s
+[extract] readyneuro-22373h/seed42 540/648 subjects, 4066s
+[extract] readyneuro-747h/seed42 550/648 subjects, 4172s
+[extract] readyneuro-22373h/seed42 550/648 subjects, 4173s
+[extract] readyneuro-747h/seed42 560/648 subjects, 4292s
+[extract] readyneuro-22373h/seed42 560/648 subjects, 4292s
+[extract] readyneuro-747h/seed42 570/648 subjects, 4408s
+[extract] readyneuro-22373h/seed42 570/648 subjects, 4408s
+[extract] readyneuro-747h/seed42 580/648 subjects, 4528s
+[extract] readyneuro-22373h/seed42 580/648 subjects, 4528s
+[extract] readyneuro-747h/seed42 590/648 subjects, 4647s
+[extract] readyneuro-22373h/seed42 590/648 subjects, 4647s
+[extract] readyneuro-747h/seed42 600/648 subjects, 4767s
+[extract] readyneuro-22373h/seed42 600/648 subjects, 4767s
+[extract] readyneuro-747h/seed42 610/648 subjects, 4878s
+[extract] readyneuro-22373h/seed42 610/648 subjects, 4878s
+[extract] readyneuro-747h/seed42 620/648 subjects, 4978s
+[extract] readyneuro-22373h/seed42 620/648 subjects, 4978s
+[extract] readyneuro-747h/seed42 630/648 subjects, 5077s
+[extract] readyneuro-22373h/seed42 630/648 subjects, 5077s
+[extract] readyneuro-747h/seed42 640/648 subjects, 5177s
+[extract] readyneuro-22373h/seed42 640/648 subjects, 5177s
+[extract] readyneuro-747h/seed42 648/648 subjects, 5256s
+[extract] readyneuro-22373h/seed42 648/648 subjects, 5257s
+{
+ "runtime_seconds": 5256.633762359619,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-747h/seed42 {'checkpoint': 'readyneuro-747h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5259.9s
+{
+ "runtime_seconds": 5256.678789138794,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-22373h/seed42 {'checkpoint': 'readyneuro-22373h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5259.9s
+[extract] A part 1 ckpt:readyneuro-747h/seed42 end 2026-12-11T18:17:14+09:00 rc=0
+[extract] A part 1 ckpt:readyneuro-747h/seed43 start 2026-12-11T18:17:14+09:00
+[extract] A part 0 ckpt:readyneuro-22373h/seed42 end 2026-12-11T18:17:14+09:00 rc=0
+[extract] canary ckpt:readyneuro-22373h/seed42: all_bitwise=True
+[extract] A part 0 random:101 start 2026-12-11T18:17:14+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/648 subjects, 40s
+{
+ "checkpoint": "readyneuro-747h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed43/config.yaml",
+ "weights_sha256": "b60b4435fbd8d136e841e9d2a5904031fb27dacd7c308649d67f4d641780d86a",
+ "weights_sha256_expected": "b60b4435fbd8d136e841e9d2a5904031fb27dacd7c308649d67f4d641780d86a",
+ "weights_lfs_oid_in_pinned_tree": "b60b4435fbd8d136e841e9d2a5904031fb27dacd7c308649d67f4d641780d86a",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed43 10/648 subjects, 40s
+[extract] readyneuro-747h/seed43 20/648 subjects, 77s
+[extract] readyneuro-747h/seed42 20/648 subjects, 77s
+[extract] readyneuro-747h/seed42 30/648 subjects, 116s
+[extract] readyneuro-747h/seed43 30/648 subjects, 116s
+[extract] readyneuro-747h/seed43 40/648 subjects, 154s
+[extract] readyneuro-747h/seed42 40/648 subjects, 154s
+[extract] readyneuro-747h/seed43 50/648 subjects, 190s
+[extract] readyneuro-747h/seed42 50/648 subjects, 190s
+[extract] readyneuro-747h/seed43 60/648 subjects, 250s
+[extract] readyneuro-747h/seed42 60/648 subjects, 250s
+[extract] readyneuro-747h/seed43 70/648 subjects, 328s
+[extract] readyneuro-747h/seed42 70/648 subjects, 328s
+[extract] readyneuro-747h/seed43 80/648 subjects, 412s
+[extract] readyneuro-747h/seed42 80/648 subjects, 412s
+[extract] readyneuro-747h/seed42 90/648 subjects, 499s
+[extract] readyneuro-747h/seed43 90/648 subjects, 499s
+[extract] readyneuro-747h/seed42 100/648 subjects, 586s
+[extract] readyneuro-747h/seed43 100/648 subjects, 586s
+[extract] readyneuro-747h/seed42 110/648 subjects, 674s
+[extract] readyneuro-747h/seed43 110/648 subjects, 674s
+[extract] readyneuro-747h/seed43 120/648 subjects, 758s
+[extract] readyneuro-747h/seed42 120/648 subjects, 758s
+[extract] readyneuro-747h/seed43 130/648 subjects, 841s
+[extract] readyneuro-747h/seed42 130/648 subjects, 841s
+[extract] readyneuro-747h/seed43 140/648 subjects, 924s
+[extract] readyneuro-747h/seed42 140/648 subjects, 924s
+[extract] readyneuro-747h/seed43 150/648 subjects, 1007s
+[extract] readyneuro-747h/seed42 150/648 subjects, 1007s
+[extract] readyneuro-747h/seed42 160/648 subjects, 1090s
+[extract] readyneuro-747h/seed43 160/648 subjects, 1091s
+[extract] readyneuro-747h/seed42 170/648 subjects, 1173s
+[extract] readyneuro-747h/seed43 170/648 subjects, 1173s
+[extract] readyneuro-747h/seed42 180/648 subjects, 1256s
+[extract] readyneuro-747h/seed43 180/648 subjects, 1256s
+[extract] readyneuro-747h/seed43 190/648 subjects, 1338s
+[extract] readyneuro-747h/seed42 190/648 subjects, 1338s
+[extract] readyneuro-747h/seed43 200/648 subjects, 1416s
+[extract] readyneuro-747h/seed42 200/648 subjects, 1416s
+[extract] readyneuro-747h/seed43 210/648 subjects, 1501s
+[extract] readyneuro-747h/seed42 210/648 subjects, 1501s
+[extract] readyneuro-747h/seed43 220/648 subjects, 1583s
+[extract] readyneuro-747h/seed42 220/648 subjects, 1583s
+[extract] readyneuro-747h/seed43 230/648 subjects, 1663s
+[extract] readyneuro-747h/seed42 230/648 subjects, 1662s
+[extract] readyneuro-747h/seed43 240/648 subjects, 1746s
+[extract] readyneuro-747h/seed42 240/648 subjects, 1745s
+[extract] readyneuro-747h/seed43 250/648 subjects, 1833s
+[extract] readyneuro-747h/seed42 250/648 subjects, 1833s
+[extract] readyneuro-747h/seed42 260/648 subjects, 1916s
+[extract] readyneuro-747h/seed43 260/648 subjects, 1917s
+[extract] readyneuro-747h/seed42 270/648 subjects, 2003s
+[extract] readyneuro-747h/seed43 270/648 subjects, 2003s
+[extract] readyneuro-747h/seed43 280/648 subjects, 2088s
+[extract] readyneuro-747h/seed42 280/648 subjects, 2088s
+[extract] readyneuro-747h/seed43 290/648 subjects, 2172s
+[extract] readyneuro-747h/seed42 290/648 subjects, 2172s
+[extract] readyneuro-747h/seed43 300/648 subjects, 2250s
+[extract] readyneuro-747h/seed42 300/648 subjects, 2250s
+[extract] readyneuro-747h/seed43 310/648 subjects, 2335s
+[extract] readyneuro-747h/seed42 310/648 subjects, 2334s
+[extract] readyneuro-747h/seed43 320/648 subjects, 2413s
+[extract] readyneuro-747h/seed42 320/648 subjects, 2413s
+[extract] readyneuro-747h/seed42 330/648 subjects, 2494s
+[extract] readyneuro-747h/seed43 330/648 subjects, 2494s
+[extract] readyneuro-747h/seed42 340/648 subjects, 2576s
+[extract] readyneuro-747h/seed43 340/648 subjects, 2576s
+[extract] readyneuro-747h/seed43 350/648 subjects, 2638s
+[extract] readyneuro-747h/seed42 350/648 subjects, 2638s
+[extract] readyneuro-747h/seed43 360/648 subjects, 2693s
+[extract] readyneuro-747h/seed42 360/648 subjects, 2693s
+[extract] readyneuro-747h/seed42 370/648 subjects, 2748s
+[extract] readyneuro-747h/seed43 370/648 subjects, 2748s
+[extract] readyneuro-747h/seed42 380/648 subjects, 2804s
+[extract] readyneuro-747h/seed43 380/648 subjects, 2805s
+[extract] readyneuro-747h/seed43 390/648 subjects, 2862s
+[extract] readyneuro-747h/seed42 390/648 subjects, 2862s
+[extract] readyneuro-747h/seed43 400/648 subjects, 2919s
+[extract] readyneuro-747h/seed42 400/648 subjects, 2919s
+[extract] readyneuro-747h/seed42 410/648 subjects, 2977s
+[extract] readyneuro-747h/seed43 410/648 subjects, 2977s
+[extract] readyneuro-747h/seed43 420/648 subjects, 3045s
+[extract] readyneuro-747h/seed42 420/648 subjects, 3045s
+[extract] readyneuro-747h/seed43 430/648 subjects, 3137s
+[extract] readyneuro-747h/seed42 430/648 subjects, 3137s
+[extract] readyneuro-747h/seed42 440/648 subjects, 3230s
+[extract] readyneuro-747h/seed43 440/648 subjects, 3230s
+[extract] readyneuro-747h/seed42 450/648 subjects, 3316s
+[extract] readyneuro-747h/seed43 450/648 subjects, 3316s
+[extract] readyneuro-747h/seed42 460/648 subjects, 3380s
+[extract] readyneuro-747h/seed43 460/648 subjects, 3380s
+[extract] readyneuro-747h/seed43 470/648 subjects, 3444s
+[extract] readyneuro-747h/seed42 470/648 subjects, 3444s
+[extract] readyneuro-747h/seed43 480/648 subjects, 3509s
+[extract] readyneuro-747h/seed42 480/648 subjects, 3509s
+[extract] readyneuro-747h/seed42 490/648 subjects, 3573s
+[extract] readyneuro-747h/seed43 490/648 subjects, 3573s
+[extract] readyneuro-747h/seed43 500/648 subjects, 3637s
+[extract] readyneuro-747h/seed42 500/648 subjects, 3636s
+[extract] readyneuro-747h/seed43 510/648 subjects, 3728s
+[extract] readyneuro-747h/seed42 510/648 subjects, 3728s
+[extract] readyneuro-747h/seed42 520/648 subjects, 3848s
+[extract] readyneuro-747h/seed43 520/648 subjects, 3848s
+[extract] readyneuro-747h/seed43 530/648 subjects, 3955s
+[extract] readyneuro-747h/seed42 530/648 subjects, 3955s
+[extract] readyneuro-747h/seed43 540/648 subjects, 4068s
+[extract] readyneuro-747h/seed42 540/648 subjects, 4068s
+[extract] readyneuro-747h/seed42 550/648 subjects, 4175s
+[extract] readyneuro-747h/seed43 550/648 subjects, 4175s
+[extract] readyneuro-747h/seed42 560/648 subjects, 4293s
+[extract] readyneuro-747h/seed43 560/648 subjects, 4294s
+[extract] readyneuro-747h/seed42 570/648 subjects, 4409s
+[extract] readyneuro-747h/seed43 570/648 subjects, 4410s
+[extract] readyneuro-747h/seed42 580/648 subjects, 4530s
+[extract] readyneuro-747h/seed43 580/648 subjects, 4530s
+[extract] readyneuro-747h/seed43 590/648 subjects, 4648s
+[extract] readyneuro-747h/seed42 590/648 subjects, 4648s
+[extract] readyneuro-747h/seed42 600/648 subjects, 4768s
+[extract] readyneuro-747h/seed43 600/648 subjects, 4768s
+[extract] readyneuro-747h/seed43 610/648 subjects, 4879s
+[extract] readyneuro-747h/seed42 610/648 subjects, 4879s
+[extract] readyneuro-747h/seed42 620/648 subjects, 4978s
+[extract] readyneuro-747h/seed43 620/648 subjects, 4979s
+[extract] readyneuro-747h/seed43 630/648 subjects, 5078s
+[extract] readyneuro-747h/seed42 630/648 subjects, 5078s
+[extract] readyneuro-747h/seed42 640/648 subjects, 5177s
+[extract] readyneuro-747h/seed43 640/648 subjects, 5177s
+[extract] readyneuro-747h/seed42 648/648 subjects, 5257s
+[extract] readyneuro-747h/seed43 648/648 subjects, 5258s
+{
+ "runtime_seconds": 5257.821798324585,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-747h/seed43 {'checkpoint': 'readyneuro-747h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5261.0s
+{
+ "runtime_seconds": 5257.637278556824,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A random:101 {'seed': 101, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '35ab8bfcfd68fe082a26ad93b338ab420ffe9a4b2c861b83d5607691fefc8038', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 5260.9s
+[extract] A part 1 ckpt:readyneuro-747h/seed43 end 2026-12-11T19:44:57+09:00 rc=0
+[extract] A part 1 ckpt:readyneuro-1520h/seed42 start 2026-12-11T19:44:57+09:00
+[extract] A part 0 random:101 end 2026-12-11T19:44:57+09:00 rc=0
+[extract] canary random:101: all_bitwise=True
+[extract] A part 0 ckpt:hcpya-native/seed42 start 2026-12-11T19:44:57+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-native/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/config.yaml",
+ "weights_sha256": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "weights_sha256_expected": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "weights_lfs_oid_in_pinned_tree": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed42 10/648 subjects, 40s
+{
+ "checkpoint": "readyneuro-1520h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed42/config.yaml",
+ "weights_sha256": "85a445d28eb0ab26a859094079a1c5d0616fee42b4a1df608000b744b24ddfab",
+ "weights_sha256_expected": "85a445d28eb0ab26a859094079a1c5d0616fee42b4a1df608000b744b24ddfab",
+ "weights_lfs_oid_in_pinned_tree": "85a445d28eb0ab26a859094079a1c5d0616fee42b4a1df608000b744b24ddfab",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-1520h/seed42 10/648 subjects, 40s
+[extract] hcpya-native/seed42 20/648 subjects, 77s
+[extract] readyneuro-1520h/seed42 20/648 subjects, 77s
+[extract] readyneuro-1520h/seed42 30/648 subjects, 115s
+[extract] hcpya-native/seed42 30/648 subjects, 115s
+[extract] readyneuro-1520h/seed42 40/648 subjects, 153s
+[extract] hcpya-native/seed42 40/648 subjects, 153s
+[extract] readyneuro-1520h/seed42 50/648 subjects, 189s
+[extract] hcpya-native/seed42 50/648 subjects, 189s
+[extract] readyneuro-1520h/seed42 60/648 subjects, 250s
+[extract] hcpya-native/seed42 60/648 subjects, 249s
+[extract] hcpya-native/seed42 70/648 subjects, 327s
+[extract] readyneuro-1520h/seed42 70/648 subjects, 327s
+[extract] hcpya-native/seed42 80/648 subjects, 412s
+[extract] readyneuro-1520h/seed42 80/648 subjects, 412s
+[extract] hcpya-native/seed42 90/648 subjects, 499s
+[extract] readyneuro-1520h/seed42 90/648 subjects, 499s
+[extract] hcpya-native/seed42 100/648 subjects, 587s
+[extract] readyneuro-1520h/seed42 100/648 subjects, 587s
+[extract] readyneuro-1520h/seed42 110/648 subjects, 675s
+[extract] hcpya-native/seed42 110/648 subjects, 675s
+[extract] hcpya-native/seed42 120/648 subjects, 760s
+[extract] readyneuro-1520h/seed42 120/648 subjects, 760s
+[extract] hcpya-native/seed42 130/648 subjects, 843s
+[extract] readyneuro-1520h/seed42 130/648 subjects, 843s
+[extract] readyneuro-1520h/seed42 140/648 subjects, 926s
+[extract] hcpya-native/seed42 140/648 subjects, 926s
+[extract] readyneuro-1520h/seed42 150/648 subjects, 1009s
+[extract] hcpya-native/seed42 150/648 subjects, 1009s
+[extract] readyneuro-1520h/seed42 160/648 subjects, 1092s
+[extract] hcpya-native/seed42 160/648 subjects, 1092s
+[extract] hcpya-native/seed42 170/648 subjects, 1174s
+[extract] readyneuro-1520h/seed42 170/648 subjects, 1174s
+[extract] readyneuro-1520h/seed42 180/648 subjects, 1258s
+[extract] hcpya-native/seed42 180/648 subjects, 1258s
+[extract] hcpya-native/seed42 190/648 subjects, 1339s
+[extract] readyneuro-1520h/seed42 190/648 subjects, 1339s
+[extract] hcpya-native/seed42 200/648 subjects, 1417s
+[extract] readyneuro-1520h/seed42 200/648 subjects, 1417s
+[extract] hcpya-native/seed42 210/648 subjects, 1501s
+[extract] readyneuro-1520h/seed42 210/648 subjects, 1501s
+[extract] hcpya-native/seed42 220/648 subjects, 1583s
+[extract] readyneuro-1520h/seed42 220/648 subjects, 1583s
+[extract] readyneuro-1520h/seed42 230/648 subjects, 1663s
+[extract] hcpya-native/seed42 230/648 subjects, 1663s
+[extract] readyneuro-1520h/seed42 240/648 subjects, 1746s
+[extract] hcpya-native/seed42 240/648 subjects, 1746s
+[extract] readyneuro-1520h/seed42 250/648 subjects, 1833s
+[extract] hcpya-native/seed42 250/648 subjects, 1832s
+[extract] readyneuro-1520h/seed42 260/648 subjects, 1916s
+[extract] hcpya-native/seed42 260/648 subjects, 1916s
+[extract] readyneuro-1520h/seed42 270/648 subjects, 2002s
+[extract] hcpya-native/seed42 270/648 subjects, 2002s
+[extract] hcpya-native/seed42 280/648 subjects, 2087s
+[extract] readyneuro-1520h/seed42 280/648 subjects, 2087s
+[extract] readyneuro-1520h/seed42 290/648 subjects, 2171s
+[extract] hcpya-native/seed42 290/648 subjects, 2171s
+[extract] hcpya-native/seed42 300/648 subjects, 2249s
+[extract] readyneuro-1520h/seed42 300/648 subjects, 2249s
+[extract] readyneuro-1520h/seed42 310/648 subjects, 2334s
+[extract] hcpya-native/seed42 310/648 subjects, 2334s
+[extract] hcpya-native/seed42 320/648 subjects, 2413s
+[extract] readyneuro-1520h/seed42 320/648 subjects, 2413s
+[extract] readyneuro-1520h/seed42 330/648 subjects, 2494s
+[extract] hcpya-native/seed42 330/648 subjects, 2494s
+[extract] readyneuro-1520h/seed42 340/648 subjects, 2576s
+[extract] hcpya-native/seed42 340/648 subjects, 2576s
+[extract] hcpya-native/seed42 350/648 subjects, 2637s
+[extract] readyneuro-1520h/seed42 350/648 subjects, 2637s
+[extract] hcpya-native/seed42 360/648 subjects, 2692s
+[extract] readyneuro-1520h/seed42 360/648 subjects, 2693s
+[extract] readyneuro-1520h/seed42 370/648 subjects, 2748s
+[extract] hcpya-native/seed42 370/648 subjects, 2748s
+[extract] readyneuro-1520h/seed42 380/648 subjects, 2805s
+[extract] hcpya-native/seed42 380/648 subjects, 2805s
+[extract] readyneuro-1520h/seed42 390/648 subjects, 2862s
+[extract] hcpya-native/seed42 390/648 subjects, 2862s
+[extract] readyneuro-1520h/seed42 400/648 subjects, 2919s
+[extract] hcpya-native/seed42 400/648 subjects, 2919s
+[extract] readyneuro-1520h/seed42 410/648 subjects, 2977s
+[extract] hcpya-native/seed42 410/648 subjects, 2977s
+[extract] hcpya-native/seed42 420/648 subjects, 3045s
+[extract] readyneuro-1520h/seed42 420/648 subjects, 3045s
+[extract] readyneuro-1520h/seed42 430/648 subjects, 3138s
+[extract] hcpya-native/seed42 430/648 subjects, 3138s
+[extract] readyneuro-1520h/seed42 440/648 subjects, 3230s
+[extract] hcpya-native/seed42 440/648 subjects, 3230s
+[extract] readyneuro-1520h/seed42 450/648 subjects, 3317s
+[extract] hcpya-native/seed42 450/648 subjects, 3317s
+[extract] readyneuro-1520h/seed42 460/648 subjects, 3381s
+[extract] hcpya-native/seed42 460/648 subjects, 3381s
+[extract] hcpya-native/seed42 470/648 subjects, 3444s
+[extract] readyneuro-1520h/seed42 470/648 subjects, 3444s
+[extract] readyneuro-1520h/seed42 480/648 subjects, 3509s
+[extract] hcpya-native/seed42 480/648 subjects, 3509s
+[extract] readyneuro-1520h/seed42 490/648 subjects, 3572s
+[extract] hcpya-native/seed42 490/648 subjects, 3572s
+[extract] readyneuro-1520h/seed42 500/648 subjects, 3636s
+[extract] hcpya-native/seed42 500/648 subjects, 3636s
+[extract] hcpya-native/seed42 510/648 subjects, 3729s
+[extract] readyneuro-1520h/seed42 510/648 subjects, 3729s
+[extract] readyneuro-1520h/seed42 520/648 subjects, 3849s
+[extract] hcpya-native/seed42 520/648 subjects, 3849s
+[extract] readyneuro-1520h/seed42 530/648 subjects, 3956s
+[extract] hcpya-native/seed42 530/648 subjects, 3956s
+[extract] hcpya-native/seed42 540/648 subjects, 4070s
+[extract] readyneuro-1520h/seed42 540/648 subjects, 4070s
+[extract] readyneuro-1520h/seed42 550/648 subjects, 4177s
+[extract] hcpya-native/seed42 550/648 subjects, 4177s
+[extract] hcpya-native/seed42 560/648 subjects, 4297s
+[extract] readyneuro-1520h/seed42 560/648 subjects, 4297s
+[extract] readyneuro-1520h/seed42 570/648 subjects, 4413s
+[extract] hcpya-native/seed42 570/648 subjects, 4413s
+[extract] readyneuro-1520h/seed42 580/648 subjects, 4534s
+[extract] hcpya-native/seed42 580/648 subjects, 4534s
+[extract] readyneuro-1520h/seed42 590/648 subjects, 4654s
+[extract] hcpya-native/seed42 590/648 subjects, 4654s
+[extract] hcpya-native/seed42 600/648 subjects, 4774s
+[extract] readyneuro-1520h/seed42 600/648 subjects, 4774s
+[extract] hcpya-native/seed42 610/648 subjects, 4886s
+[extract] readyneuro-1520h/seed42 610/648 subjects, 4886s
+[extract] readyneuro-1520h/seed42 620/648 subjects, 4986s
+[extract] hcpya-native/seed42 620/648 subjects, 4986s
+[extract] readyneuro-1520h/seed42 630/648 subjects, 5085s
+[extract] hcpya-native/seed42 630/648 subjects, 5085s
+[extract] hcpya-native/seed42 640/648 subjects, 5185s
+[extract] readyneuro-1520h/seed42 640/648 subjects, 5186s
+[extract] hcpya-native/seed42 648/648 subjects, 5265s
+[extract] readyneuro-1520h/seed42 648/648 subjects, 5265s
+{
+ "runtime_seconds": 5265.558311223984,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-1520h/seed42 {'checkpoint': 'readyneuro-1520h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5268.8s
+{
+ "runtime_seconds": 5265.459269046783,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:hcpya-native/seed42 {'checkpoint': 'hcpya-native/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5268.7s
+[extract] A part 1 ckpt:readyneuro-1520h/seed42 end 2026-12-11T21:12:48+09:00 rc=0
+[extract] A part 1 ckpt:readyneuro-1520h/seed43 start 2026-12-11T21:12:48+09:00
+[extract] A part 0 ckpt:hcpya-native/seed42 end 2026-12-11T21:12:48+09:00 rc=0
+[extract] canary ckpt:hcpya-native/seed42: all_bitwise=True
+[extract] A part 0 ckpt:hcpya-mni/seed42 start 2026-12-11T21:12:48+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-1520h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-1520h/seed43/config.yaml",
+ "weights_sha256": "b8f6116fbfd957a8dbca9f1b69b4c3dafd3a3ec2f90393667e6b83e9a36af7d8",
+ "weights_sha256_expected": "b8f6116fbfd957a8dbca9f1b69b4c3dafd3a3ec2f90393667e6b83e9a36af7d8",
+ "weights_lfs_oid_in_pinned_tree": "b8f6116fbfd957a8dbca9f1b69b4c3dafd3a3ec2f90393667e6b83e9a36af7d8",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-1520h/seed43 10/648 subjects, 40s
+{
+ "checkpoint": "hcpya-mni/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/config.yaml",
+ "weights_sha256": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "weights_sha256_expected": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "weights_lfs_oid_in_pinned_tree": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed42 10/648 subjects, 39s
+[extract] hcpya-mni/seed42 20/648 subjects, 77s
+[extract] readyneuro-1520h/seed43 20/648 subjects, 77s
+[extract] readyneuro-1520h/seed43 30/648 subjects, 115s
+[extract] hcpya-mni/seed42 30/648 subjects, 115s
+[extract] readyneuro-1520h/seed43 40/648 subjects, 153s
+[extract] hcpya-mni/seed42 40/648 subjects, 153s
+[extract] readyneuro-1520h/seed43 50/648 subjects, 190s
+[extract] hcpya-mni/seed42 50/648 subjects, 190s
+[extract] readyneuro-1520h/seed43 60/648 subjects, 251s
+[extract] hcpya-mni/seed42 60/648 subjects, 251s
+[extract] readyneuro-1520h/seed43 70/648 subjects, 329s
+[extract] hcpya-mni/seed42 70/648 subjects, 329s
+[extract] hcpya-mni/seed42 80/648 subjects, 414s
+[extract] readyneuro-1520h/seed43 80/648 subjects, 414s
+[extract] readyneuro-1520h/seed43 90/648 subjects, 501s
+[extract] hcpya-mni/seed42 90/648 subjects, 501s
+[extract] readyneuro-1520h/seed43 100/648 subjects, 589s
+[extract] hcpya-mni/seed42 100/648 subjects, 589s
+[extract] readyneuro-1520h/seed43 110/648 subjects, 677s
+[extract] hcpya-mni/seed42 110/648 subjects, 677s
+[extract] readyneuro-1520h/seed43 120/648 subjects, 761s
+[extract] hcpya-mni/seed42 120/648 subjects, 761s
+[extract] readyneuro-1520h/seed43 130/648 subjects, 844s
+[extract] hcpya-mni/seed42 130/648 subjects, 844s
+[extract] readyneuro-1520h/seed43 140/648 subjects, 927s
+[extract] hcpya-mni/seed42 140/648 subjects, 927s
+[extract] hcpya-mni/seed42 150/648 subjects, 1010s
+[extract] readyneuro-1520h/seed43 150/648 subjects, 1011s
+[extract] readyneuro-1520h/seed43 160/648 subjects, 1094s
+[extract] hcpya-mni/seed42 160/648 subjects, 1094s
+[extract] readyneuro-1520h/seed43 170/648 subjects, 1176s
+[extract] hcpya-mni/seed42 170/648 subjects, 1176s
+[extract] readyneuro-1520h/seed43 180/648 subjects, 1259s
+[extract] hcpya-mni/seed42 180/648 subjects, 1259s
+[extract] readyneuro-1520h/seed43 190/648 subjects, 1341s
+[extract] hcpya-mni/seed42 190/648 subjects, 1341s
+[extract] readyneuro-1520h/seed43 200/648 subjects, 1420s
+[extract] hcpya-mni/seed42 200/648 subjects, 1419s
+[extract] hcpya-mni/seed42 210/648 subjects, 1503s
+[extract] readyneuro-1520h/seed43 210/648 subjects, 1503s
+[extract] readyneuro-1520h/seed43 220/648 subjects, 1586s
+[extract] hcpya-mni/seed42 220/648 subjects, 1586s
+[extract] hcpya-mni/seed42 230/648 subjects, 1665s
+[extract] readyneuro-1520h/seed43 230/648 subjects, 1665s
+[extract] readyneuro-1520h/seed43 240/648 subjects, 1748s
+[extract] hcpya-mni/seed42 240/648 subjects, 1748s
+[extract] readyneuro-1520h/seed43 250/648 subjects, 1836s
+[extract] hcpya-mni/seed42 250/648 subjects, 1836s
+[extract] readyneuro-1520h/seed43 260/648 subjects, 1919s
+[extract] hcpya-mni/seed42 260/648 subjects, 1919s
+[extract] readyneuro-1520h/seed43 270/648 subjects, 2006s
+[extract] hcpya-mni/seed42 270/648 subjects, 2006s
+[extract] readyneuro-1520h/seed43 280/648 subjects, 2092s
+[extract] hcpya-mni/seed42 280/648 subjects, 2092s
+[extract] readyneuro-1520h/seed43 290/648 subjects, 2177s
+[extract] hcpya-mni/seed42 290/648 subjects, 2177s
+[extract] readyneuro-1520h/seed43 300/648 subjects, 2255s
+[extract] hcpya-mni/seed42 300/648 subjects, 2255s
+[extract] readyneuro-1520h/seed43 310/648 subjects, 2340s
+[extract] hcpya-mni/seed42 310/648 subjects, 2340s
+[extract] readyneuro-1520h/seed43 320/648 subjects, 2419s
+[extract] hcpya-mni/seed42 320/648 subjects, 2419s
+[extract] hcpya-mni/seed42 330/648 subjects, 2499s
+[extract] readyneuro-1520h/seed43 330/648 subjects, 2500s
+[extract] hcpya-mni/seed42 340/648 subjects, 2581s
+[extract] readyneuro-1520h/seed43 340/648 subjects, 2581s
+[extract] readyneuro-1520h/seed43 350/648 subjects, 2643s
+[extract] hcpya-mni/seed42 350/648 subjects, 2643s
+[extract] readyneuro-1520h/seed43 360/648 subjects, 2698s
+[extract] hcpya-mni/seed42 360/648 subjects, 2698s
+[extract] readyneuro-1520h/seed43 370/648 subjects, 2754s
+[extract] hcpya-mni/seed42 370/648 subjects, 2754s
+[extract] readyneuro-1520h/seed43 380/648 subjects, 2810s
+[extract] hcpya-mni/seed42 380/648 subjects, 2810s
+[extract] readyneuro-1520h/seed43 390/648 subjects, 2867s
+[extract] hcpya-mni/seed42 390/648 subjects, 2867s
+[extract] readyneuro-1520h/seed43 400/648 subjects, 2924s
+[extract] hcpya-mni/seed42 400/648 subjects, 2924s
+[extract] readyneuro-1520h/seed43 410/648 subjects, 2982s
+[extract] hcpya-mni/seed42 410/648 subjects, 2982s
+[extract] hcpya-mni/seed42 420/648 subjects, 3049s
+[extract] readyneuro-1520h/seed43 420/648 subjects, 3050s
+[extract] readyneuro-1520h/seed43 430/648 subjects, 3142s
+[extract] hcpya-mni/seed42 430/648 subjects, 3142s
+[extract] readyneuro-1520h/seed43 440/648 subjects, 3234s
+[extract] hcpya-mni/seed42 440/648 subjects, 3234s
+[extract] readyneuro-1520h/seed43 450/648 subjects, 3321s
+[extract] hcpya-mni/seed42 450/648 subjects, 3321s
+[extract] readyneuro-1520h/seed43 460/648 subjects, 3384s
+[extract] hcpya-mni/seed42 460/648 subjects, 3384s
+[extract] readyneuro-1520h/seed43 470/648 subjects, 3447s
+[extract] hcpya-mni/seed42 470/648 subjects, 3447s
+[extract] readyneuro-1520h/seed43 480/648 subjects, 3512s
+[extract] hcpya-mni/seed42 480/648 subjects, 3512s
+[extract] readyneuro-1520h/seed43 490/648 subjects, 3575s
+[extract] hcpya-mni/seed42 490/648 subjects, 3575s
+[extract] hcpya-mni/seed42 500/648 subjects, 3639s
+[extract] readyneuro-1520h/seed43 500/648 subjects, 3639s
+[extract] readyneuro-1520h/seed43 510/648 subjects, 3732s
+[extract] hcpya-mni/seed42 510/648 subjects, 3732s
+[extract] readyneuro-1520h/seed43 520/648 subjects, 3852s
+[extract] hcpya-mni/seed42 520/648 subjects, 3852s
+[extract] hcpya-mni/seed42 530/648 subjects, 3960s
+[extract] readyneuro-1520h/seed43 530/648 subjects, 3960s
+[extract] readyneuro-1520h/seed43 540/648 subjects, 4074s
+[extract] hcpya-mni/seed42 540/648 subjects, 4073s
+[extract] readyneuro-1520h/seed43 550/648 subjects, 4181s
+[extract] hcpya-mni/seed42 550/648 subjects, 4181s
+[extract] readyneuro-1520h/seed43 560/648 subjects, 4301s
+[extract] hcpya-mni/seed42 560/648 subjects, 4301s
+[extract] hcpya-mni/seed42 570/648 subjects, 4417s
+[extract] readyneuro-1520h/seed43 570/648 subjects, 4417s
+[extract] readyneuro-1520h/seed43 580/648 subjects, 4538s
+[extract] hcpya-mni/seed42 580/648 subjects, 4538s
+[extract] hcpya-mni/seed42 590/648 subjects, 4657s
+[extract] readyneuro-1520h/seed43 590/648 subjects, 4657s
+[extract] hcpya-mni/seed42 600/648 subjects, 4777s
+[extract] readyneuro-1520h/seed43 600/648 subjects, 4777s
+[extract] hcpya-mni/seed42 610/648 subjects, 4889s
+[extract] readyneuro-1520h/seed43 610/648 subjects, 4889s
+[extract] readyneuro-1520h/seed43 620/648 subjects, 4989s
+[extract] hcpya-mni/seed42 620/648 subjects, 4989s
+[extract] hcpya-mni/seed42 630/648 subjects, 5088s
+[extract] readyneuro-1520h/seed43 630/648 subjects, 5088s
+[extract] readyneuro-1520h/seed43 640/648 subjects, 5188s
+[extract] hcpya-mni/seed42 640/648 subjects, 5188s
+[extract] hcpya-mni/seed42 648/648 subjects, 5269s
+[extract] readyneuro-1520h/seed43 648/648 subjects, 5269s
+{
+ "runtime_seconds": 5268.965468883514,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-1520h/seed43 {'checkpoint': 'readyneuro-1520h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5272.2s
+{
+ "runtime_seconds": 5268.876660585403,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:hcpya-mni/seed42 {'checkpoint': 'hcpya-mni/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5272.1s
+[extract] A part 1 ckpt:readyneuro-1520h/seed43 end 2026-12-11T22:40:43+09:00 rc=0
+[extract] A part 1 ckpt:readyneuro-2984h/seed42 start 2026-12-11T22:40:43+09:00
+[extract] A part 0 ckpt:hcpya-mni/seed42 end 2026-12-11T22:40:43+09:00 rc=0
+[extract] canary ckpt:hcpya-mni/seed42: all_bitwise=True
+[extract] A part 0 ckpt:readyneuro-2984h/seed43 start 2026-12-11T22:40:43+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-2984h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed43/config.yaml",
+ "weights_sha256": "3dc7e5f8704a2d96fbdb3d8bda52ca9f36290e7f58c0705690d191b9618f4986",
+ "weights_sha256_expected": "3dc7e5f8704a2d96fbdb3d8bda52ca9f36290e7f58c0705690d191b9618f4986",
+ "weights_lfs_oid_in_pinned_tree": "3dc7e5f8704a2d96fbdb3d8bda52ca9f36290e7f58c0705690d191b9618f4986",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-2984h/seed43 10/648 subjects, 40s
+{
+ "checkpoint": "readyneuro-2984h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-2984h/seed42/config.yaml",
+ "weights_sha256": "08a914c9036dc2383b723ced4c1d2b19ec17e3ab14d95da33af323dfbebd472d",
+ "weights_sha256_expected": "08a914c9036dc2383b723ced4c1d2b19ec17e3ab14d95da33af323dfbebd472d",
+ "weights_lfs_oid_in_pinned_tree": "08a914c9036dc2383b723ced4c1d2b19ec17e3ab14d95da33af323dfbebd472d",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-2984h/seed42 10/648 subjects, 40s
+[extract] readyneuro-2984h/seed43 20/648 subjects, 78s
+[extract] readyneuro-2984h/seed42 20/648 subjects, 78s
+[extract] readyneuro-2984h/seed43 30/648 subjects, 116s
+[extract] readyneuro-2984h/seed42 30/648 subjects, 116s
+[extract] readyneuro-2984h/seed43 40/648 subjects, 153s
+[extract] readyneuro-2984h/seed42 40/648 subjects, 153s
+[extract] readyneuro-2984h/seed42 50/648 subjects, 190s
+[extract] readyneuro-2984h/seed43 50/648 subjects, 190s
+[extract] readyneuro-2984h/seed43 60/648 subjects, 250s
+[extract] readyneuro-2984h/seed42 60/648 subjects, 250s
+[extract] readyneuro-2984h/seed42 70/648 subjects, 329s
+[extract] readyneuro-2984h/seed43 70/648 subjects, 329s
+[extract] readyneuro-2984h/seed42 80/648 subjects, 413s
+[extract] readyneuro-2984h/seed43 80/648 subjects, 413s
+[extract] readyneuro-2984h/seed42 90/648 subjects, 501s
+[extract] readyneuro-2984h/seed43 90/648 subjects, 501s
+[extract] readyneuro-2984h/seed42 100/648 subjects, 589s
+[extract] readyneuro-2984h/seed43 100/648 subjects, 589s
+[extract] readyneuro-2984h/seed43 110/648 subjects, 677s
+[extract] readyneuro-2984h/seed42 110/648 subjects, 677s
+[extract] readyneuro-2984h/seed43 120/648 subjects, 763s
+[extract] readyneuro-2984h/seed42 120/648 subjects, 763s
+[extract] readyneuro-2984h/seed42 130/648 subjects, 846s
+[extract] readyneuro-2984h/seed43 130/648 subjects, 846s
+[extract] readyneuro-2984h/seed42 140/648 subjects, 929s
+[extract] readyneuro-2984h/seed43 140/648 subjects, 929s
+[extract] readyneuro-2984h/seed42 150/648 subjects, 1013s
+[extract] readyneuro-2984h/seed43 150/648 subjects, 1013s
+[extract] readyneuro-2984h/seed43 160/648 subjects, 1096s
+[extract] readyneuro-2984h/seed42 160/648 subjects, 1096s
+[extract] readyneuro-2984h/seed42 170/648 subjects, 1179s
+[extract] readyneuro-2984h/seed43 170/648 subjects, 1179s
+[extract] readyneuro-2984h/seed42 180/648 subjects, 1263s
+[extract] readyneuro-2984h/seed43 180/648 subjects, 1263s
+[extract] readyneuro-2984h/seed42 190/648 subjects, 1345s
+[extract] readyneuro-2984h/seed43 190/648 subjects, 1345s
+[extract] readyneuro-2984h/seed42 200/648 subjects, 1424s
+[extract] readyneuro-2984h/seed43 200/648 subjects, 1424s
+[extract] readyneuro-2984h/seed42 210/648 subjects, 1509s
+[extract] readyneuro-2984h/seed43 210/648 subjects, 1509s
+[extract] readyneuro-2984h/seed42 220/648 subjects, 1590s
+[extract] readyneuro-2984h/seed43 220/648 subjects, 1590s
+[extract] readyneuro-2984h/seed42 230/648 subjects, 1670s
+[extract] readyneuro-2984h/seed43 230/648 subjects, 1670s
+[extract] readyneuro-2984h/seed42 240/648 subjects, 1753s
+[extract] readyneuro-2984h/seed43 240/648 subjects, 1753s
+[extract] readyneuro-2984h/seed42 250/648 subjects, 1840s
+[extract] readyneuro-2984h/seed43 250/648 subjects, 1840s
+[extract] readyneuro-2984h/seed42 260/648 subjects, 1924s
+[extract] readyneuro-2984h/seed43 260/648 subjects, 1924s
+[extract] readyneuro-2984h/seed42 270/648 subjects, 2011s
+[extract] readyneuro-2984h/seed43 270/648 subjects, 2011s
+[extract] readyneuro-2984h/seed42 280/648 subjects, 2097s
+[extract] readyneuro-2984h/seed43 280/648 subjects, 2097s
+[extract] readyneuro-2984h/seed43 290/648 subjects, 2181s
+[extract] readyneuro-2984h/seed42 290/648 subjects, 2181s
+[extract] readyneuro-2984h/seed42 300/648 subjects, 2260s
+[extract] readyneuro-2984h/seed43 300/648 subjects, 2260s
+[extract] readyneuro-2984h/seed42 310/648 subjects, 2345s
+[extract] readyneuro-2984h/seed43 310/648 subjects, 2345s
+[extract] readyneuro-2984h/seed42 320/648 subjects, 2424s
+[extract] readyneuro-2984h/seed43 320/648 subjects, 2424s
+[extract] readyneuro-2984h/seed43 330/648 subjects, 2505s
+[extract] readyneuro-2984h/seed42 330/648 subjects, 2505s
+[extract] readyneuro-2984h/seed43 340/648 subjects, 2587s
+[extract] readyneuro-2984h/seed42 340/648 subjects, 2587s
+[extract] readyneuro-2984h/seed43 350/648 subjects, 2649s
+[extract] readyneuro-2984h/seed42 350/648 subjects, 2649s
+[extract] readyneuro-2984h/seed43 360/648 subjects, 2705s
+[extract] readyneuro-2984h/seed42 360/648 subjects, 2705s
+[extract] readyneuro-2984h/seed43 370/648 subjects, 2761s
+[extract] readyneuro-2984h/seed42 370/648 subjects, 2761s
+[extract] readyneuro-2984h/seed42 380/648 subjects, 2817s
+[extract] readyneuro-2984h/seed43 380/648 subjects, 2817s
+[extract] readyneuro-2984h/seed43 390/648 subjects, 2876s
+[extract] readyneuro-2984h/seed42 390/648 subjects, 2876s
+[extract] readyneuro-2984h/seed42 400/648 subjects, 2933s
+[extract] readyneuro-2984h/seed43 400/648 subjects, 2933s
+[extract] readyneuro-2984h/seed43 410/648 subjects, 2991s
+[extract] readyneuro-2984h/seed42 410/648 subjects, 2991s
+[extract] readyneuro-2984h/seed43 420/648 subjects, 3059s
+[extract] readyneuro-2984h/seed42 420/648 subjects, 3059s
+[extract] readyneuro-2984h/seed42 430/648 subjects, 3151s
+[extract] readyneuro-2984h/seed43 430/648 subjects, 3151s
+[extract] readyneuro-2984h/seed42 440/648 subjects, 3244s
+[extract] readyneuro-2984h/seed43 440/648 subjects, 3243s
+[extract] readyneuro-2984h/seed42 450/648 subjects, 3330s
+[extract] readyneuro-2984h/seed43 450/648 subjects, 3330s
+[extract] readyneuro-2984h/seed42 460/648 subjects, 3394s
+[extract] readyneuro-2984h/seed43 460/648 subjects, 3394s
+[extract] readyneuro-2984h/seed42 470/648 subjects, 3458s
+[extract] readyneuro-2984h/seed43 470/648 subjects, 3458s
+[extract] readyneuro-2984h/seed43 480/648 subjects, 3524s
+[extract] readyneuro-2984h/seed42 480/648 subjects, 3524s
+[extract] readyneuro-2984h/seed42 490/648 subjects, 3587s
+[extract] readyneuro-2984h/seed43 490/648 subjects, 3587s
+[extract] readyneuro-2984h/seed42 500/648 subjects, 3652s
+[extract] readyneuro-2984h/seed43 500/648 subjects, 3652s
+[extract] readyneuro-2984h/seed42 510/648 subjects, 3745s
+[extract] readyneuro-2984h/seed43 510/648 subjects, 3745s
+[extract] readyneuro-2984h/seed42 520/648 subjects, 3865s
+[extract] readyneuro-2984h/seed43 520/648 subjects, 3865s
+[extract] readyneuro-2984h/seed42 530/648 subjects, 3972s
+[extract] readyneuro-2984h/seed43 530/648 subjects, 3972s
+[extract] readyneuro-2984h/seed43 540/648 subjects, 4086s
+[extract] readyneuro-2984h/seed42 540/648 subjects, 4086s
+[extract] readyneuro-2984h/seed42 550/648 subjects, 4193s
+[extract] readyneuro-2984h/seed43 550/648 subjects, 4193s
+[extract] readyneuro-2984h/seed43 560/648 subjects, 4314s
+[extract] readyneuro-2984h/seed42 560/648 subjects, 4314s
+[extract] readyneuro-2984h/seed42 570/648 subjects, 4430s
+[extract] readyneuro-2984h/seed43 570/648 subjects, 4430s
+[extract] readyneuro-2984h/seed42 580/648 subjects, 4551s
+[extract] readyneuro-2984h/seed43 580/648 subjects, 4551s
+[extract] readyneuro-2984h/seed43 590/648 subjects, 4670s
+[extract] readyneuro-2984h/seed42 590/648 subjects, 4670s
+[extract] readyneuro-2984h/seed43 600/648 subjects, 4790s
+[extract] readyneuro-2984h/seed42 600/648 subjects, 4790s
+[extract] readyneuro-2984h/seed43 610/648 subjects, 4902s
+[extract] readyneuro-2984h/seed42 610/648 subjects, 4902s
+[extract] readyneuro-2984h/seed42 620/648 subjects, 5002s
+[extract] readyneuro-2984h/seed43 620/648 subjects, 5002s
+[extract] readyneuro-2984h/seed43 630/648 subjects, 5102s
+[extract] readyneuro-2984h/seed42 630/648 subjects, 5102s
+[extract] readyneuro-2984h/seed42 640/648 subjects, 5202s
+[extract] readyneuro-2984h/seed43 640/648 subjects, 5202s
+[extract] readyneuro-2984h/seed42 648/648 subjects, 5282s
+[extract] readyneuro-2984h/seed43 648/648 subjects, 5282s
+{
+ "runtime_seconds": 5281.956205368042,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-2984h/seed43 {'checkpoint': 'readyneuro-2984h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5285.1s
+{
+ "runtime_seconds": 5282.002347946167,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-2984h/seed42 {'checkpoint': 'readyneuro-2984h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5285.2s
+[extract] A part 0 ckpt:readyneuro-2984h/seed43 end 2026-12-12T00:08:51+09:00 rc=0
+[extract] A part 0 ckpt:readyneuro-5919h/seed43 start 2026-12-12T00:08:51+09:00
+[extract] A part 1 ckpt:readyneuro-2984h/seed42 end 2026-12-12T00:08:51+09:00 rc=0
+[extract] A part 1 ckpt:readyneuro-5919h/seed42 start 2026-12-12T00:08:51+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-5919h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed42/config.yaml",
+ "weights_sha256": "4687cd00fe98c73cd113f99ce9ddc08638cbdf8a769223223412b12b12f898e7",
+ "weights_sha256_expected": "4687cd00fe98c73cd113f99ce9ddc08638cbdf8a769223223412b12b12f898e7",
+ "weights_lfs_oid_in_pinned_tree": "4687cd00fe98c73cd113f99ce9ddc08638cbdf8a769223223412b12b12f898e7",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-5919h/seed42 10/648 subjects, 40s
+{
+ "checkpoint": "readyneuro-5919h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-5919h/seed43/config.yaml",
+ "weights_sha256": "ce5638a20709cabe47c879cffff2b8e36b881d3a3669b84630ac407afb47c423",
+ "weights_sha256_expected": "ce5638a20709cabe47c879cffff2b8e36b881d3a3669b84630ac407afb47c423",
+ "weights_lfs_oid_in_pinned_tree": "ce5638a20709cabe47c879cffff2b8e36b881d3a3669b84630ac407afb47c423",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-5919h/seed43 10/648 subjects, 40s
+[extract] readyneuro-5919h/seed42 20/648 subjects, 77s
+[extract] readyneuro-5919h/seed43 20/648 subjects, 77s
+[extract] readyneuro-5919h/seed42 30/648 subjects, 115s
+[extract] readyneuro-5919h/seed43 30/648 subjects, 115s
+[extract] readyneuro-5919h/seed43 40/648 subjects, 153s
+[extract] readyneuro-5919h/seed42 40/648 subjects, 153s
+[extract] readyneuro-5919h/seed42 50/648 subjects, 189s
+[extract] readyneuro-5919h/seed43 50/648 subjects, 189s
+[extract] readyneuro-5919h/seed42 60/648 subjects, 250s
+[extract] readyneuro-5919h/seed43 60/648 subjects, 250s
+[extract] readyneuro-5919h/seed42 70/648 subjects, 328s
+[extract] readyneuro-5919h/seed43 70/648 subjects, 328s
+[extract] readyneuro-5919h/seed42 80/648 subjects, 412s
+[extract] readyneuro-5919h/seed43 80/648 subjects, 412s
+[extract] readyneuro-5919h/seed43 90/648 subjects, 500s
+[extract] readyneuro-5919h/seed42 90/648 subjects, 500s
+[extract] readyneuro-5919h/seed43 100/648 subjects, 588s
+[extract] readyneuro-5919h/seed42 100/648 subjects, 588s
+[extract] readyneuro-5919h/seed43 110/648 subjects, 675s
+[extract] readyneuro-5919h/seed42 110/648 subjects, 675s
+[extract] readyneuro-5919h/seed42 120/648 subjects, 759s
+[extract] readyneuro-5919h/seed43 120/648 subjects, 760s
+[extract] readyneuro-5919h/seed43 130/648 subjects, 843s
+[extract] readyneuro-5919h/seed42 130/648 subjects, 843s
+[extract] readyneuro-5919h/seed42 140/648 subjects, 926s
+[extract] readyneuro-5919h/seed43 140/648 subjects, 926s
+[extract] readyneuro-5919h/seed42 150/648 subjects, 1010s
+[extract] readyneuro-5919h/seed43 150/648 subjects, 1010s
+[extract] readyneuro-5919h/seed43 160/648 subjects, 1093s
+[extract] readyneuro-5919h/seed42 160/648 subjects, 1093s
+[extract] readyneuro-5919h/seed42 170/648 subjects, 1175s
+[extract] readyneuro-5919h/seed43 170/648 subjects, 1175s
+[extract] readyneuro-5919h/seed43 180/648 subjects, 1259s
+[extract] readyneuro-5919h/seed42 180/648 subjects, 1259s
+[extract] readyneuro-5919h/seed42 190/648 subjects, 1340s
+[extract] readyneuro-5919h/seed43 190/648 subjects, 1340s
+[extract] readyneuro-5919h/seed43 200/648 subjects, 1419s
+[extract] readyneuro-5919h/seed42 200/648 subjects, 1419s
+[extract] readyneuro-5919h/seed42 210/648 subjects, 1503s
+[extract] readyneuro-5919h/seed43 210/648 subjects, 1503s
+[extract] readyneuro-5919h/seed43 220/648 subjects, 1585s
+[extract] readyneuro-5919h/seed42 220/648 subjects, 1585s
+[extract] readyneuro-5919h/seed42 230/648 subjects, 1665s
+[extract] readyneuro-5919h/seed43 230/648 subjects, 1665s
+[extract] readyneuro-5919h/seed42 240/648 subjects, 1748s
+[extract] readyneuro-5919h/seed43 240/648 subjects, 1748s
+[extract] readyneuro-5919h/seed43 250/648 subjects, 1835s
+[extract] readyneuro-5919h/seed42 250/648 subjects, 1835s
+[extract] readyneuro-5919h/seed42 260/648 subjects, 1919s
+[extract] readyneuro-5919h/seed43 260/648 subjects, 1919s
+[extract] readyneuro-5919h/seed42 270/648 subjects, 2005s
+[extract] readyneuro-5919h/seed43 270/648 subjects, 2005s
+[extract] readyneuro-5919h/seed43 280/648 subjects, 2091s
+[extract] readyneuro-5919h/seed42 280/648 subjects, 2091s
+[extract] readyneuro-5919h/seed42 290/648 subjects, 2174s
+[extract] readyneuro-5919h/seed43 290/648 subjects, 2175s
+[extract] readyneuro-5919h/seed42 300/648 subjects, 2253s
+[extract] readyneuro-5919h/seed43 300/648 subjects, 2253s
+[extract] readyneuro-5919h/seed43 310/648 subjects, 2337s
+[extract] readyneuro-5919h/seed42 310/648 subjects, 2337s
+[extract] readyneuro-5919h/seed43 320/648 subjects, 2417s
+[extract] readyneuro-5919h/seed42 320/648 subjects, 2417s
+[extract] readyneuro-5919h/seed42 330/648 subjects, 2498s
+[extract] readyneuro-5919h/seed43 330/648 subjects, 2498s
+[extract] readyneuro-5919h/seed42 340/648 subjects, 2580s
+[extract] readyneuro-5919h/seed43 340/648 subjects, 2580s
+[extract] readyneuro-5919h/seed43 350/648 subjects, 2641s
+[extract] readyneuro-5919h/seed42 350/648 subjects, 2641s
+[extract] readyneuro-5919h/seed42 360/648 subjects, 2697s
+[extract] readyneuro-5919h/seed43 360/648 subjects, 2697s
+[extract] readyneuro-5919h/seed42 370/648 subjects, 2753s
+[extract] readyneuro-5919h/seed43 370/648 subjects, 2753s
+[extract] readyneuro-5919h/seed42 380/648 subjects, 2809s
+[extract] readyneuro-5919h/seed43 380/648 subjects, 2809s
+[extract] readyneuro-5919h/seed43 390/648 subjects, 2867s
+[extract] readyneuro-5919h/seed42 390/648 subjects, 2867s
+[extract] readyneuro-5919h/seed43 400/648 subjects, 2924s
+[extract] readyneuro-5919h/seed42 400/648 subjects, 2924s
+[extract] readyneuro-5919h/seed42 410/648 subjects, 2982s
+[extract] readyneuro-5919h/seed43 410/648 subjects, 2982s
+[extract] readyneuro-5919h/seed43 420/648 subjects, 3050s
+[extract] readyneuro-5919h/seed42 420/648 subjects, 3050s
+[extract] readyneuro-5919h/seed42 430/648 subjects, 3143s
+[extract] readyneuro-5919h/seed43 430/648 subjects, 3143s
+[extract] readyneuro-5919h/seed43 440/648 subjects, 3236s
+[extract] readyneuro-5919h/seed42 440/648 subjects, 3236s
+[extract] readyneuro-5919h/seed43 450/648 subjects, 3322s
+[extract] readyneuro-5919h/seed42 450/648 subjects, 3322s
+[extract] readyneuro-5919h/seed42 460/648 subjects, 3385s
+[extract] readyneuro-5919h/seed43 460/648 subjects, 3385s
+[extract] readyneuro-5919h/seed42 470/648 subjects, 3449s
+[extract] readyneuro-5919h/seed43 470/648 subjects, 3449s
+[extract] readyneuro-5919h/seed42 480/648 subjects, 3515s
+[extract] readyneuro-5919h/seed43 480/648 subjects, 3515s
+[extract] readyneuro-5919h/seed42 490/648 subjects, 3578s
+[extract] readyneuro-5919h/seed43 490/648 subjects, 3578s
+[extract] readyneuro-5919h/seed42 500/648 subjects, 3642s
+[extract] readyneuro-5919h/seed43 500/648 subjects, 3642s
+[extract] readyneuro-5919h/seed43 510/648 subjects, 3734s
+[extract] readyneuro-5919h/seed42 510/648 subjects, 3734s
+[extract] readyneuro-5919h/seed43 520/648 subjects, 3854s
+[extract] readyneuro-5919h/seed42 520/648 subjects, 3854s
+[extract] readyneuro-5919h/seed42 530/648 subjects, 3961s
+[extract] readyneuro-5919h/seed43 530/648 subjects, 3961s
+[extract] readyneuro-5919h/seed42 540/648 subjects, 4075s
+[extract] readyneuro-5919h/seed43 540/648 subjects, 4075s
+[extract] readyneuro-5919h/seed42 550/648 subjects, 4182s
+[extract] readyneuro-5919h/seed43 550/648 subjects, 4182s
+[extract] readyneuro-5919h/seed42 560/648 subjects, 4302s
+[extract] readyneuro-5919h/seed43 560/648 subjects, 4302s
+[extract] readyneuro-5919h/seed43 570/648 subjects, 4418s
+[extract] readyneuro-5919h/seed42 570/648 subjects, 4419s
+[extract] readyneuro-5919h/seed42 580/648 subjects, 4539s
+[extract] readyneuro-5919h/seed43 580/648 subjects, 4539s
+[extract] readyneuro-5919h/seed42 590/648 subjects, 4659s
+[extract] readyneuro-5919h/seed43 590/648 subjects, 4659s
+[extract] readyneuro-5919h/seed42 600/648 subjects, 4779s
+[extract] readyneuro-5919h/seed43 600/648 subjects, 4779s
+[extract] readyneuro-5919h/seed43 610/648 subjects, 4891s
+[extract] readyneuro-5919h/seed42 610/648 subjects, 4891s
+[extract] readyneuro-5919h/seed42 620/648 subjects, 4991s
+[extract] readyneuro-5919h/seed43 620/648 subjects, 4991s
+[extract] readyneuro-5919h/seed42 630/648 subjects, 5090s
+[extract] readyneuro-5919h/seed43 630/648 subjects, 5090s
+[extract] readyneuro-5919h/seed42 640/648 subjects, 5190s
+[extract] readyneuro-5919h/seed43 640/648 subjects, 5190s
+[extract] readyneuro-5919h/seed43 648/648 subjects, 5270s
+[extract] readyneuro-5919h/seed42 648/648 subjects, 5270s
+{
+ "runtime_seconds": 5269.708119869232,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-5919h/seed42 {'checkpoint': 'readyneuro-5919h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5272.9s
+{
+ "runtime_seconds": 5269.684086799622,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-5919h/seed43 {'checkpoint': 'readyneuro-5919h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5272.9s
+[extract] A part 0 ckpt:readyneuro-5919h/seed43 end 2026-12-12T01:36:46+09:00 rc=0
+[extract] A part 0 ckpt:readyneuro-11837h/seed43 start 2026-12-12T01:36:46+09:00
+[extract] A part 1 ckpt:readyneuro-5919h/seed42 end 2026-12-12T01:36:46+09:00 rc=0
+[extract] A part 1 ckpt:readyneuro-11837h/seed42 start 2026-12-12T01:36:46+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-11837h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed42/config.yaml",
+ "weights_sha256": "b28d65e2e1ccc1952e759afcd0d5a088950f30bf24050ff68eb7bc36664f774e",
+ "weights_sha256_expected": "b28d65e2e1ccc1952e759afcd0d5a088950f30bf24050ff68eb7bc36664f774e",
+ "weights_lfs_oid_in_pinned_tree": "b28d65e2e1ccc1952e759afcd0d5a088950f30bf24050ff68eb7bc36664f774e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-11837h/seed42 10/648 subjects, 39s
+{
+ "checkpoint": "readyneuro-11837h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-11837h/seed43/config.yaml",
+ "weights_sha256": "1b0645295866811e8034accd6395c3184cc3b90ed5ef3852c53332f431817053",
+ "weights_sha256_expected": "1b0645295866811e8034accd6395c3184cc3b90ed5ef3852c53332f431817053",
+ "weights_lfs_oid_in_pinned_tree": "1b0645295866811e8034accd6395c3184cc3b90ed5ef3852c53332f431817053",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-11837h/seed43 10/648 subjects, 40s
+[extract] readyneuro-11837h/seed42 20/648 subjects, 76s
+[extract] readyneuro-11837h/seed43 20/648 subjects, 76s
+[extract] readyneuro-11837h/seed42 30/648 subjects, 115s
+[extract] readyneuro-11837h/seed43 30/648 subjects, 115s
+[extract] readyneuro-11837h/seed43 40/648 subjects, 153s
+[extract] readyneuro-11837h/seed42 40/648 subjects, 153s
+[extract] readyneuro-11837h/seed43 50/648 subjects, 189s
+[extract] readyneuro-11837h/seed42 50/648 subjects, 189s
+[extract] readyneuro-11837h/seed42 60/648 subjects, 249s
+[extract] readyneuro-11837h/seed43 60/648 subjects, 249s
+[extract] readyneuro-11837h/seed43 70/648 subjects, 327s
+[extract] readyneuro-11837h/seed42 70/648 subjects, 327s
+[extract] readyneuro-11837h/seed42 80/648 subjects, 411s
+[extract] readyneuro-11837h/seed43 80/648 subjects, 411s
+[extract] readyneuro-11837h/seed42 90/648 subjects, 498s
+[extract] readyneuro-11837h/seed43 90/648 subjects, 498s
+[extract] readyneuro-11837h/seed43 100/648 subjects, 585s
+[extract] readyneuro-11837h/seed42 100/648 subjects, 585s
+[extract] readyneuro-11837h/seed42 110/648 subjects, 673s
+[extract] readyneuro-11837h/seed43 110/648 subjects, 673s
+[extract] readyneuro-11837h/seed43 120/648 subjects, 758s
+[extract] readyneuro-11837h/seed42 120/648 subjects, 758s
+[extract] readyneuro-11837h/seed43 130/648 subjects, 841s
+[extract] readyneuro-11837h/seed42 130/648 subjects, 841s
+[extract] readyneuro-11837h/seed43 140/648 subjects, 924s
+[extract] readyneuro-11837h/seed42 140/648 subjects, 924s
+[extract] readyneuro-11837h/seed43 150/648 subjects, 1008s
+[extract] readyneuro-11837h/seed42 150/648 subjects, 1008s
+[extract] readyneuro-11837h/seed43 160/648 subjects, 1092s
+[extract] readyneuro-11837h/seed42 160/648 subjects, 1092s
+[extract] readyneuro-11837h/seed42 170/648 subjects, 1175s
+[extract] readyneuro-11837h/seed43 170/648 subjects, 1175s
+[extract] readyneuro-11837h/seed42 180/648 subjects, 1258s
+[extract] readyneuro-11837h/seed43 180/648 subjects, 1258s
+[extract] readyneuro-11837h/seed42 190/648 subjects, 1340s
+[extract] readyneuro-11837h/seed43 190/648 subjects, 1340s
+[extract] readyneuro-11837h/seed42 200/648 subjects, 1418s
+[extract] readyneuro-11837h/seed43 200/648 subjects, 1418s
+[extract] readyneuro-11837h/seed43 210/648 subjects, 1502s
+[extract] readyneuro-11837h/seed42 210/648 subjects, 1502s
+[extract] readyneuro-11837h/seed42 220/648 subjects, 1584s
+[extract] readyneuro-11837h/seed43 220/648 subjects, 1584s
+[extract] readyneuro-11837h/seed43 230/648 subjects, 1663s
+[extract] readyneuro-11837h/seed42 230/648 subjects, 1663s
+[extract] readyneuro-11837h/seed42 240/648 subjects, 1747s
+[extract] readyneuro-11837h/seed43 240/648 subjects, 1747s
+[extract] readyneuro-11837h/seed42 250/648 subjects, 1833s
+[extract] readyneuro-11837h/seed43 250/648 subjects, 1833s
+[extract] readyneuro-11837h/seed42 260/648 subjects, 1917s
+[extract] readyneuro-11837h/seed43 260/648 subjects, 1917s
+[extract] readyneuro-11837h/seed43 270/648 subjects, 2004s
+[extract] readyneuro-11837h/seed42 270/648 subjects, 2004s
+[extract] readyneuro-11837h/seed43 280/648 subjects, 2089s
+[extract] readyneuro-11837h/seed42 280/648 subjects, 2089s
+[extract] readyneuro-11837h/seed42 290/648 subjects, 2172s
+[extract] readyneuro-11837h/seed43 290/648 subjects, 2172s
+[extract] readyneuro-11837h/seed43 300/648 subjects, 2251s
+[extract] readyneuro-11837h/seed42 300/648 subjects, 2251s
+[extract] readyneuro-11837h/seed42 310/648 subjects, 2335s
+[extract] readyneuro-11837h/seed43 310/648 subjects, 2335s
+[extract] readyneuro-11837h/seed42 320/648 subjects, 2414s
+[extract] readyneuro-11837h/seed43 320/648 subjects, 2414s
+[extract] readyneuro-11837h/seed42 330/648 subjects, 2494s
+[extract] readyneuro-11837h/seed43 330/648 subjects, 2494s
+[extract] readyneuro-11837h/seed43 340/648 subjects, 2576s
+[extract] readyneuro-11837h/seed42 340/648 subjects, 2576s
+[extract] readyneuro-11837h/seed42 350/648 subjects, 2638s
+[extract] readyneuro-11837h/seed43 350/648 subjects, 2638s
+[extract] readyneuro-11837h/seed42 360/648 subjects, 2693s
+[extract] readyneuro-11837h/seed43 360/648 subjects, 2693s
+[extract] readyneuro-11837h/seed43 370/648 subjects, 2748s
+[extract] readyneuro-11837h/seed42 370/648 subjects, 2748s
+[extract] readyneuro-11837h/seed42 380/648 subjects, 2804s
+[extract] readyneuro-11837h/seed43 380/648 subjects, 2804s
+[extract] readyneuro-11837h/seed42 390/648 subjects, 2862s
+[extract] readyneuro-11837h/seed43 390/648 subjects, 2862s
+[extract] readyneuro-11837h/seed42 400/648 subjects, 2918s
+[extract] readyneuro-11837h/seed43 400/648 subjects, 2918s
+[extract] readyneuro-11837h/seed42 410/648 subjects, 2976s
+[extract] readyneuro-11837h/seed43 410/648 subjects, 2976s
+[extract] readyneuro-11837h/seed42 420/648 subjects, 3043s
+[extract] readyneuro-11837h/seed43 420/648 subjects, 3043s
+[extract] readyneuro-11837h/seed42 430/648 subjects, 3135s
+[extract] readyneuro-11837h/seed43 430/648 subjects, 3135s
+[extract] readyneuro-11837h/seed42 440/648 subjects, 3228s
+[extract] readyneuro-11837h/seed43 440/648 subjects, 3228s
+[extract] readyneuro-11837h/seed43 450/648 subjects, 3314s
+[extract] readyneuro-11837h/seed42 450/648 subjects, 3314s
+[extract] readyneuro-11837h/seed42 460/648 subjects, 3378s
+[extract] readyneuro-11837h/seed43 460/648 subjects, 3378s
+[extract] readyneuro-11837h/seed42 470/648 subjects, 3441s
+[extract] readyneuro-11837h/seed43 470/648 subjects, 3441s
+[extract] readyneuro-11837h/seed42 480/648 subjects, 3507s
+[extract] readyneuro-11837h/seed43 480/648 subjects, 3507s
+[extract] readyneuro-11837h/seed42 490/648 subjects, 3570s
+[extract] readyneuro-11837h/seed43 490/648 subjects, 3570s
+[extract] readyneuro-11837h/seed43 500/648 subjects, 3634s
+[extract] readyneuro-11837h/seed42 500/648 subjects, 3634s
+[extract] readyneuro-11837h/seed43 510/648 subjects, 3727s
+[extract] readyneuro-11837h/seed42 510/648 subjects, 3727s
+[extract] readyneuro-11837h/seed42 520/648 subjects, 3846s
+[extract] readyneuro-11837h/seed43 520/648 subjects, 3846s
+[extract] readyneuro-11837h/seed43 530/648 subjects, 3954s
+[extract] readyneuro-11837h/seed42 530/648 subjects, 3954s
+[extract] readyneuro-11837h/seed43 540/648 subjects, 4067s
+[extract] readyneuro-11837h/seed42 540/648 subjects, 4067s
+[extract] readyneuro-11837h/seed42 550/648 subjects, 4174s
+[extract] readyneuro-11837h/seed43 550/648 subjects, 4174s
+[extract] readyneuro-11837h/seed42 560/648 subjects, 4295s
+[extract] readyneuro-11837h/seed43 560/648 subjects, 4295s
+[extract] readyneuro-11837h/seed42 570/648 subjects, 4411s
+[extract] readyneuro-11837h/seed43 570/648 subjects, 4411s
+[extract] readyneuro-11837h/seed42 580/648 subjects, 4532s
+[extract] readyneuro-11837h/seed43 580/648 subjects, 4532s
+[extract] readyneuro-11837h/seed42 590/648 subjects, 4652s
+[extract] readyneuro-11837h/seed43 590/648 subjects, 4652s
+[extract] readyneuro-11837h/seed42 600/648 subjects, 4772s
+[extract] readyneuro-11837h/seed43 600/648 subjects, 4772s
+[extract] readyneuro-11837h/seed42 610/648 subjects, 4883s
+[extract] readyneuro-11837h/seed43 610/648 subjects, 4883s
+[extract] readyneuro-11837h/seed43 620/648 subjects, 4983s
+[extract] readyneuro-11837h/seed42 620/648 subjects, 4983s
+[extract] readyneuro-11837h/seed42 630/648 subjects, 5082s
+[extract] readyneuro-11837h/seed43 630/648 subjects, 5082s
+[extract] readyneuro-11837h/seed42 640/648 subjects, 5182s
+[extract] readyneuro-11837h/seed43 640/648 subjects, 5182s
+[extract] readyneuro-11837h/seed42 648/648 subjects, 5263s
+[extract] readyneuro-11837h/seed43 648/648 subjects, 5263s
+{
+ "runtime_seconds": 5262.961614847183,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-11837h/seed43 {'checkpoint': 'readyneuro-11837h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5266.2s
+{
+ "runtime_seconds": 5262.950799226761,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-11837h/seed42 {'checkpoint': 'readyneuro-11837h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5266.1s
+[extract] A part 0 ckpt:readyneuro-11837h/seed43 end 2026-12-12T03:04:35+09:00 rc=0
+[extract] A part 0 ckpt:readyneuro-22373h/seed44 start 2026-12-12T03:04:35+09:00
+[extract] A part 1 ckpt:readyneuro-11837h/seed42 end 2026-12-12T03:04:35+09:00 rc=0
+[extract] A part 1 ckpt:readyneuro-22373h/seed43 start 2026-12-12T03:04:35+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-22373h/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed43/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed43/config.yaml",
+ "weights_sha256": "38e6244b31f361b8fb51d7cae1702b24495ec5da851c253c612d07d2f85abb65",
+ "weights_sha256_expected": "38e6244b31f361b8fb51d7cae1702b24495ec5da851c253c612d07d2f85abb65",
+ "weights_lfs_oid_in_pinned_tree": "38e6244b31f361b8fb51d7cae1702b24495ec5da851c253c612d07d2f85abb65",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed43 10/648 subjects, 41s
+{
+ "checkpoint": "readyneuro-22373h/seed44",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed44/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed44/config.yaml",
+ "weights_sha256": "5a3fc45dc41dc55a824b59103caed7700cb4cb442700aac557a8b0a6618753f4",
+ "weights_sha256_expected": "5a3fc45dc41dc55a824b59103caed7700cb4cb442700aac557a8b0a6618753f4",
+ "weights_lfs_oid_in_pinned_tree": "5a3fc45dc41dc55a824b59103caed7700cb4cb442700aac557a8b0a6618753f4",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed44 10/648 subjects, 40s
+[extract] readyneuro-22373h/seed44 20/648 subjects, 78s
+[extract] readyneuro-22373h/seed43 20/648 subjects, 78s
+[extract] readyneuro-22373h/seed44 30/648 subjects, 116s
+[extract] readyneuro-22373h/seed43 30/648 subjects, 117s
+[extract] readyneuro-22373h/seed44 40/648 subjects, 154s
+[extract] readyneuro-22373h/seed43 40/648 subjects, 155s
+[extract] readyneuro-22373h/seed43 50/648 subjects, 191s
+[extract] readyneuro-22373h/seed44 50/648 subjects, 191s
+[extract] readyneuro-22373h/seed43 60/648 subjects, 252s
+[extract] readyneuro-22373h/seed44 60/648 subjects, 252s
+[extract] readyneuro-22373h/seed44 70/648 subjects, 330s
+[extract] readyneuro-22373h/seed43 70/648 subjects, 330s
+[extract] readyneuro-22373h/seed44 80/648 subjects, 414s
+[extract] readyneuro-22373h/seed43 80/648 subjects, 415s
+[extract] readyneuro-22373h/seed44 90/648 subjects, 502s
+[extract] readyneuro-22373h/seed43 90/648 subjects, 502s
+[extract] readyneuro-22373h/seed44 100/648 subjects, 590s
+[extract] readyneuro-22373h/seed43 100/648 subjects, 590s
+[extract] readyneuro-22373h/seed44 110/648 subjects, 677s
+[extract] readyneuro-22373h/seed43 110/648 subjects, 678s
+[extract] readyneuro-22373h/seed44 120/648 subjects, 761s
+[extract] readyneuro-22373h/seed43 120/648 subjects, 762s
+[extract] readyneuro-22373h/seed44 130/648 subjects, 845s
+[extract] readyneuro-22373h/seed43 130/648 subjects, 845s
+[extract] readyneuro-22373h/seed44 140/648 subjects, 928s
+[extract] readyneuro-22373h/seed43 140/648 subjects, 929s
+[extract] readyneuro-22373h/seed43 150/648 subjects, 1013s
+[extract] readyneuro-22373h/seed44 150/648 subjects, 1012s
+[extract] readyneuro-22373h/seed44 160/648 subjects, 1096s
+[extract] readyneuro-22373h/seed43 160/648 subjects, 1096s
+[extract] readyneuro-22373h/seed43 170/648 subjects, 1179s
+[extract] readyneuro-22373h/seed44 170/648 subjects, 1178s
+[extract] readyneuro-22373h/seed43 180/648 subjects, 1262s
+[extract] readyneuro-22373h/seed44 180/648 subjects, 1262s
+[extract] readyneuro-22373h/seed43 190/648 subjects, 1344s
+[extract] readyneuro-22373h/seed44 190/648 subjects, 1343s
+[extract] readyneuro-22373h/seed43 200/648 subjects, 1422s
+[extract] readyneuro-22373h/seed44 200/648 subjects, 1422s
+[extract] readyneuro-22373h/seed44 210/648 subjects, 1506s
+[extract] readyneuro-22373h/seed43 210/648 subjects, 1506s
+[extract] readyneuro-22373h/seed43 220/648 subjects, 1588s
+[extract] readyneuro-22373h/seed44 220/648 subjects, 1588s
+[extract] readyneuro-22373h/seed44 230/648 subjects, 1668s
+[extract] readyneuro-22373h/seed43 230/648 subjects, 1668s
+[extract] readyneuro-22373h/seed44 240/648 subjects, 1751s
+[extract] readyneuro-22373h/seed43 240/648 subjects, 1751s
+[extract] readyneuro-22373h/seed44 250/648 subjects, 1838s
+[extract] readyneuro-22373h/seed43 250/648 subjects, 1838s
+[extract] readyneuro-22373h/seed43 260/648 subjects, 1922s
+[extract] readyneuro-22373h/seed44 260/648 subjects, 1922s
+[extract] readyneuro-22373h/seed44 270/648 subjects, 2009s
+[extract] readyneuro-22373h/seed43 270/648 subjects, 2009s
+[extract] readyneuro-22373h/seed44 280/648 subjects, 2095s
+[extract] readyneuro-22373h/seed43 280/648 subjects, 2095s
+[extract] readyneuro-22373h/seed43 290/648 subjects, 2179s
+[extract] readyneuro-22373h/seed44 290/648 subjects, 2179s
+[extract] readyneuro-22373h/seed43 300/648 subjects, 2258s
+[extract] readyneuro-22373h/seed44 300/648 subjects, 2258s
+[extract] readyneuro-22373h/seed44 310/648 subjects, 2343s
+[extract] readyneuro-22373h/seed43 310/648 subjects, 2343s
+[extract] readyneuro-22373h/seed43 320/648 subjects, 2423s
+[extract] readyneuro-22373h/seed44 320/648 subjects, 2422s
+[extract] readyneuro-22373h/seed44 330/648 subjects, 2503s
+[extract] readyneuro-22373h/seed43 330/648 subjects, 2504s
+[extract] readyneuro-22373h/seed43 340/648 subjects, 2585s
+[extract] readyneuro-22373h/seed44 340/648 subjects, 2585s
+[extract] readyneuro-22373h/seed43 350/648 subjects, 2646s
+[extract] readyneuro-22373h/seed44 350/648 subjects, 2646s
+[extract] readyneuro-22373h/seed44 360/648 subjects, 2702s
+[extract] readyneuro-22373h/seed43 360/648 subjects, 2702s
+[extract] readyneuro-22373h/seed43 370/648 subjects, 2758s
+[extract] readyneuro-22373h/seed44 370/648 subjects, 2757s
+[extract] readyneuro-22373h/seed43 380/648 subjects, 2813s
+[extract] readyneuro-22373h/seed44 380/648 subjects, 2813s
+[extract] readyneuro-22373h/seed44 390/648 subjects, 2870s
+[extract] readyneuro-22373h/seed43 390/648 subjects, 2871s
+[extract] readyneuro-22373h/seed44 400/648 subjects, 2928s
+[extract] readyneuro-22373h/seed43 400/648 subjects, 2928s
+[extract] readyneuro-22373h/seed43 410/648 subjects, 2986s
+[extract] readyneuro-22373h/seed44 410/648 subjects, 2985s
+[extract] readyneuro-22373h/seed43 420/648 subjects, 3054s
+[extract] readyneuro-22373h/seed44 420/648 subjects, 3053s
+[extract] readyneuro-22373h/seed44 430/648 subjects, 3146s
+[extract] readyneuro-22373h/seed43 430/648 subjects, 3147s
+[extract] readyneuro-22373h/seed43 440/648 subjects, 3239s
+[extract] readyneuro-22373h/seed44 440/648 subjects, 3239s
+[extract] readyneuro-22373h/seed44 450/648 subjects, 3326s
+[extract] readyneuro-22373h/seed43 450/648 subjects, 3326s
+[extract] readyneuro-22373h/seed44 460/648 subjects, 3389s
+[extract] readyneuro-22373h/seed43 460/648 subjects, 3390s
+[extract] readyneuro-22373h/seed43 470/648 subjects, 3453s
+[extract] readyneuro-22373h/seed44 470/648 subjects, 3453s
+[extract] readyneuro-22373h/seed44 480/648 subjects, 3518s
+[extract] readyneuro-22373h/seed43 480/648 subjects, 3518s
+[extract] readyneuro-22373h/seed44 490/648 subjects, 3582s
+[extract] readyneuro-22373h/seed43 490/648 subjects, 3582s
+[extract] readyneuro-22373h/seed44 500/648 subjects, 3646s
+[extract] readyneuro-22373h/seed43 500/648 subjects, 3646s
+[extract] readyneuro-22373h/seed43 510/648 subjects, 3739s
+[extract] readyneuro-22373h/seed44 510/648 subjects, 3739s
+[extract] readyneuro-22373h/seed43 520/648 subjects, 3860s
+[extract] readyneuro-22373h/seed44 520/648 subjects, 3859s
+[extract] readyneuro-22373h/seed44 530/648 subjects, 3967s
+[extract] readyneuro-22373h/seed43 530/648 subjects, 3967s
+[extract] readyneuro-22373h/seed44 540/648 subjects, 4080s
+[extract] readyneuro-22373h/seed43 540/648 subjects, 4081s
+[extract] readyneuro-22373h/seed43 550/648 subjects, 4189s
+[extract] readyneuro-22373h/seed44 550/648 subjects, 4188s
+[extract] readyneuro-22373h/seed43 560/648 subjects, 4309s
+[extract] readyneuro-22373h/seed44 560/648 subjects, 4309s
+[extract] readyneuro-22373h/seed44 570/648 subjects, 4426s
+[extract] readyneuro-22373h/seed43 570/648 subjects, 4426s
+[extract] readyneuro-22373h/seed43 580/648 subjects, 4547s
+[extract] readyneuro-22373h/seed44 580/648 subjects, 4547s
+[extract] readyneuro-22373h/seed43 590/648 subjects, 4668s
+[extract] readyneuro-22373h/seed44 590/648 subjects, 4668s
+[extract] readyneuro-22373h/seed44 600/648 subjects, 4788s
+[extract] readyneuro-22373h/seed43 600/648 subjects, 4789s
+[extract] readyneuro-22373h/seed44 610/648 subjects, 4900s
+[extract] readyneuro-22373h/seed43 610/648 subjects, 4900s
+[extract] readyneuro-22373h/seed43 620/648 subjects, 5001s
+[extract] readyneuro-22373h/seed44 620/648 subjects, 5001s
+[extract] readyneuro-22373h/seed44 630/648 subjects, 5101s
+[extract] readyneuro-22373h/seed43 630/648 subjects, 5101s
+[extract] readyneuro-22373h/seed43 640/648 subjects, 5202s
+[extract] readyneuro-22373h/seed44 640/648 subjects, 5201s
+[extract] readyneuro-22373h/seed44 648/648 subjects, 5282s
+[extract] readyneuro-22373h/seed43 648/648 subjects, 5282s
+{
+ "runtime_seconds": 5282.32063126564,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-22373h/seed43 {'checkpoint': 'readyneuro-22373h/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5285.5s
+{
+ "runtime_seconds": 5281.916343927383,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:readyneuro-22373h/seed44 {'checkpoint': 'readyneuro-22373h/seed44', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5285.6s
+[extract] A part 0 ckpt:readyneuro-22373h/seed44 end 2026-12-12T04:32:43+09:00 rc=0
+[extract] A part 0 random:303 start 2026-12-12T04:32:43+09:00
+[extract] A part 1 ckpt:readyneuro-22373h/seed43 end 2026-12-12T04:32:43+09:00 rc=0
+[extract] A part 1 random:202 start 2026-12-12T04:32:43+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/648 subjects, 42s
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/648 subjects, 42s
+[extract] readyneuro-747h/seed42 20/648 subjects, 79s
+[extract] readyneuro-747h/seed42 20/648 subjects, 79s
+[extract] readyneuro-747h/seed42 30/648 subjects, 118s
+[extract] readyneuro-747h/seed42 30/648 subjects, 118s
+[extract] readyneuro-747h/seed42 40/648 subjects, 156s
+[extract] readyneuro-747h/seed42 40/648 subjects, 156s
+[extract] readyneuro-747h/seed42 50/648 subjects, 192s
+[extract] readyneuro-747h/seed42 50/648 subjects, 192s
+[extract] readyneuro-747h/seed42 60/648 subjects, 253s
+[extract] readyneuro-747h/seed42 60/648 subjects, 253s
+[extract] readyneuro-747h/seed42 70/648 subjects, 331s
+[extract] readyneuro-747h/seed42 70/648 subjects, 331s
+[extract] readyneuro-747h/seed42 80/648 subjects, 415s
+[extract] readyneuro-747h/seed42 80/648 subjects, 415s
+[extract] readyneuro-747h/seed42 90/648 subjects, 503s
+[extract] readyneuro-747h/seed42 90/648 subjects, 503s
+[extract] readyneuro-747h/seed42 100/648 subjects, 590s
+[extract] readyneuro-747h/seed42 100/648 subjects, 590s
+[extract] readyneuro-747h/seed42 110/648 subjects, 679s
+[extract] readyneuro-747h/seed42 110/648 subjects, 679s
+[extract] readyneuro-747h/seed42 120/648 subjects, 764s
+[extract] readyneuro-747h/seed42 120/648 subjects, 764s
+[extract] readyneuro-747h/seed42 130/648 subjects, 846s
+[extract] readyneuro-747h/seed42 130/648 subjects, 846s
+[extract] readyneuro-747h/seed42 140/648 subjects, 930s
+[extract] readyneuro-747h/seed42 140/648 subjects, 930s
+[extract] readyneuro-747h/seed42 150/648 subjects, 1013s
+[extract] readyneuro-747h/seed42 150/648 subjects, 1013s
+[extract] readyneuro-747h/seed42 160/648 subjects, 1098s
+[extract] readyneuro-747h/seed42 160/648 subjects, 1098s
+[extract] readyneuro-747h/seed42 170/648 subjects, 1180s
+[extract] readyneuro-747h/seed42 170/648 subjects, 1180s
+[extract] readyneuro-747h/seed42 180/648 subjects, 1264s
+[extract] readyneuro-747h/seed42 180/648 subjects, 1264s
+[extract] readyneuro-747h/seed42 190/648 subjects, 1345s
+[extract] readyneuro-747h/seed42 190/648 subjects, 1345s
+[extract] readyneuro-747h/seed42 200/648 subjects, 1424s
+[extract] readyneuro-747h/seed42 200/648 subjects, 1424s
+[extract] readyneuro-747h/seed42 210/648 subjects, 1508s
+[extract] readyneuro-747h/seed42 210/648 subjects, 1508s
+[extract] readyneuro-747h/seed42 220/648 subjects, 1590s
+[extract] readyneuro-747h/seed42 220/648 subjects, 1590s
+[extract] readyneuro-747h/seed42 230/648 subjects, 1670s
+[extract] readyneuro-747h/seed42 230/648 subjects, 1670s
+[extract] readyneuro-747h/seed42 240/648 subjects, 1753s
+[extract] readyneuro-747h/seed42 240/648 subjects, 1753s
+[extract] readyneuro-747h/seed42 250/648 subjects, 1840s
+[extract] readyneuro-747h/seed42 250/648 subjects, 1840s
+[extract] readyneuro-747h/seed42 260/648 subjects, 1924s
+[extract] readyneuro-747h/seed42 260/648 subjects, 1924s
+[extract] readyneuro-747h/seed42 270/648 subjects, 2011s
+[extract] readyneuro-747h/seed42 270/648 subjects, 2011s
+[extract] readyneuro-747h/seed42 280/648 subjects, 2097s
+[extract] readyneuro-747h/seed42 280/648 subjects, 2097s
+[extract] readyneuro-747h/seed42 290/648 subjects, 2181s
+[extract] readyneuro-747h/seed42 290/648 subjects, 2181s
+[extract] readyneuro-747h/seed42 300/648 subjects, 2260s
+[extract] readyneuro-747h/seed42 300/648 subjects, 2260s
+[extract] readyneuro-747h/seed42 310/648 subjects, 2345s
+[extract] readyneuro-747h/seed42 310/648 subjects, 2345s
+[extract] readyneuro-747h/seed42 320/648 subjects, 2424s
+[extract] readyneuro-747h/seed42 320/648 subjects, 2425s
+[extract] readyneuro-747h/seed42 330/648 subjects, 2505s
+[extract] readyneuro-747h/seed42 330/648 subjects, 2505s
+[extract] readyneuro-747h/seed42 340/648 subjects, 2587s
+[extract] readyneuro-747h/seed42 340/648 subjects, 2587s
+[extract] readyneuro-747h/seed42 350/648 subjects, 2649s
+[extract] readyneuro-747h/seed42 350/648 subjects, 2649s
+[extract] readyneuro-747h/seed42 360/648 subjects, 2704s
+[extract] readyneuro-747h/seed42 360/648 subjects, 2704s
+[extract] readyneuro-747h/seed42 370/648 subjects, 2760s
+[extract] readyneuro-747h/seed42 370/648 subjects, 2760s
+[extract] readyneuro-747h/seed42 380/648 subjects, 2815s
+[extract] readyneuro-747h/seed42 380/648 subjects, 2815s
+[extract] readyneuro-747h/seed42 390/648 subjects, 2873s
+[extract] readyneuro-747h/seed42 390/648 subjects, 2873s
+[extract] readyneuro-747h/seed42 400/648 subjects, 2930s
+[extract] readyneuro-747h/seed42 400/648 subjects, 2930s
+[extract] readyneuro-747h/seed42 410/648 subjects, 2987s
+[extract] readyneuro-747h/seed42 410/648 subjects, 2987s
+[extract] readyneuro-747h/seed42 420/648 subjects, 3055s
+[extract] readyneuro-747h/seed42 420/648 subjects, 3055s
+[extract] readyneuro-747h/seed42 430/648 subjects, 3147s
+[extract] readyneuro-747h/seed42 430/648 subjects, 3147s
+[extract] readyneuro-747h/seed42 440/648 subjects, 3239s
+[extract] readyneuro-747h/seed42 440/648 subjects, 3239s
+[extract] readyneuro-747h/seed42 450/648 subjects, 3326s
+[extract] readyneuro-747h/seed42 450/648 subjects, 3326s
+[extract] readyneuro-747h/seed42 460/648 subjects, 3390s
+[extract] readyneuro-747h/seed42 460/648 subjects, 3390s
+[extract] readyneuro-747h/seed42 470/648 subjects, 3453s
+[extract] readyneuro-747h/seed42 470/648 subjects, 3453s
+[extract] readyneuro-747h/seed42 480/648 subjects, 3518s
+[extract] readyneuro-747h/seed42 480/648 subjects, 3519s
+[extract] readyneuro-747h/seed42 490/648 subjects, 3582s
+[extract] readyneuro-747h/seed42 490/648 subjects, 3582s
+[extract] readyneuro-747h/seed42 500/648 subjects, 3647s
+[extract] readyneuro-747h/seed42 500/648 subjects, 3647s
+[extract] readyneuro-747h/seed42 510/648 subjects, 3740s
+[extract] readyneuro-747h/seed42 510/648 subjects, 3740s
+[extract] readyneuro-747h/seed42 520/648 subjects, 3860s
+[extract] readyneuro-747h/seed42 520/648 subjects, 3860s
+[extract] readyneuro-747h/seed42 530/648 subjects, 3967s
+[extract] readyneuro-747h/seed42 530/648 subjects, 3967s
+[extract] readyneuro-747h/seed42 540/648 subjects, 4081s
+[extract] readyneuro-747h/seed42 540/648 subjects, 4081s
+[extract] readyneuro-747h/seed42 550/648 subjects, 4188s
+[extract] readyneuro-747h/seed42 550/648 subjects, 4188s
+[extract] readyneuro-747h/seed42 560/648 subjects, 4308s
+[extract] readyneuro-747h/seed42 560/648 subjects, 4308s
+[extract] readyneuro-747h/seed42 570/648 subjects, 4425s
+[extract] readyneuro-747h/seed42 570/648 subjects, 4425s
+[extract] readyneuro-747h/seed42 580/648 subjects, 4545s
+[extract] readyneuro-747h/seed42 580/648 subjects, 4545s
+[extract] readyneuro-747h/seed42 590/648 subjects, 4665s
+[extract] readyneuro-747h/seed42 590/648 subjects, 4665s
+[extract] readyneuro-747h/seed42 600/648 subjects, 4785s
+[extract] readyneuro-747h/seed42 600/648 subjects, 4785s
+[extract] readyneuro-747h/seed42 610/648 subjects, 4896s
+[extract] readyneuro-747h/seed42 610/648 subjects, 4896s
+[extract] readyneuro-747h/seed42 620/648 subjects, 4996s
+[extract] readyneuro-747h/seed42 620/648 subjects, 4996s
+[extract] readyneuro-747h/seed42 630/648 subjects, 5095s
+[extract] readyneuro-747h/seed42 630/648 subjects, 5096s
+[extract] readyneuro-747h/seed42 640/648 subjects, 5195s
+[extract] readyneuro-747h/seed42 640/648 subjects, 5195s
+[extract] readyneuro-747h/seed42 648/648 subjects, 5275s
+[extract] readyneuro-747h/seed42 648/648 subjects, 5275s
+{
+ "runtime_seconds": 5275.517977952957,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A random:202 {'seed': 202, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '654240538fe28ca56b23cc9d57254777fb0ec268c9b1daf098a55206505b9e8a', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 5278.7s
+{
+ "runtime_seconds": 5275.530179262161,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A random:303 {'seed': 303, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '57b6ca9e0aa55bf984fb405c50cf3620d030c88604e3ba465566bb69c7442fff', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 5278.7s
+[extract] A part 0 random:303 end 2026-12-12T06:00:44+09:00 rc=0
+[extract] A part 0 random:505 start 2026-12-12T06:00:44+09:00
+[extract] A part 1 random:202 end 2026-12-12T06:00:44+09:00 rc=0
+[extract] A part 1 random:404 start 2026-12-12T06:00:44+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/648 subjects, 41s
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 10/648 subjects, 41s
+[extract] readyneuro-747h/seed42 20/648 subjects, 78s
+[extract] readyneuro-747h/seed42 20/648 subjects, 78s
+[extract] readyneuro-747h/seed42 30/648 subjects, 117s
+[extract] readyneuro-747h/seed42 30/648 subjects, 117s
+[extract] readyneuro-747h/seed42 40/648 subjects, 154s
+[extract] readyneuro-747h/seed42 40/648 subjects, 154s
+[extract] readyneuro-747h/seed42 50/648 subjects, 191s
+[extract] readyneuro-747h/seed42 50/648 subjects, 191s
+[extract] readyneuro-747h/seed42 60/648 subjects, 252s
+[extract] readyneuro-747h/seed42 60/648 subjects, 252s
+[extract] readyneuro-747h/seed42 70/648 subjects, 330s
+[extract] readyneuro-747h/seed42 70/648 subjects, 330s
+[extract] readyneuro-747h/seed42 80/648 subjects, 414s
+[extract] readyneuro-747h/seed42 80/648 subjects, 414s
+[extract] readyneuro-747h/seed42 90/648 subjects, 502s
+[extract] readyneuro-747h/seed42 90/648 subjects, 502s
+[extract] readyneuro-747h/seed42 100/648 subjects, 589s
+[extract] readyneuro-747h/seed42 100/648 subjects, 589s
+[extract] readyneuro-747h/seed42 110/648 subjects, 677s
+[extract] readyneuro-747h/seed42 110/648 subjects, 677s
+[extract] readyneuro-747h/seed42 120/648 subjects, 761s
+[extract] readyneuro-747h/seed42 120/648 subjects, 761s
+[extract] readyneuro-747h/seed42 130/648 subjects, 844s
+[extract] readyneuro-747h/seed42 130/648 subjects, 844s
+[extract] readyneuro-747h/seed42 140/648 subjects, 927s
+[extract] readyneuro-747h/seed42 140/648 subjects, 927s
+[extract] readyneuro-747h/seed42 150/648 subjects, 1010s
+[extract] readyneuro-747h/seed42 150/648 subjects, 1010s
+[extract] readyneuro-747h/seed42 160/648 subjects, 1094s
+[extract] readyneuro-747h/seed42 160/648 subjects, 1094s
+[extract] readyneuro-747h/seed42 170/648 subjects, 1175s
+[extract] readyneuro-747h/seed42 170/648 subjects, 1175s
+[extract] readyneuro-747h/seed42 180/648 subjects, 1258s
+[extract] readyneuro-747h/seed42 180/648 subjects, 1258s
+[extract] readyneuro-747h/seed42 190/648 subjects, 1339s
+[extract] readyneuro-747h/seed42 190/648 subjects, 1340s
+[extract] readyneuro-747h/seed42 200/648 subjects, 1418s
+[extract] readyneuro-747h/seed42 200/648 subjects, 1418s
+[extract] readyneuro-747h/seed42 210/648 subjects, 1502s
+[extract] readyneuro-747h/seed42 210/648 subjects, 1502s
+[extract] readyneuro-747h/seed42 220/648 subjects, 1584s
+[extract] readyneuro-747h/seed42 220/648 subjects, 1584s
+[extract] readyneuro-747h/seed42 230/648 subjects, 1664s
+[extract] readyneuro-747h/seed42 230/648 subjects, 1664s
+[extract] readyneuro-747h/seed42 240/648 subjects, 1747s
+[extract] readyneuro-747h/seed42 240/648 subjects, 1747s
+[extract] readyneuro-747h/seed42 250/648 subjects, 1834s
+[extract] readyneuro-747h/seed42 250/648 subjects, 1834s
+[extract] readyneuro-747h/seed42 260/648 subjects, 1918s
+[extract] readyneuro-747h/seed42 260/648 subjects, 1918s
+[extract] readyneuro-747h/seed42 270/648 subjects, 2004s
+[extract] readyneuro-747h/seed42 270/648 subjects, 2004s
+[extract] readyneuro-747h/seed42 280/648 subjects, 2089s
+[extract] readyneuro-747h/seed42 280/648 subjects, 2089s
+[extract] readyneuro-747h/seed42 290/648 subjects, 2174s
+[extract] readyneuro-747h/seed42 290/648 subjects, 2174s
+[extract] readyneuro-747h/seed42 300/648 subjects, 2252s
+[extract] readyneuro-747h/seed42 300/648 subjects, 2252s
+[extract] readyneuro-747h/seed42 310/648 subjects, 2337s
+[extract] readyneuro-747h/seed42 310/648 subjects, 2337s
+[extract] readyneuro-747h/seed42 320/648 subjects, 2417s
+[extract] readyneuro-747h/seed42 320/648 subjects, 2417s
+[extract] readyneuro-747h/seed42 330/648 subjects, 2497s
+[extract] readyneuro-747h/seed42 330/648 subjects, 2497s
+[extract] readyneuro-747h/seed42 340/648 subjects, 2579s
+[extract] readyneuro-747h/seed42 340/648 subjects, 2579s
+[extract] readyneuro-747h/seed42 350/648 subjects, 2640s
+[extract] readyneuro-747h/seed42 350/648 subjects, 2640s
+[extract] readyneuro-747h/seed42 360/648 subjects, 2696s
+[extract] readyneuro-747h/seed42 360/648 subjects, 2696s
+[extract] readyneuro-747h/seed42 370/648 subjects, 2752s
+[extract] readyneuro-747h/seed42 370/648 subjects, 2752s
+[extract] readyneuro-747h/seed42 380/648 subjects, 2807s
+[extract] readyneuro-747h/seed42 380/648 subjects, 2807s
+[extract] readyneuro-747h/seed42 390/648 subjects, 2865s
+[extract] readyneuro-747h/seed42 390/648 subjects, 2865s
+[extract] readyneuro-747h/seed42 400/648 subjects, 2922s
+[extract] readyneuro-747h/seed42 400/648 subjects, 2922s
+[extract] readyneuro-747h/seed42 410/648 subjects, 2980s
+[extract] readyneuro-747h/seed42 410/648 subjects, 2980s
+[extract] readyneuro-747h/seed42 420/648 subjects, 3048s
+[extract] readyneuro-747h/seed42 420/648 subjects, 3048s
+[extract] readyneuro-747h/seed42 430/648 subjects, 3140s
+[extract] readyneuro-747h/seed42 430/648 subjects, 3140s
+[extract] readyneuro-747h/seed42 440/648 subjects, 3233s
+[extract] readyneuro-747h/seed42 440/648 subjects, 3233s
+[extract] readyneuro-747h/seed42 450/648 subjects, 3319s
+[extract] readyneuro-747h/seed42 450/648 subjects, 3319s
+[extract] readyneuro-747h/seed42 460/648 subjects, 3383s
+[extract] readyneuro-747h/seed42 460/648 subjects, 3383s
+[extract] readyneuro-747h/seed42 470/648 subjects, 3446s
+[extract] readyneuro-747h/seed42 470/648 subjects, 3446s
+[extract] readyneuro-747h/seed42 480/648 subjects, 3512s
+[extract] readyneuro-747h/seed42 480/648 subjects, 3512s
+[extract] readyneuro-747h/seed42 490/648 subjects, 3576s
+[extract] readyneuro-747h/seed42 490/648 subjects, 3576s
+[extract] readyneuro-747h/seed42 500/648 subjects, 3640s
+[extract] readyneuro-747h/seed42 500/648 subjects, 3640s
+[extract] readyneuro-747h/seed42 510/648 subjects, 3733s
+[extract] readyneuro-747h/seed42 510/648 subjects, 3734s
+[extract] readyneuro-747h/seed42 520/648 subjects, 3854s
+[extract] readyneuro-747h/seed42 520/648 subjects, 3854s
+[extract] readyneuro-747h/seed42 530/648 subjects, 3961s
+[extract] readyneuro-747h/seed42 530/648 subjects, 3961s
+[extract] readyneuro-747h/seed42 540/648 subjects, 4074s
+[extract] readyneuro-747h/seed42 540/648 subjects, 4074s
+[extract] readyneuro-747h/seed42 550/648 subjects, 4181s
+[extract] readyneuro-747h/seed42 550/648 subjects, 4181s
+[extract] readyneuro-747h/seed42 560/648 subjects, 4301s
+[extract] readyneuro-747h/seed42 560/648 subjects, 4301s
+[extract] readyneuro-747h/seed42 570/648 subjects, 4418s
+[extract] readyneuro-747h/seed42 570/648 subjects, 4418s
+[extract] readyneuro-747h/seed42 580/648 subjects, 4538s
+[extract] readyneuro-747h/seed42 580/648 subjects, 4538s
+[extract] readyneuro-747h/seed42 590/648 subjects, 4658s
+[extract] readyneuro-747h/seed42 590/648 subjects, 4658s
+[extract] readyneuro-747h/seed42 600/648 subjects, 4777s
+[extract] readyneuro-747h/seed42 600/648 subjects, 4777s
+[extract] readyneuro-747h/seed42 610/648 subjects, 4889s
+[extract] readyneuro-747h/seed42 610/648 subjects, 4889s
+[extract] readyneuro-747h/seed42 620/648 subjects, 4989s
+[extract] readyneuro-747h/seed42 620/648 subjects, 4989s
+[extract] readyneuro-747h/seed42 630/648 subjects, 5088s
+[extract] readyneuro-747h/seed42 630/648 subjects, 5088s
+[extract] readyneuro-747h/seed42 640/648 subjects, 5188s
+[extract] readyneuro-747h/seed42 640/648 subjects, 5188s
+[extract] readyneuro-747h/seed42 648/648 subjects, 5268s
+[extract] readyneuro-747h/seed42 648/648 subjects, 5268s
+{
+ "runtime_seconds": 5268.498859405518,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A random:404 {'seed': 404, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': 'b695d872cfe6c6c1b84d0835d1e7c1f8fbb28af94d7ed7dbfec8355c7a8e12ea', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 5271.7s
+{
+ "runtime_seconds": 5268.55048251152,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A random:505 {'seed': 505, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '3fdc14b9326ac15606a5a9f786109da9b1ccbe457ae6535f1a890352a5a5c6e5', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 5271.8s
+[extract] A part 0 random:505 end 2026-12-12T07:28:38+09:00 rc=0
+[extract] A part 0 ckpt:hcpya-native/seed44 start 2026-12-12T07:28:38+09:00
+[extract] A part 1 random:404 end 2026-12-12T07:28:38+09:00 rc=0
+[extract] A part 1 ckpt:hcpya-native/seed43 start 2026-12-12T07:28:38+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-native/seed44",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed44/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed44/config.yaml",
+ "weights_sha256": "799bd55ed0a6820bd164f5e83f6d37dd4cb0f98259cc897b9333cf44398f647d",
+ "weights_sha256_expected": "799bd55ed0a6820bd164f5e83f6d37dd4cb0f98259cc897b9333cf44398f647d",
+ "weights_lfs_oid_in_pinned_tree": "799bd55ed0a6820bd164f5e83f6d37dd4cb0f98259cc897b9333cf44398f647d",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed44 10/648 subjects, 40s
+{
+ "checkpoint": "hcpya-native/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed43/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed43/config.yaml",
+ "weights_sha256": "1c3962718e8b40f26e1de00cc68a16616f0a8a6de7ee3e82f70765c0334e8cfc",
+ "weights_sha256_expected": "1c3962718e8b40f26e1de00cc68a16616f0a8a6de7ee3e82f70765c0334e8cfc",
+ "weights_lfs_oid_in_pinned_tree": "1c3962718e8b40f26e1de00cc68a16616f0a8a6de7ee3e82f70765c0334e8cfc",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed43 10/648 subjects, 40s
+[extract] hcpya-native/seed43 20/648 subjects, 77s
+[extract] hcpya-native/seed44 20/648 subjects, 77s
+[extract] hcpya-native/seed44 30/648 subjects, 115s
+[extract] hcpya-native/seed43 30/648 subjects, 115s
+[extract] hcpya-native/seed44 40/648 subjects, 153s
+[extract] hcpya-native/seed43 40/648 subjects, 153s
+[extract] hcpya-native/seed44 50/648 subjects, 190s
+[extract] hcpya-native/seed43 50/648 subjects, 190s
+[extract] hcpya-native/seed44 60/648 subjects, 251s
+[extract] hcpya-native/seed43 60/648 subjects, 252s
+[extract] hcpya-native/seed44 70/648 subjects, 330s
+[extract] hcpya-native/seed43 70/648 subjects, 330s
+[extract] hcpya-native/seed43 80/648 subjects, 415s
+[extract] hcpya-native/seed44 80/648 subjects, 415s
+[extract] hcpya-native/seed44 90/648 subjects, 503s
+[extract] hcpya-native/seed43 90/648 subjects, 503s
+[extract] hcpya-native/seed44 100/648 subjects, 591s
+[extract] hcpya-native/seed43 100/648 subjects, 591s
+[extract] hcpya-native/seed43 110/648 subjects, 679s
+[extract] hcpya-native/seed44 110/648 subjects, 679s
+[extract] hcpya-native/seed43 120/648 subjects, 764s
+[extract] hcpya-native/seed44 120/648 subjects, 764s
+[extract] hcpya-native/seed44 130/648 subjects, 847s
+[extract] hcpya-native/seed43 130/648 subjects, 847s
+[extract] hcpya-native/seed44 140/648 subjects, 930s
+[extract] hcpya-native/seed43 140/648 subjects, 930s
+[extract] hcpya-native/seed43 150/648 subjects, 1014s
+[extract] hcpya-native/seed44 150/648 subjects, 1014s
+[extract] hcpya-native/seed43 160/648 subjects, 1097s
+[extract] hcpya-native/seed44 160/648 subjects, 1097s
+[extract] hcpya-native/seed43 170/648 subjects, 1179s
+[extract] hcpya-native/seed44 170/648 subjects, 1179s
+[extract] hcpya-native/seed44 180/648 subjects, 1263s
+[extract] hcpya-native/seed43 180/648 subjects, 1263s
+[extract] hcpya-native/seed43 190/648 subjects, 1344s
+[extract] hcpya-native/seed44 190/648 subjects, 1344s
+[extract] hcpya-native/seed44 200/648 subjects, 1423s
+[extract] hcpya-native/seed43 200/648 subjects, 1423s
+[extract] hcpya-native/seed44 210/648 subjects, 1507s
+[extract] hcpya-native/seed43 210/648 subjects, 1507s
+[extract] hcpya-native/seed43 220/648 subjects, 1589s
+[extract] hcpya-native/seed44 220/648 subjects, 1588s
+[extract] hcpya-native/seed43 230/648 subjects, 1668s
+[extract] hcpya-native/seed44 230/648 subjects, 1668s
+[extract] hcpya-native/seed44 240/648 subjects, 1751s
+[extract] hcpya-native/seed43 240/648 subjects, 1751s
+[extract] hcpya-native/seed44 250/648 subjects, 1837s
+[extract] hcpya-native/seed43 250/648 subjects, 1837s
+[extract] hcpya-native/seed44 260/648 subjects, 1921s
+[extract] hcpya-native/seed43 260/648 subjects, 1921s
+[extract] hcpya-native/seed43 270/648 subjects, 2007s
+[extract] hcpya-native/seed44 270/648 subjects, 2007s
+[extract] hcpya-native/seed44 280/648 subjects, 2092s
+[extract] hcpya-native/seed43 280/648 subjects, 2092s
+[extract] hcpya-native/seed44 290/648 subjects, 2175s
+[extract] hcpya-native/seed43 290/648 subjects, 2176s
+[extract] hcpya-native/seed44 300/648 subjects, 2254s
+[extract] hcpya-native/seed43 300/648 subjects, 2254s
+[extract] hcpya-native/seed44 310/648 subjects, 2338s
+[extract] hcpya-native/seed43 310/648 subjects, 2339s
+[extract] hcpya-native/seed44 320/648 subjects, 2417s
+[extract] hcpya-native/seed43 320/648 subjects, 2418s
+[extract] hcpya-native/seed43 330/648 subjects, 2499s
+[extract] hcpya-native/seed44 330/648 subjects, 2499s
+[extract] hcpya-native/seed44 340/648 subjects, 2579s
+[extract] hcpya-native/seed43 340/648 subjects, 2579s
+[extract] hcpya-native/seed43 350/648 subjects, 2641s
+[extract] hcpya-native/seed44 350/648 subjects, 2640s
+[extract] hcpya-native/seed43 360/648 subjects, 2696s
+[extract] hcpya-native/seed44 360/648 subjects, 2696s
+[extract] hcpya-native/seed43 370/648 subjects, 2751s
+[extract] hcpya-native/seed44 370/648 subjects, 2751s
+[extract] hcpya-native/seed43 380/648 subjects, 2807s
+[extract] hcpya-native/seed44 380/648 subjects, 2807s
+[extract] hcpya-native/seed43 390/648 subjects, 2865s
+[extract] hcpya-native/seed44 390/648 subjects, 2864s
+[extract] hcpya-native/seed43 400/648 subjects, 2922s
+[extract] hcpya-native/seed44 400/648 subjects, 2922s
+[extract] hcpya-native/seed44 410/648 subjects, 2979s
+[extract] hcpya-native/seed43 410/648 subjects, 2979s
+[extract] hcpya-native/seed43 420/648 subjects, 3047s
+[extract] hcpya-native/seed44 420/648 subjects, 3047s
+[extract] hcpya-native/seed43 430/648 subjects, 3139s
+[extract] hcpya-native/seed44 430/648 subjects, 3139s
+[extract] hcpya-native/seed44 440/648 subjects, 3231s
+[extract] hcpya-native/seed43 440/648 subjects, 3232s
+[extract] hcpya-native/seed44 450/648 subjects, 3318s
+[extract] hcpya-native/seed43 450/648 subjects, 3318s
+[extract] hcpya-native/seed44 460/648 subjects, 3382s
+[extract] hcpya-native/seed43 460/648 subjects, 3382s
+[extract] hcpya-native/seed44 470/648 subjects, 3445s
+[extract] hcpya-native/seed43 470/648 subjects, 3445s
+[extract] hcpya-native/seed44 480/648 subjects, 3510s
+[extract] hcpya-native/seed43 480/648 subjects, 3510s
+[extract] hcpya-native/seed44 490/648 subjects, 3574s
+[extract] hcpya-native/seed43 490/648 subjects, 3574s
+[extract] hcpya-native/seed43 500/648 subjects, 3639s
+[extract] hcpya-native/seed44 500/648 subjects, 3639s
+[extract] hcpya-native/seed44 510/648 subjects, 3732s
+[extract] hcpya-native/seed43 510/648 subjects, 3732s
+[extract] hcpya-native/seed44 520/648 subjects, 3851s
+[extract] hcpya-native/seed43 520/648 subjects, 3851s
+[extract] hcpya-native/seed43 530/648 subjects, 3959s
+[extract] hcpya-native/seed44 530/648 subjects, 3959s
+[extract] hcpya-native/seed44 540/648 subjects, 4073s
+[extract] hcpya-native/seed43 540/648 subjects, 4073s
+[extract] hcpya-native/seed44 550/648 subjects, 4180s
+[extract] hcpya-native/seed43 550/648 subjects, 4180s
+[extract] hcpya-native/seed43 560/648 subjects, 4300s
+[extract] hcpya-native/seed44 560/648 subjects, 4300s
+[extract] hcpya-native/seed44 570/648 subjects, 4417s
+[extract] hcpya-native/seed43 570/648 subjects, 4417s
+[extract] hcpya-native/seed43 580/648 subjects, 4537s
+[extract] hcpya-native/seed44 580/648 subjects, 4537s
+[extract] hcpya-native/seed44 590/648 subjects, 4657s
+[extract] hcpya-native/seed43 590/648 subjects, 4657s
+[extract] hcpya-native/seed43 600/648 subjects, 4776s
+[extract] hcpya-native/seed44 600/648 subjects, 4776s
+[extract] hcpya-native/seed44 610/648 subjects, 4888s
+[extract] hcpya-native/seed43 610/648 subjects, 4888s
+[extract] hcpya-native/seed43 620/648 subjects, 4988s
+[extract] hcpya-native/seed44 620/648 subjects, 4988s
+[extract] hcpya-native/seed43 630/648 subjects, 5088s
+[extract] hcpya-native/seed44 630/648 subjects, 5088s
+[extract] hcpya-native/seed43 640/648 subjects, 5188s
+[extract] hcpya-native/seed44 640/648 subjects, 5188s
+[extract] hcpya-native/seed43 648/648 subjects, 5268s
+[extract] hcpya-native/seed44 648/648 subjects, 5268s
+{
+ "runtime_seconds": 5268.232579708099,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:hcpya-native/seed44 {'checkpoint': 'hcpya-native/seed44', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5272.3s
+{
+ "runtime_seconds": 5268.35572218895,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:hcpya-native/seed43 {'checkpoint': 'hcpya-native/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5272.3s
+[extract] A part 1 ckpt:hcpya-native/seed43 end 2026-12-12T08:56:33+09:00 rc=0
+[extract] A part 1 ckpt:hcpya-mni/seed43 start 2026-12-12T08:56:33+09:00
+[extract] A part 0 ckpt:hcpya-native/seed44 end 2026-12-12T08:56:33+09:00 rc=0
+[extract] A part 0 ckpt:hcpya-mni/seed44 start 2026-12-12T08:56:33+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-mni/seed44",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed44/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed44/config.yaml",
+ "weights_sha256": "10c1045d8bbb2c190437915cd63a0b3f99c12f536f72bee7286b9281fdd20a61",
+ "weights_sha256_expected": "10c1045d8bbb2c190437915cd63a0b3f99c12f536f72bee7286b9281fdd20a61",
+ "weights_lfs_oid_in_pinned_tree": "10c1045d8bbb2c190437915cd63a0b3f99c12f536f72bee7286b9281fdd20a61",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed44 10/648 subjects, 40s
+{
+ "checkpoint": "hcpya-mni/seed43",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed43/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed43/config.yaml",
+ "weights_sha256": "232d14f8bd34268dc0aa47ca335e6afe374b4879d33e36c004b24293526dfa77",
+ "weights_sha256_expected": "232d14f8bd34268dc0aa47ca335e6afe374b4879d33e36c004b24293526dfa77",
+ "weights_lfs_oid_in_pinned_tree": "232d14f8bd34268dc0aa47ca335e6afe374b4879d33e36c004b24293526dfa77",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed43 10/648 subjects, 39s
+[extract] hcpya-mni/seed43 20/648 subjects, 76s
+[extract] hcpya-mni/seed44 20/648 subjects, 77s
+[extract] hcpya-mni/seed43 30/648 subjects, 114s
+[extract] hcpya-mni/seed44 30/648 subjects, 114s
+[extract] hcpya-mni/seed43 40/648 subjects, 152s
+[extract] hcpya-mni/seed44 40/648 subjects, 153s
+[extract] hcpya-mni/seed44 50/648 subjects, 190s
+[extract] hcpya-mni/seed43 50/648 subjects, 189s
+[extract] hcpya-mni/seed43 60/648 subjects, 251s
+[extract] hcpya-mni/seed44 60/648 subjects, 251s
+[extract] hcpya-mni/seed44 70/648 subjects, 330s
+[extract] hcpya-mni/seed43 70/648 subjects, 329s
+[extract] hcpya-mni/seed44 80/648 subjects, 414s
+[extract] hcpya-mni/seed43 80/648 subjects, 413s
+[extract] hcpya-mni/seed43 90/648 subjects, 501s
+[extract] hcpya-mni/seed44 90/648 subjects, 501s
+[extract] hcpya-mni/seed43 100/648 subjects, 589s
+[extract] hcpya-mni/seed44 100/648 subjects, 589s
+[extract] hcpya-mni/seed44 110/648 subjects, 677s
+[extract] hcpya-mni/seed43 110/648 subjects, 677s
+[extract] hcpya-mni/seed44 120/648 subjects, 762s
+[extract] hcpya-mni/seed43 120/648 subjects, 761s
+[extract] hcpya-mni/seed43 130/648 subjects, 843s
+[extract] hcpya-mni/seed44 130/648 subjects, 844s
+[extract] hcpya-mni/seed43 140/648 subjects, 927s
+[extract] hcpya-mni/seed44 140/648 subjects, 927s
+[extract] hcpya-mni/seed44 150/648 subjects, 1011s
+[extract] hcpya-mni/seed43 150/648 subjects, 1011s
+[extract] hcpya-mni/seed43 160/648 subjects, 1094s
+[extract] hcpya-mni/seed44 160/648 subjects, 1094s
+[extract] hcpya-mni/seed44 170/648 subjects, 1176s
+[extract] hcpya-mni/seed43 170/648 subjects, 1176s
+[extract] hcpya-mni/seed44 180/648 subjects, 1259s
+[extract] hcpya-mni/seed43 180/648 subjects, 1259s
+[extract] hcpya-mni/seed44 190/648 subjects, 1341s
+[extract] hcpya-mni/seed43 190/648 subjects, 1341s
+[extract] hcpya-mni/seed44 200/648 subjects, 1420s
+[extract] hcpya-mni/seed43 200/648 subjects, 1419s
+[extract] hcpya-mni/seed44 210/648 subjects, 1504s
+[extract] hcpya-mni/seed43 210/648 subjects, 1504s
+[extract] hcpya-mni/seed43 220/648 subjects, 1586s
+[extract] hcpya-mni/seed44 220/648 subjects, 1587s
+[extract] hcpya-mni/seed43 230/648 subjects, 1666s
+[extract] hcpya-mni/seed44 230/648 subjects, 1667s
+[extract] hcpya-mni/seed43 240/648 subjects, 1750s
+[extract] hcpya-mni/seed44 240/648 subjects, 1750s
+[extract] hcpya-mni/seed43 250/648 subjects, 1837s
+[extract] hcpya-mni/seed44 250/648 subjects, 1837s
+[extract] hcpya-mni/seed44 260/648 subjects, 1921s
+[extract] hcpya-mni/seed43 260/648 subjects, 1920s
+[extract] hcpya-mni/seed43 270/648 subjects, 2007s
+[extract] hcpya-mni/seed44 270/648 subjects, 2007s
+[extract] hcpya-mni/seed43 280/648 subjects, 2091s
+[extract] hcpya-mni/seed44 280/648 subjects, 2092s
+[extract] hcpya-mni/seed43 290/648 subjects, 2175s
+[extract] hcpya-mni/seed44 290/648 subjects, 2175s
+[extract] hcpya-mni/seed43 300/648 subjects, 2253s
+[extract] hcpya-mni/seed44 300/648 subjects, 2254s
+[extract] hcpya-mni/seed43 310/648 subjects, 2337s
+[extract] hcpya-mni/seed44 310/648 subjects, 2338s
+[extract] hcpya-mni/seed43 320/648 subjects, 2417s
+[extract] hcpya-mni/seed44 320/648 subjects, 2417s
+[extract] hcpya-mni/seed43 330/648 subjects, 2498s
+[extract] hcpya-mni/seed44 330/648 subjects, 2499s
+[extract] hcpya-mni/seed43 340/648 subjects, 2580s
+[extract] hcpya-mni/seed44 340/648 subjects, 2580s
+[extract] hcpya-mni/seed43 350/648 subjects, 2641s
+[extract] hcpya-mni/seed44 350/648 subjects, 2642s
+[extract] hcpya-mni/seed43 360/648 subjects, 2697s
+[extract] hcpya-mni/seed44 360/648 subjects, 2698s
+[extract] hcpya-mni/seed43 370/648 subjects, 2753s
+[extract] hcpya-mni/seed44 370/648 subjects, 2754s
+[extract] hcpya-mni/seed44 380/648 subjects, 2809s
+[extract] hcpya-mni/seed43 380/648 subjects, 2809s
+[extract] hcpya-mni/seed43 390/648 subjects, 2866s
+[extract] hcpya-mni/seed44 390/648 subjects, 2867s
+[extract] hcpya-mni/seed43 400/648 subjects, 2924s
+[extract] hcpya-mni/seed44 400/648 subjects, 2924s
+[extract] hcpya-mni/seed43 410/648 subjects, 2981s
+[extract] hcpya-mni/seed44 410/648 subjects, 2981s
+[extract] hcpya-mni/seed43 420/648 subjects, 3048s
+[extract] hcpya-mni/seed44 420/648 subjects, 3049s
+[extract] hcpya-mni/seed44 430/648 subjects, 3141s
+[extract] hcpya-mni/seed43 430/648 subjects, 3141s
+[extract] hcpya-mni/seed43 440/648 subjects, 3233s
+[extract] hcpya-mni/seed44 440/648 subjects, 3234s
+[extract] hcpya-mni/seed44 450/648 subjects, 3321s
+[extract] hcpya-mni/seed43 450/648 subjects, 3320s
+[extract] hcpya-mni/seed44 460/648 subjects, 3384s
+[extract] hcpya-mni/seed43 460/648 subjects, 3384s
+[extract] hcpya-mni/seed43 470/648 subjects, 3448s
+[extract] hcpya-mni/seed44 470/648 subjects, 3448s
+[extract] hcpya-mni/seed44 480/648 subjects, 3514s
+[extract] hcpya-mni/seed43 480/648 subjects, 3513s
+[extract] hcpya-mni/seed43 490/648 subjects, 3577s
+[extract] hcpya-mni/seed44 490/648 subjects, 3577s
+[extract] hcpya-mni/seed43 500/648 subjects, 3641s
+[extract] hcpya-mni/seed44 500/648 subjects, 3641s
+[extract] hcpya-mni/seed43 510/648 subjects, 3733s
+[extract] hcpya-mni/seed44 510/648 subjects, 3734s
+[extract] hcpya-mni/seed43 520/648 subjects, 3853s
+[extract] hcpya-mni/seed44 520/648 subjects, 3854s
+[extract] hcpya-mni/seed44 530/648 subjects, 3961s
+[extract] hcpya-mni/seed43 530/648 subjects, 3960s
+[extract] hcpya-mni/seed43 540/648 subjects, 4074s
+[extract] hcpya-mni/seed44 540/648 subjects, 4074s
+[extract] hcpya-mni/seed43 550/648 subjects, 4181s
+[extract] hcpya-mni/seed44 550/648 subjects, 4181s
+[extract] hcpya-mni/seed43 560/648 subjects, 4301s
+[extract] hcpya-mni/seed44 560/648 subjects, 4301s
+[extract] hcpya-mni/seed44 570/648 subjects, 4417s
+[extract] hcpya-mni/seed43 570/648 subjects, 4417s
+[extract] hcpya-mni/seed44 580/648 subjects, 4538s
+[extract] hcpya-mni/seed43 580/648 subjects, 4537s
+[extract] hcpya-mni/seed44 590/648 subjects, 4658s
+[extract] hcpya-mni/seed43 590/648 subjects, 4658s
+[extract] hcpya-mni/seed43 600/648 subjects, 4778s
+[extract] hcpya-mni/seed44 600/648 subjects, 4779s
+[extract] hcpya-mni/seed43 610/648 subjects, 4890s
+[extract] hcpya-mni/seed44 610/648 subjects, 4890s
+[extract] hcpya-mni/seed44 620/648 subjects, 4991s
+[extract] hcpya-mni/seed43 620/648 subjects, 4990s
+[extract] hcpya-mni/seed44 630/648 subjects, 5090s
+[extract] hcpya-mni/seed43 630/648 subjects, 5090s
+[extract] hcpya-mni/seed44 640/648 subjects, 5190s
+[extract] hcpya-mni/seed43 640/648 subjects, 5189s
+[extract] hcpya-mni/seed43 648/648 subjects, 5270s
+[extract] hcpya-mni/seed44 648/648 subjects, 5270s
+{
+ "runtime_seconds": 5270.008373737335,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:hcpya-mni/seed43 {'checkpoint': 'hcpya-mni/seed43', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5273.7s
+{
+ "runtime_seconds": 5270.495894193649,
+ "peak_vram_gib": 1.4868011474609375,
+ "determinism": [
+  {
+   "shard": "ds004665__003",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008507__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "shard": "ds008557__01",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 648,
+ "n_forwards": 16026
+}
+[extract] A ckpt:hcpya-mni/seed44 {'checkpoint': 'hcpya-mni/seed44', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 5273.7s
+[extract] A part 1 ckpt:hcpya-mni/seed43 end 2026-12-12T10:24:29+09:00 rc=0
+[extract] A part 0 ckpt:hcpya-mni/seed44 end 2026-12-12T10:24:29+09:00 rc=0
+[extract] A DONE {0: 0, 1: 0}

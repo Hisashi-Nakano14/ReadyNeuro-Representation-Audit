@@ -1,0 +1,61 @@
+{
+ "code": "scripts/ext1_analysis_v3.py select (SEL and cohort_sex re-pointed to the subset)",
+ "subset": "roundrobin",
+ "n_subjects": 5,
+ "subjects": [
+  [
+   "ds004665",
+   "sub-003"
+  ],
+  [
+   "ds008507",
+   "sub-01"
+  ],
+  [
+   "ds008557",
+   "sub-01"
+  ],
+  [
+   "ds008579",
+   "sub-102041"
+  ],
+  [
+   "ds008765",
+   "sub-OA001"
+  ]
+ ],
+ "cold_start": true,
+ "shard_bytes_total": 3031971840,
+ "shards_resident_before_bytes": 0,
+ "shards_resident_after_bytes": 0,
+ "process_read_bytes_from_storage": 3031977984,
+ "wall_seconds": 25.34,
+ "ru_maxrss_bytes": 3751190528,
+ "cgroup_at_start": {
+  "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/run-rf5e74f5553e540b3ad6c441cb8a8b8aa.scope",
+  "memory.max": "34359738368",
+  "memory.swap.max": "0",
+  "memory.peak_bytes": 10166272,
+  "memory.current_bytes": 10166272,
+  "stat_anon_bytes": 9801728,
+  "stat_file_bytes": 0,
+  "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+  "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+ },
+ "cgroup_at_end": {
+  "cgroup": "/sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/run-rf5e74f5553e540b3ad6c441cb8a8b8aa.scope",
+  "memory.max": "34359738368",
+  "memory.swap.max": "0",
+  "memory.peak_bytes": 4994166784,
+  "memory.current_bytes": 368979968,
+  "stat_anon_bytes": 365101056,
+  "stat_file_bytes": 32768,
+  "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+  "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+ },
+ "threads_env": {
+  "OMP_NUM_THREADS": "8",
+  "OPENBLAS_NUM_THREADS": "8",
+  "MKL_NUM_THREADS": "8"
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "signatures": {
+  "ds000030": [
+   "2.0",
+   "missing",
+   "missing",
+   "3"
+  ],
+  "ds000201": [
+   "2.5",
+   "GE MEDICAL SYSTEMS",
+   "DISCOVERY MR750",
+   "3"
+  ],
+  "ds000221": [
+   "1.4",
+   "Siemens",
+   "Verio",
+   "3"
+  ],
+  "ds002785": [
+   "0.75",
+   "Philips",
+   "missing",
+   "missing"
+  ],
+  "ds002790": [
+   "2.0",
+   "Philips",
+   "missing",
+   "missing"
+  ],
+  "ds002843": [
+   "3.0",
+   "Siemens",
+   "TrioTim",
+   "3"
+  ],
+  "ds003346": [
+   "2.0",
+   "Philips",
+   "Ingenia",
+   "3"
+  ],
+  "ds003592": [
+   "3.0",
+   "missing",
+   "missing",
+   "missing"
+  ],
+  "ds004169": [
+   "2.1",
+   "Siemens",
+   "MedSpec_4T",
+   "3.95064"
+  ],
+  "ds004718": [
+   "2.0",
+   "missing",
+   "missing",
+   "missing"
+  ],
+  "ds004856": [
+   "2.0",
+   "Philips",
+   "missing",
+   "missing"
+  ],
+  "ds004884": [
+   "1.85",
+   "Siemens",
+   "TrioTim",
+   "3"
+  ],
+  "ds005237": [
+   "0.8",
+   "Siemens",
+   "Prisma",
+   "3"
+  ],
+  "ds005270": [
+   "2.0",
+   "Siemens",
+   "TrioTim",
+   "3"
+  ],
+  "ds005613": [
+   "2.0",
+   "Siemens",
+   "MAGNETOM Prisma",
+   "3"
+  ],
+  "ds005713": [
+   "3.0",
+   "Philips",
+   "Ingenia",
+   "3"
+  ],
+  "ds006148": [
+   "1.008",
+   "Siemens",
+   "Prisma_fit",
+   "3"
+  ],
+  "ds006303": [
+   "2.0",
+   "GE",
+   "DISCOVERY_MR750",
+   "3"
+  ],
+  "ds007286": [
+   "1.0",
+   "Siemens",
+   "Prisma_fit",
+   "3"
+  ],
+  "ds007522": [
+   "2.0",
+   "Siemens",
+   "MAGNETOM Vida",
+   "3"
+  ],
+  "ds008162": [
+   "0.662",
+   "Siemens",
+   "Prisma",
+   "3"
+  ]
+ },
+ "n_unique_signature_studies": 19,
+ "max_studies_sharing_signature": 2,
+ "per_field_unique_count": {
+  "RepetitionTime": 11,
+  "Manufacturer": 5,
+  "ManufacturersModelName": 11,
+  "MagneticFieldStrength": 3
+ },
+ "missing_pattern": {
+  "RepetitionTime=present|Manufacturer=missing|ManufacturersModelName=missing|MagneticFieldStrength=present": 1,
+  "RepetitionTime=present|Manufacturer=present|ManufacturersModelName=present|MagneticFieldStrength=present": 15,
+  "RepetitionTime=present|Manufacturer=present|ManufacturersModelName=missing|MagneticFieldStrength=missing": 3,
+  "RepetitionTime=present|Manufacturer=missing|ManufacturersModelName=missing|MagneticFieldStrength=missing": 2
+ },
+ "within_study_variation": {
+  "ds000030": 1,
+  "ds000201": 1,
+  "ds000221": 1,
+  "ds002785": 1,
+  "ds002790": 1,
+  "ds002843": 1,
+  "ds003346": 1,
+  "ds003592": 1,
+  "ds004169": 1,
+  "ds004718": 1,
+  "ds004856": 1,
+  "ds004884": 2,
+  "ds005237": 1,
+  "ds005270": 1,
+  "ds005613": 1,
+  "ds005713": 1,
+  "ds006148": 1,
+  "ds006303": 2,
+  "ds007286": 2,
+  "ds007522": 3,
+  "ds008162": 2
+ },
+ "missing_pattern_key_format": "field=missing|present joined by '|' in the order RepetitionTime,Manufacturer,ManufacturersModelName,MagneticFieldStrength"
+}

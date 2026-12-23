@@ -1,0 +1,219 @@
+{
+ "stages": {
+  "wait_preprocess": {
+   "resources_estimate": "none (sleeps; the preprocessing uses its own 12 processes)",
+   "started": "2026-12-02T08:46:27+09:00",
+   "ended": "2026-12-04T00:31:27+09:00",
+   "result": "ok"
+  },
+  "record_preprocess": {
+   "resources_estimate": "1 core, < 1 GB",
+   "result": "ok",
+   "ended": "2026-12-04T00:31:27+09:00",
+   "n_ok": 648,
+   "n_failed": 33,
+   "n_not_verified": 0,
+   "summary": "/data1/test/readyneuro/ext1/chain/preprocess_summary.json"
+  },
+  "select": {
+   "resources_estimate": "8 threads; measured peak RSS 3.5 GiB, scope 4.6 GiB (+ the shard being read, <= 1.6 GB); estimate <= 6.2 GiB",
+   "started": "2026-12-07T08:51:09+09:00",
+   "command": "systemd-run --user --scope --quiet --unit=ext1-chain-select-20261207T085109-1 -p MemoryMax=12G -p MemorySwapMax=0 --description=ext1-chain-v2 env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v3.py select",
+   "log": "/data1/test/readyneuro/ext1/logs/ext1_select_v2.log",
+   "scope_unit": "ext1-chain-select-20261207T085109-1",
+   "memory_limit_gib": 12,
+   "ended": "2026-12-07T09:41:13+09:00",
+   "return_code": 0,
+   "killed_at_memory_limit": false,
+   "result": "ok",
+   "stop_rule": "EXT1 = PROCEED"
+  },
+  "extract": {
+   "resources_estimate": "per part: 1 GPU, 8 threads, 1.5 GiB VRAM; host RSS not measured (estimate 8-10 GiB) + page cache of 9 x 1.2 GB weights and ~5 GB outputs; estimate <= 25 GiB per part",
+   "started": "2026-12-07T09:41:13+09:00",
+   "commands": [
+    [
+     "env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v3.py extract --part=0 --i-am-the-user-starting-a-long-job",
+     "env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v3.py extract --part=1 --i-am-the-user-starting-a-long-job"
+    ]
+   ],
+   "memory_limit_gib_per_part": 48,
+   "attempts": [
+    {
+     "part": 0,
+     "attempt": 1,
+     "return_code": 0,
+     "scope_unit": "ext1-chain-extract-part0-20261207T094113-2",
+     "killed_at_memory_limit": false,
+     "ended": "2026-12-07T19:17:26+09:00"
+    },
+    {
+     "part": 1,
+     "attempt": 1,
+     "return_code": 0,
+     "scope_unit": "ext1-chain-extract-part1-20261207T094113-3",
+     "killed_at_memory_limit": false,
+     "ended": "2026-12-07T19:17:26+09:00"
+    }
+   ],
+   "ended": "2026-12-07T19:17:26+09:00",
+   "result": "ok"
+  },
+  "verify": {
+   "resources_estimate": "8 threads; RSS < 1 GiB (reads outputs file by file) + page cache of ~10 GB outputs; estimate <= 11 GiB",
+   "started": "2026-12-07T19:17:26+09:00",
+   "command": "systemd-run --user --scope --quiet --unit=ext1-chain-verify-20261207T191726-4 -p MemoryMax=24G -p MemorySwapMax=0 --description=ext1-chain-v2 env OMP_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v3.py verify",
+   "log": "/data1/test/readyneuro/ext1/logs/ext1_verify_v2.log",
+   "scope_unit": "ext1-chain-verify-20261207T191726-4",
+   "memory_limit_gib": 24,
+   "ended": "2026-12-07T19:17:51+09:00",
+   "return_code": 0,
+   "killed_at_memory_limit": false,
+   "result": "ok",
+   "all_ok": true
+  },
+  "features": {
+   "resources_estimate": "8 threads; measured RSS 2.7-3.6 GiB on 5-20 ext1 subjects, 4.4 GiB on b31 105 (largest run); estimate <= 6 GiB",
+   "started": "2026-12-07T19:17:51+09:00",
+   "command": "systemd-run --user --scope --quiet --unit=ext1-chain-features-20261207T191751-5 -p MemoryMax=12G -p MemorySwapMax=0 --description=ext1-chain-v2 env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v3.py features",
+   "log": "/data1/test/readyneuro/ext1/logs/ext1_features_v2.log",
+   "scope_unit": "ext1-chain-features-20261207T191751-5",
+   "memory_limit_gib": 12,
+   "ended": "2026-12-07T20:07:45+09:00",
+   "return_code": 0,
+   "killed_at_memory_limit": false,
+   "result": "ok"
+  },
+  "analyze": {
+   "resources_estimate": "8 processes x 1 thread + 1 process; measured scope peak 0.9 GiB on synthetic data of the ext1 size; estimate <= 4 GiB",
+   "started": "2026-12-08T08:44:46+09:00",
+   "command": "systemd-run --user --scope --quiet --unit=ext1-chain-analyze-20261208T084446-1 -p MemoryMax=8G -p MemorySwapMax=0 --description=ext1-chain-v3 env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /data1/test/venvs/b31-probe/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v4.py analyze",
+   "log": "/data1/test/readyneuro/ext1/logs/ext1_analyze_v3.log",
+   "scope_unit": "ext1-chain-analyze-20261208T084446-1",
+   "memory_limit_gib": 8,
+   "ended": "2026-12-08T08:48:02+09:00",
+   "return_code": 0,
+   "killed_at_memory_limit": false,
+   "result": "ok"
+  }
+ },
+ "events": [
+  {
+   "time": "2026-12-07T08:51:09+09:00",
+   "what": "page cache of the shards released at start",
+   "n_files": 648,
+   "memory_gib_before": {
+    "MemTotal": 251.2,
+    "MemFree": 229.1,
+    "MemAvailable": 238.7,
+    "Cached": 8.9,
+    "SwapTotal": 16.0,
+    "SwapFree": 15.9
+   },
+   "memory_gib_after": {
+    "MemTotal": 251.2,
+    "MemFree": 229.1,
+    "MemAvailable": 238.7,
+    "Cached": 8.9,
+    "SwapTotal": 16.0,
+    "SwapFree": 15.9
+   }
+  },
+  {
+   "time": "2026-12-08T08:44:46+09:00",
+   "what": "page cache of the shards released at start",
+   "n_files": 648,
+   "memory_gib_before": {
+    "MemTotal": 251.2,
+    "MemFree": 206.8,
+    "MemAvailable": 238.6,
+    "Cached": 31.1,
+    "SwapTotal": 16.0,
+    "SwapFree": 15.9
+   },
+   "memory_gib_after": {
+    "MemTotal": 251.2,
+    "MemFree": 206.8,
+    "MemAvailable": 238.6,
+    "Cached": 31.1,
+    "SwapTotal": 16.0,
+    "SwapFree": 15.9
+   }
+  }
+ ],
+ "status": "complete",
+ "started": "2026-12-02T08:46:27+09:00",
+ "gpus": [
+  0,
+  1
+ ],
+ "restarted": "2026-12-08T08:44:46+09:00",
+ "interrupted_attempts": [
+  {
+   "detected": "2026-12-07T08:51:09+09:00",
+   "previous_status": "running",
+   "previous_started": "2026-12-02T08:46:27+09:00",
+   "stages_without_result": [
+    {
+     "stage": "select",
+     "resources_estimate": "8 threads (1 process), about 2-4 GB",
+     "started": "2026-12-04T00:31:27+09:00",
+     "command": "env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v2.py select",
+     "log": "/data1/test/readyneuro/ext1/logs/ext1_select_v1.log"
+    }
+   ],
+   "partial_outputs_moved_to": [],
+   "status_snapshot": "/data1/test/readyneuro/ext1/chain/CHAIN_STATUS.before_v2_recovery.20261207T085109.json"
+  }
+ ],
+ "chain_version": "v3",
+ "linger_at_start": "yes",
+ "memory_limits_gib": {
+  "select": 12,
+  "extract": 48,
+  "verify": 24,
+  "features": 12,
+  "analyze": 8
+ },
+ "failed_attempts": [
+  {
+   "stage": "analyze",
+   "recorded_by": "chain v3",
+   "detected": "2026-12-08T08:44:46+09:00",
+   "record": {
+    "resources_estimate": "8 processes x 1 thread + 1 process; measured scope peak 0.9 GiB on synthetic data of the ext1 size; estimate <= 4 GiB",
+    "started": "2026-12-07T20:07:45+09:00",
+    "command": "systemd-run --user --scope --quiet --unit=ext1-chain-analyze-20261207T200745-6 -p MemoryMax=8G -p MemorySwapMax=0 --description=ext1-chain-v2 env OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 CUDA_VISIBLE_DEVICES= /data1/test/venvs/b31-probe/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext1_analysis_v3.py analyze",
+    "log": "/data1/test/readyneuro/ext1/logs/ext1_analyze_v2.log",
+    "scope_unit": "ext1-chain-analyze-20261207T200745-6",
+    "memory_limit_gib": 8,
+    "ended": "2026-12-07T20:10:20+09:00",
+    "return_code": 1,
+    "killed_at_memory_limit": false,
+    "result": "failed"
+   },
+   "chain_stop": {
+    "status": "stopped",
+    "stopped_at_stage": "analyze",
+    "reason": "analyze failed (rc=1)",
+    "stopped": "2026-12-07T20:10:20+09:00",
+    "chain_version": "v2"
+   },
+   "note": "no result file was written and no value was printed (ModuleNotFoundError in study_manufacturers, code v3); counted as a failed attempt without results, not as the preregistered run (user decision 2026-12-08; amendment v4)",
+   "status_snapshot": "/data1/test/readyneuro/ext1/chain/CHAIN_STATUS.before_v3.20261208T084446.json"
+  }
+ ],
+ "code_versions": {
+  "select": "chain v2 with scripts/ext1_analysis_v3.py (tag ext1-analysis-code-freeze-v3), 2026-12-07; output reused as it is (v4 changes only the import in the analyze stage)",
+  "extract": "chain v2 with scripts/ext1_analysis_v3.py (tag ext1-analysis-code-freeze-v3), 2026-12-07; output reused as it is (v4 changes only the import in the analyze stage)",
+  "verify": "chain v2 with scripts/ext1_analysis_v3.py (tag ext1-analysis-code-freeze-v3), 2026-12-07; output reused as it is (v4 changes only the import in the analyze stage)",
+  "features": "chain v2 with scripts/ext1_analysis_v3.py (tag ext1-analysis-code-freeze-v3), 2026-12-07; output reused as it is (v4 changes only the import in the analyze stage)",
+  "analyze": "chain v3 with scripts/ext1_analysis_v4.py (tag ext1-analysis-code-freeze-v4)"
+ },
+ "finished": "2026-12-08T08:48:02+09:00",
+ "labels": {
+  "H1": "H1 NOT CONFIRMED",
+  "H2": "H2 CONFIRMED",
+  "ASYMMETRY": "ASYMMETRY NOT CONFIRMED"
+ }
+}

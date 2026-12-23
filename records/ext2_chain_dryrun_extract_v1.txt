@@ -1,0 +1,70 @@
+
+[A part 0] CUDA_VISIBLE_DEVICES=0 CUDA_DEVICE_ORDER=PCI_BUS_ID OMP_NUM_THREADS=8 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-part --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --part 0
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-22373h/seed42
+      weights readyneuro-22373h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-22373h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model random:101
+      weights readyneuro-747h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A_random_init/seed101/readyneuro-747h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:hcpya-native/seed42
+      weights hcpya-native/seed42 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-native/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:hcpya-mni/seed42
+      weights hcpya-mni/seed42 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-mni/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-2984h/seed43
+      weights readyneuro-2984h/seed43 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-2984h/seed43: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-5919h/seed43
+      weights readyneuro-5919h/seed43 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-5919h/seed43: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-11837h/seed43
+      weights readyneuro-11837h/seed43 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-11837h/seed43: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-22373h/seed44
+      weights readyneuro-22373h/seed44 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-22373h/seed44: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model random:303
+      weights readyneuro-747h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A_random_init/seed303/readyneuro-747h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model random:505
+      weights readyneuro-747h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A_random_init/seed505/readyneuro-747h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:hcpya-native/seed44
+      weights hcpya-native/seed44 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-native/seed44: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:hcpya-mni/seed44
+      weights hcpya-mni/seed44 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-mni/seed44: absent
+
+[A part 1] CUDA_VISIBLE_DEVICES=1 CUDA_DEVICE_ORDER=PCI_BUS_ID OMP_NUM_THREADS=8 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-part --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --part 1
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-747h/seed42
+      weights readyneuro-747h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-747h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-747h/seed43
+      weights readyneuro-747h/seed43 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-747h/seed43: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-1520h/seed42
+      weights readyneuro-1520h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-1520h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-1520h/seed43
+      weights readyneuro-1520h/seed43 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-1520h/seed43: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-2984h/seed42
+      weights readyneuro-2984h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-2984h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-5919h/seed42
+      weights readyneuro-5919h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-5919h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-11837h/seed42
+      weights readyneuro-11837h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-11837h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:readyneuro-22373h/seed43
+      weights readyneuro-22373h/seed43 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-22373h/seed43: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model random:202
+      weights readyneuro-747h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A_random_init/seed202/readyneuro-747h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model random:404
+      weights readyneuro-747h/seed42 (huggingface): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A_random_init/seed404/readyneuro-747h/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:hcpya-native/seed43
+      weights hcpya-native/seed43 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-native/seed43: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level A --model ckpt:hcpya-mni/seed43
+      weights hcpya-mni/seed43 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-mni/seed43: absent
+
+[R_hcpya part 0] CUDA_VISIBLE_DEVICES=0 CUDA_DEVICE_ORDER=PCI_BUS_ID OMP_NUM_THREADS=8 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-part --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level R_hcpya --part 0
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level R_hcpya --model ckpt:hcpya-native/seed42
+      weights hcpya-native/seed42 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-native/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level R_hcpya --model ckpt:hcpya-mni/seed42
+      weights hcpya-mni/seed42 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-mni/seed42: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level R_hcpya --model ckpt:hcpya-mni/seed44
+      weights hcpya-mni/seed44 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-mni/seed44: absent
+
+[R_hcpya part 1] CUDA_VISIBLE_DEVICES=1 CUDA_DEVICE_ORDER=PCI_BUS_ID OMP_NUM_THREADS=8 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-part --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level R_hcpya --part 1
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level R_hcpya --model ckpt:hcpya-native/seed43
+      weights hcpya-native/seed43 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-native/seed43: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level R_hcpya --model ckpt:hcpya-native/seed44
+      weights hcpya-native/seed44 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-native/seed44: absent
+  /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_chain_v1.py _stage extract-one --config /data1/test/readyneuro/ext2/chain_v1/chain_config.json --level R_hcpya --model ckpt:hcpya-mni/seed43
+      weights hcpya-mni/seed43 (hf_cache): ok weights sha256 ok=True problems=[]; output /data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-mni/seed43: absent
+
+dry-run: 0 problem(s); nothing was written

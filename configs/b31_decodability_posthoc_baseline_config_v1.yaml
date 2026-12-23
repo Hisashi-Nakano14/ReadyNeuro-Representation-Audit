@@ -1,0 +1,53 @@
+# Post-hoc descriptive decodability baselines (instruction v2, section D). Draft for freeze review; NOT frozen.
+# These baselines are added after the primary decodability result was seen; they do not change it.
+plan_id: b31-decodability-posthoc-baselines-v1
+status: draft (no tag); nothing executed on real data
+label: post-hoc descriptive baselines
+cohort:
+  selector: artifacts/b31_primary_v1_final_runs.csv cohort == primary
+  n_studies: 21
+  n_subjects: 105
+  clips: artifacts/b31_primary_v1_final_clips.csv (K=18)
+probe:   # identical to the pre-registered primary probe
+  config: artifacts/b31_representation_probe_config_v1.yaml
+  outer_folds: artifacts/b31_probe_outer_folds_v1.csv
+  inner_folds: artifacts/b31_probe_inner_folds_v1.csv
+  scaler: StandardScaler (training rows of each fit only)
+  classifier: LogisticRegression(C, l1_ratio=0.0, solver=lbfgs, max_iter=10000, tol=1e-6, random_state=0)
+  C_grid: numpy.logspace(-4, 4, 10)
+  selection: inner balanced accuracy, ties -> smallest C
+  metric_primary: balanced_accuracy (pooled OOF)
+D1_acquisition_uniqueness:
+  classifier: none
+  fields: [RepetitionTime (original), Manufacturer, ManufacturersModelName, MagneticFieldStrength]
+  missing: kept as 'missing', never imputed
+  source: run sidecars of the selected primary runs (OpenNeuro cache), manifest tr_acq for RepetitionTime
+  report: [n studies with unique signature, max studies sharing one signature, per-field unique count, missing pattern]
+D2_simple_statistics:
+  input: preprocessed x [16, N, 216] as fed to the encoder (zero-filled out-of-mask voxels included) and coord [N, 3]
+  features: [mean, sd(ddof=0), median, q05, q25, q75, q95, frac<=-2.99, frac>=+2.99,
+             mean|first temporal difference|, sd(first temporal difference, ddof=0),
+             valid patch count N, coord mean x/y/z, coord sd x/y/z (ddof=0)]
+  per_subject: arithmetic mean over the K=18 frozen clips -> 18 dims
+  code: scripts/b31_baseline_lib.py (simple_stats_clip, simple_stats_subject)
+D3_random_init:
+  architecture: same encoder (configs from the pretrained checkpoint config.yaml), no weights loaded
+  seeds: [101, 202, 303, 404, 505]
+  seeding: torch.manual_seed, numpy.random.seed, random.seed before build_model
+  record: encoder state_dict sha256 right after initialisation (key, dtype, shape, bytes in sorted key order)
+  forward: identical to the pretrained extraction (eval, inference_mode, fp16 autocast, batch 1, no compile)
+  representation: mean1024 over valid tokens, subject mean of K=18 clips
+  probe: identical to the primary probe
+D4_materiality:
+  threshold: 0.0952380952   # 10/105, ten subjects
+  simple_statistics_reading: one-sided
+  simple_statistics_rules:
+    pretrained_minus_simple_lt_threshold: "no material separation at this sample size"
+    pretrained_minus_simple_ge_threshold: "simple statistics below pretrained; not interpreted"
+  random_init_rules:
+    material: "pretrained - mean(random-init over 5 seeds) >= threshold AND pretrained > random-init in >= 4 of 5 seeds"
+    material_label: "materially above random-init baseline"
+    otherwise_label: "not materially separated"
+  p_values: exact paired McNemar may be reported as auxiliary; never replaces the materiality rule
+checkpoints: [readyneuro-747h/seed42, readyneuro-22373h/seed42]
+execution: user-started job only (see b31_decodability_posthoc_baseline_plan_v1.md, section U)

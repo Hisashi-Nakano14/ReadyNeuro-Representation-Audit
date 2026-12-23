@@ -1,0 +1,282 @@
+=== 2026-12-09T12:04:18+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_smoke_v1.py _stage B_extract --config /data1/test/readyneuro/ext2/smoke_v1/smoke_config.json
+[extract] part 0 R ckpt:readyneuro-22373h/seed42 start 2026-12-09T12:04:18+09:00
+[extract] part 1 R random:101 start 2026-12-09T12:04:18+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-22373h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/config.yaml",
+ "weights_sha256": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "weights_sha256_expected": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "weights_lfs_oid_in_pinned_tree": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed42 2/2 subjects, 12s
+{
+ "runtime_seconds": 11.696474313735962,
+ "peak_vram_gib": 1.416466236114502,
+ "determinism": [
+  {
+   "shard": "ds007857__mindm428",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 2,
+ "n_forwards": 52
+}
+[extract] R ckpt:readyneuro-22373h/seed42 {'checkpoint': 'readyneuro-22373h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 14.9s
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 2/2 subjects, 12s
+{
+ "runtime_seconds": 12.014729976654053,
+ "peak_vram_gib": 1.416466236114502,
+ "determinism": [
+  {
+   "shard": "ds007857__mindm428",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 2,
+ "n_forwards": 52
+}
+[extract] R random:101 {'seed': 101, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '35ab8bfcfd68fe082a26ad93b338ab420ffe9a4b2c861b83d5607691fefc8038', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 15.3s
+[extract] part 0 R ckpt:readyneuro-22373h/seed42 end 2026-12-09T12:04:35+09:00 rc=0
+[extract] part 0 A ckpt:readyneuro-22373h/seed42 start 2026-12-09T12:04:35+09:00
+[extract] part 1 R random:101 end 2026-12-09T12:04:36+09:00 rc=0
+[extract] part 1 A random:101 start 2026-12-09T12:04:36+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "readyneuro-22373h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-22373h/seed42/config.yaml",
+ "weights_sha256": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "weights_sha256_expected": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "weights_lfs_oid_in_pinned_tree": "a8d0e57ea47cc0e5abd518075e76312111c0e972b098b0066e27eb86197b5588",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-22373h/seed42 2/2 subjects, 17s
+{
+ "runtime_seconds": 16.858347415924072,
+ "peak_vram_gib": 1.4754481315612793,
+ "determinism": [
+  {
+   "shard": "ds007857__mindm428",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 2,
+ "n_forwards": 52
+}
+[extract] A ckpt:readyneuro-22373h/seed42 {'checkpoint': 'readyneuro-22373h/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 20.1s
+{
+ "checkpoint": "readyneuro-747h/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+ "config_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/config.yaml",
+ "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_sha256_expected": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "weights_lfs_oid_in_pinned_tree": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] readyneuro-747h/seed42 2/2 subjects, 17s
+{
+ "runtime_seconds": 17.1915762424469,
+ "peak_vram_gib": 1.4754481315612793,
+ "determinism": [
+  {
+   "shard": "ds007857__mindm428",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 2,
+ "n_forwards": 52
+}
+[extract] A random:101 {'seed': 101, 'status': 'ran (rc=0)', 'prior_state': 'absent', 'encoder_state_dict_sha256_at_init': '35ab8bfcfd68fe082a26ad93b338ab420ffe9a4b2c861b83d5607691fefc8038', 'load_weights_called_with': '/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors', 'weights_loaded': False} 20.5s
+[extract] part 0 A ckpt:readyneuro-22373h/seed42 end 2026-12-09T12:04:58+09:00 rc=0
+[extract] part 0 R ckpt:hcpya-native/seed42 start 2026-12-09T12:04:58+09:00
+[extract] part 1 A random:101 end 2026-12-09T12:04:58+09:00 rc=0
+[extract] part 1 R ckpt:hcpya-mni/seed42 start 2026-12-09T12:04:58+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-native/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/config.yaml",
+ "weights_sha256": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "weights_sha256_expected": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "weights_lfs_oid_in_pinned_tree": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed42 2/2 subjects, 11s
+{
+ "runtime_seconds": 11.467236042022705,
+ "peak_vram_gib": 1.416466236114502,
+ "determinism": [
+  {
+   "shard": "ds007857__mindm428",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 2,
+ "n_forwards": 52
+}
+[extract] R ckpt:hcpya-native/seed42 {'checkpoint': 'hcpya-native/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 14.8s
+{
+ "checkpoint": "hcpya-mni/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/config.yaml",
+ "weights_sha256": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "weights_sha256_expected": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "weights_lfs_oid_in_pinned_tree": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed42 2/2 subjects, 11s
+{
+ "runtime_seconds": 10.982557773590088,
+ "peak_vram_gib": 1.416466236114502,
+ "determinism": [
+  {
+   "shard": "ds007857__mindm428",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 2,
+ "n_forwards": 52
+}
+[extract] R ckpt:hcpya-mni/seed42 {'checkpoint': 'hcpya-mni/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 14.5s
+[extract] part 0 R ckpt:hcpya-native/seed42 end 2026-12-09T12:05:15+09:00 rc=0
+[extract] part 0 A ckpt:hcpya-native/seed42 start 2026-12-09T12:05:15+09:00
+[extract] part 1 R ckpt:hcpya-mni/seed42 end 2026-12-09T12:05:15+09:00 rc=0
+[extract] part 1 A ckpt:hcpya-mni/seed42 start 2026-12-09T12:05:15+09:00
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+/home/test/CortexMAE-ReadyNeuro/.venv/lib/python3.14/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = c10::Half, weight dtype = float, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
+  return torch.rms_norm(input, normalized_shape, weight, eps)
+{
+ "checkpoint": "hcpya-mni/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/config.yaml",
+ "weights_sha256": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "weights_sha256_expected": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "weights_lfs_oid_in_pinned_tree": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-mni/seed42 2/2 subjects, 16s
+{
+ "checkpoint": "hcpya-native/seed42",
+ "hf_repo": "medarc/CortexMAE-ReadyNeuro",
+ "hf_revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+ "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/model.safetensors",
+ "config_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/config.yaml",
+ "weights_sha256": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "weights_sha256_expected": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "weights_lfs_oid_in_pinned_tree": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+ "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+ "config_git_blob_sha1": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "config_git_blob_expected_from_pinned_tree": "52a681bc76afe0daa57af1bbabff0ba0010b0c98",
+ "n_tensors": 196,
+ "problems": []
+}
+[extract] hcpya-native/seed42 2/2 subjects, 17s
+{
+ "runtime_seconds": 16.87015128135681,
+ "peak_vram_gib": 1.4754481315612793,
+ "determinism": [
+  {
+   "shard": "ds007857__mindm428",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 2,
+ "n_forwards": 52
+}
+[extract] A ckpt:hcpya-native/seed42 {'checkpoint': 'hcpya-native/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 20.1s
+{
+ "runtime_seconds": 16.51048707962036,
+ "peak_vram_gib": 1.4754481315612793,
+ "determinism": [
+  {
+   "shard": "ds007857__mindm428",
+   "block_index": 0,
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "n_subjects": 2,
+ "n_forwards": 52
+}
+[extract] A ckpt:hcpya-mni/seed42 {'checkpoint': 'hcpya-mni/seed42', 'status': 'ran (rc=0)', 'prior_state': 'absent'} 19.8s
+[extract] part 1 A ckpt:hcpya-mni/seed42 end 2026-12-09T12:05:37+09:00 rc=0
+[extract] part 0 A ckpt:hcpya-native/seed42 end 2026-12-09T12:05:37+09:00 rc=0
+[extract] DONE {0: 0, 1: 0}

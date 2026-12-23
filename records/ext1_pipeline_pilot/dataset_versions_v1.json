@@ -1,0 +1,67 @@
+{
+ "ds000030": {
+  "latest": {
+   "tag": "1.0.0",
+   "created": "2020-04-21T22:43:35.000Z",
+   "hexsha": "4070b6eea231517bfeff42527a46d9d166ac4e13"
+  },
+  "n_snapshots": 4,
+  "snapshots_after_2026-08-02": [],
+  "latest_before_sampled": {
+   "tag": "1.0.0",
+   "created": "2020-04-21T22:43:35.000Z"
+  }
+ },
+ "ds000201": {
+  "latest": {
+   "tag": "1.0.3",
+   "created": "2020-02-18T17:10:45.000Z",
+   "hexsha": "815f8df6deee312317c6ba8055e1a5e1fd3315c9"
+  },
+  "n_snapshots": 6,
+  "snapshots_after_2026-08-02": [],
+  "latest_before_sampled": {
+   "tag": "1.0.3",
+   "created": "2020-02-18T17:10:45.000Z"
+  }
+ },
+ "ds000221": {
+  "latest": {
+   "tag": "1.0.0",
+   "created": "2020-07-22T19:17:51.000Z",
+   "hexsha": "7b2df1b81bdb37486a700fc99476e75a8c547284"
+  },
+  "n_snapshots": 3,
+  "snapshots_after_2026-08-02": [],
+  "latest_before_sampled": {
+   "tag": "1.0.0",
+   "created": "2020-07-22T19:17:51.000Z"
+  }
+ },
+ "ds002785": {
+  "latest": {
+   "tag": "2.0.0",
+   "created": "2020-07-21T16:29:22.000Z",
+   "hexsha": "7e9cc1bbc825b34ca315f37d4ed8a6d06686f842"
+  },
+  "n_snapshots": 6,
+  "snapshots_after_2026-08-02": [],
+  "latest_before_sampled": {
+   "tag": "2.0.0",
+   "created": "2020-07-21T16:29:22.000Z"
+  }
+ },
+ "ds002790": {
+  "latest": {
+   "tag": "2.0.0",
+   "created": "2020-07-21T08:40:17.000Z",
+   "hexsha": "81c3294a906d03d41952a06df94c83746c2d7509"
+  },
+  "n_snapshots": 4,
+  "snapshots_after_2026-08-02": [],
+  "latest_before_sampled": {
+   "tag": "2.0.0",
+   "created": "2020-07-21T08:40:17.000Z"
+  }
+ }
+}

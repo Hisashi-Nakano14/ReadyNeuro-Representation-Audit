@@ -1,0 +1,45 @@
+# Downstream target acceptance criteria v1 (metadata-only selection rule).
+# Thresholds are the user's instruction of 2026-11-27, transcribed verbatim.
+# Provenance note: the feasibility audit (b31_downstream_target_feasibility_v1.*) had already been computed
+# AND its values reported before these criteria were written; the criteria are therefore not blind to the
+# audit values. No threshold below was altered after seeing them. The only choice left open by the
+# instruction (SD ddof) is fixed here as ddof=1, and its influence is reported separately.
+criteria_id: b31-downstream-target-acceptance-v1
+cohort:
+  definition: frozen primary cohort, artifacts/b31_primary_v1_final_runs.csv cohort == primary
+  n_studies: 21
+  n_subjects: 105
+input:
+  table: artifacts/b31_downstream_target_feasibility_v1.csv (rows with in_primary_cohort == yes)
+  sex_value_column: sex_normalised   # M / F only; empty = missing (unknown, other, ambiguous are never mapped)
+  age_value_column: age_years_continuous   # empty = missing; binned / group / age-at-other-event are missing
+definitions:
+  missing: target value not available as defined above (counted over all 105 subjects)
+  overall_missing_rate: missing subjects / 105
+  study_missing_rate: missing subjects in the study / subjects in the study
+  eligible_study: a study meeting every per-study condition of that target
+  eligible_subjects: sum of nonmissing subjects over eligible studies
+common:            # all must hold for a target to PASS
+  overall_missing_rate_max: 0.10
+  eligible_study_min_nonmissing: 4
+  eligible_study_missing_rate_max: 0.20
+  eligible_studies_min: 12
+  eligible_subjects_min: 50
+sex:
+  per_eligible_study:
+    both_classes_present: true
+    min_subjects_per_class: 2
+  never_map: [unknown, other, ambiguous, undocumented codes]
+age:
+  require_continuous_years: true
+  bins_only_study_eligible: false
+  per_eligible_study:
+    min_sd_years: 2.0
+    sd_computed_on: nonmissing subjects only
+    sd_ddof: 1
+selection_rule:
+  sex_pass_and_age_pass: {primary: sex, secondary: age}
+  sex_pass_only: {primary: sex}
+  age_pass_only: {primary: age}
+  both_fail: "no causal-reliance target in the current 105-subject cohort; do not start b31 expansion; expansion only after a separate pre-freeze"
+status: metadata-only rule, applied before any model performance for these targets exists

@@ -1,0 +1,21 @@
+=== 2026-12-08T15:34:37+09:00 /home/test/CortexMAE-ReadyNeuro/.venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_v2.py _stage verify --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json
+[ext2-pilot-geometry] rigid_regress ds004665__1031 ok=True
+[ext2-pilot-geometry] rigid_regress ds008507__12 ok=True
+[ext2-pilot-geometry] rigid_regress ds008557__21 ok=True
+[ext2-pilot-geometry] rigid_regress ds008579__20461 ok=True
+[ext2-pilot-geometry] rigid_regress ds008765__YA005 ok=True
+[ext2-pilot-geometry] rigid_regress ds008844__9045 ok=True
+[ext2-pilot-geometry] rigid_regress ds008919__037 ok=True
+[ext2-pilot-geometry] rigid_regress ds008985__9059 ok=True
+[ext2-pilot-geometry] rigid_regress ds009062__027 ok=True
+[ext2-pilot-geometry] affine ds004665__1031 ok=True
+[ext2-pilot-geometry] affine ds008507__12 ok=True
+[ext2-pilot-geometry] affine ds008557__21 ok=True
+[ext2-pilot-geometry] affine ds008579__20461 ok=True
+[ext2-pilot-geometry] affine ds008765__YA005 ok=True
+[ext2-pilot-geometry] affine ds008844__9045 ok=True
+[ext2-pilot-geometry] affine ds008919__037 ok=True
+[ext2-pilot-geometry] affine ds008985__9059 ok=True
+[ext2-pilot-geometry] affine ds009062__027 ok=True
+[ext2-pilot-geometry] wrote /data1/test/readyneuro/ext2/pilot_v2/verify/geometry_metrics.json
+[verify] wrote /data1/test/readyneuro/ext2/pilot_v2/verify/pilot_metrics.json; evaluation_by_script={"K1": "a", "K2_per_subject": {"ds004665__1031": true, "ds008507__12": true, "ds008557__21": true, "ds008579__20461": true, "ds008765__YA005": true, "ds008844__9045": true, "ds008919__037": true, "ds008985__9059": true, "ds009062__027": true}, "K2": true, "K3": true, "K4": true, "K5": true, "K6a_before_verify": true, "K6b": true, "note": "computed by the script from the definitions; CC checks it in B2 (verify's own scope is in PILOT_COMPLETE.json)"}

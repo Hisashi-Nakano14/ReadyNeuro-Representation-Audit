@@ -1,0 +1,140 @@
+{
+ "created": "2026-12-08T10:19:10+0900",
+ "torch": "2.11.0+cu128",
+ "device": "cpu",
+ "torch_threads": 4,
+ "results": [
+  {
+   "folder": "hcpya-native/seed42",
+   "revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+   "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-native/seed42/model.safetensors",
+   "bytes": 1211731968,
+   "weights_sha256": "4f8d8d3fcf34d9493b2002f01666d209477223eebf97f36e844a452fad3a8457",
+   "sha256_matches_manifest": true,
+   "sha256_matches_tree_lfs_oid": true,
+   "config_blob_matches_tree": true,
+   "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+   "n_tensors": 196,
+   "safetensors_metadata": {
+    "format": "pt",
+    "artifact": "fmrifm-encoder",
+    "step": "200000"
+   },
+   "manifest_run": "hcp-native-s42",
+   "manifest_step": "200000",
+   "strict_load": "ok",
+   "load_seconds": 1.9,
+   "forward_seconds_cpu_4threads": 5.72,
+   "forward_within_limit": true,
+   "output_shape": [
+    4,
+    650,
+    1024
+   ],
+   "output_finite": true,
+   "synthetic_input": {
+    "x": [
+     1,
+     16,
+     650,
+     216
+    ],
+    "coord": [
+     1,
+     650,
+     3
+    ],
+    "seed": 20261208,
+    "n_patches": 650
+   }
+  },
+  {
+   "folder": "hcpya-mni/seed42",
+   "revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+   "weights_path": "/data1/test/readyneuro/ext2/hf_cache/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/hcpya-mni/seed42/model.safetensors",
+   "bytes": 1211731968,
+   "weights_sha256": "3cc3b645ae7ad5fa74702c6f30ed3090a0b639b92f3167a62776cb4467115de0",
+   "sha256_matches_manifest": true,
+   "sha256_matches_tree_lfs_oid": true,
+   "config_blob_matches_tree": true,
+   "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+   "n_tensors": 196,
+   "safetensors_metadata": {
+    "artifact": "fmrifm-encoder",
+    "step": "200000",
+    "format": "pt"
+   },
+   "manifest_run": "hcp-mni-s42",
+   "manifest_step": "200000",
+   "strict_load": "ok",
+   "load_seconds": 1.36,
+   "forward_seconds_cpu_4threads": 5.55,
+   "forward_within_limit": true,
+   "output_shape": [
+    4,
+    650,
+    1024
+   ],
+   "output_finite": true,
+   "synthetic_input": {
+    "x": [
+     1,
+     16,
+     650,
+     216
+    ],
+    "coord": [
+     1,
+     650,
+     3
+    ],
+    "seed": 20261208,
+    "n_patches": 650
+   }
+  },
+  {
+   "folder": "readyneuro-747h/seed42",
+   "revision": "42a31cfb053703cd5d20620699d79d6672ba14a4",
+   "weights_path": "/data1/test/cache/huggingface/models--medarc--CortexMAE-ReadyNeuro/snapshots/42a31cfb053703cd5d20620699d79d6672ba14a4/readyneuro-747h/seed42/model.safetensors",
+   "bytes": 1211731968,
+   "weights_sha256": "ad56e8fb751f12c2d696e8cc682d11f4ed0f84c8914ae7243a8aa3baf615b96e",
+   "sha256_matches_manifest": true,
+   "sha256_matches_tree_lfs_oid": true,
+   "config_blob_matches_tree": true,
+   "config_sha256": "9cc3102a9382524ab54d2e4151894df20432e6911ac1379557a6f314f133f61f",
+   "n_tensors": 196,
+   "safetensors_metadata": {
+    "format": "pt",
+    "artifact": "fmrifm-encoder",
+    "step": "200000"
+   },
+   "manifest_run": "on-native-b1-s42",
+   "manifest_step": "200000",
+   "strict_load": "ok",
+   "load_seconds": 1.39,
+   "forward_seconds_cpu_4threads": 5.57,
+   "forward_within_limit": true,
+   "output_shape": [
+    4,
+    650,
+    1024
+   ],
+   "output_finite": true,
+   "synthetic_input": {
+    "x": [
+     1,
+     16,
+     650,
+     216
+    ],
+    "coord": [
+     1,
+     650,
+     3
+    ],
+    "seed": 20261208,
+    "n_patches": 650
+   }
+  }
+ ]
+}

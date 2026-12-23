@@ -1,0 +1,5 @@
+{
+ "leace_fast_vs_lib": "allclose 1e-9",
+ "random_fast_vs_lib": "allclose 1e-9",
+ "span_lr_vs_full_lr_max_prob_diff": 1.3678681433093587e-06
+}

@@ -1,0 +1,78 @@
+{
+ "BUILD_STATUS": {
+  "updated": "2026-12-09T08:29:57+09:00",
+  "done": 75,
+  "failed": 0,
+  "remaining": 573,
+  "n_running": 8
+ },
+ "elapsed_hours_at_update": 16.0,
+ "n_done_with_ratio": 75,
+ "ratio_total_ext2_over_ext1": {
+  "median": 1.0074287006233649,
+  "mean": 1.008004476063764,
+  "q25": 1.00576630276329,
+  "q75": 1.0113204482702614,
+  "min": 0.9957391019337921,
+  "max": 1.0152852813282383
+ },
+ "ratio_build_step_only": {
+  "median": 1.0042536798343473,
+  "mean": 1.0044276913459549
+ },
+ "pilot_v2_ratio_affine_over_ext1": {
+  "n": 9,
+  "values": {
+   "ds009062__027": 1.0068263660560515,
+   "ds008985__9059": 1.008294633322572,
+   "ds008844__9045": 1.0046024034773717,
+   "ds008765__YA005": 1.0098573238764461,
+   "ds008507__12": 1.0049027539561828,
+   "ds004665__1031": 0.9764011799410028,
+   "ds008579__20461": 1.0075159714393085,
+   "ds008919__037": 1.003105590062112,
+   "ds008557__21": 1.0038872051653709
+  },
+  "median": 1.0049027539561828
+ },
+ "ext1_seconds": {
+  "n": 648,
+  "median": 2709.9,
+  "done_subjects_mean": 5809.144,
+  "remaining_mean": 2775.624781849913,
+  "remaining_missing_ext1_time": 0
+ },
+ "remaining_subjects": 573,
+ "remaining_ext1_seconds_sum": 1590433.0,
+ "check_done_seconds_over_8_hours": 15.25,
+ "projection": {
+  "q25": {
+   "ratio": 1.006,
+   "remaining_hours": 55.5,
+   "end": "2026-12-11T16:02+09:00"
+  },
+  "median": {
+   "ratio": 1.007,
+   "remaining_hours": 55.6,
+   "end": "2026-12-11T16:07+09:00"
+  },
+  "mean": {
+   "ratio": 1.008,
+   "remaining_hours": 55.7,
+   "end": "2026-12-11T16:09+09:00"
+  },
+  "q75": {
+   "ratio": 1.011,
+   "remaining_hours": 55.8,
+   "end": "2026-12-11T16:20+09:00"
+  }
+ },
+ "running_credit_seconds": 21667,
+ "longest_remaining_ext1_seconds": 6106.6,
+ "projection_refined": {
+  "remaining_hours_low": 54.9,
+  "end_low": "2026-12-11T15:21+09:00",
+  "remaining_hours_high": 56.6,
+  "end_high": "2026-12-11T17:03+09:00"
+ }
+}

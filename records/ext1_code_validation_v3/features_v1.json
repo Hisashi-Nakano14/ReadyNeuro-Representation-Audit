@@ -1,0 +1,19 @@
+{
+ "n_subjects": 105,
+ "D2": {
+  "bitwise": true,
+  "dtype": [
+   "float64",
+   "float64"
+  ]
+ },
+ "patches_out_of_abs_range": 0,
+ "Q1_absolute": {
+  "bitwise": true
+ },
+ "Q1_normalized": {
+  "bitwise": true
+ },
+ "order_equal": true,
+ "pass": true
+}

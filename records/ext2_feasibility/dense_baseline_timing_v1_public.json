@@ -1,0 +1,103 @@
+{
+ "created": "2026-12-08T10:20:01+0900",
+ "rule": "studies sorted by ID; first, middle (5th of 9), last; first included subject by ID",
+ "studies_sorted": [
+  "ds004665",
+  "ds008507",
+  "ds008557",
+  "ds008579",
+  "ds008765",
+  "ds008844",
+  "ds008919",
+  "ds008985",
+  "ds009062"
+ ],
+ "subjects": [
+  {
+   "study": "ds004665",
+   "subject": "sub-003",
+   "shard": "ds004665__003",
+   "frozen_run_in_shard": true,
+   "n_runs_in_shard": 1,
+   "bold_shape": [
+    97,
+    115,
+    97
+   ],
+   "shard_bytes": 61911040,
+   "bytes_read": 1244593,
+   "seconds_tar_index": 0.001,
+   "seconds_read": 0.047,
+   "seconds_reconstruct": 0.007,
+   "seconds_coarse_3grids_2variants_2images": 0.068,
+   "seconds_total": 0.122,
+   "output_npz_bytes": 507818,
+   "features_per_grid_per_image": {
+    "6": 432,
+    "12": 3456,
+    "24": 27648
+   }
+  },
+  {
+   "study": "ds008765",
+   "subject": "sub-OA001",
+   "shard": "ds008765__OA001",
+   "frozen_run_in_shard": true,
+   "n_runs_in_shard": 8,
+   "bold_shape": [
+    97,
+    115,
+    97
+   ],
+   "shard_bytes": 1511393280,
+   "bytes_read": 7817051,
+   "seconds_tar_index": 0.013,
+   "seconds_read": 0.035,
+   "seconds_reconstruct": 0.012,
+   "seconds_coarse_3grids_2variants_2images": 0.068,
+   "seconds_total": 0.115,
+   "output_npz_bytes": 507818,
+   "features_per_grid_per_image": {
+    "6": 432,
+    "12": 3456,
+    "24": 27648
+   }
+  },
+  {
+   "study": "ds009062",
+   "subject": "sub-002",
+   "shard": "ds009062__002",
+   "frozen_run_in_shard": true,
+   "n_runs_in_shard": 7,
+   "bold_shape": [
+    97,
+    115,
+    97
+   ],
+   "shard_bytes": 506644480,
+   "bytes_read": 5391412,
+   "seconds_tar_index": 0.011,
+   "seconds_read": 0.027,
+   "seconds_reconstruct": 0.008,
+   "seconds_coarse_3grids_2variants_2images": 0.062,
+   "seconds_total": 0.098,
+   "output_npz_bytes": 507818,
+   "features_per_grid_per_image": {
+    "6": 432,
+    "12": 3456,
+    "24": 27648
+   }
+  }
+ ],
+ "wall_seconds_3_subjects": 0.336,
+ "peak_rss_gib": 0.076,
+ "threads": 4,
+ "labels_read": false,
+ "scratch_outputs_deleted": [
+  "ds004665__003.npz",
+  "ds008765__OA001.npz",
+  "ds009062__002.npz"
+ ],
+ "scratch_dir_exists_after": false,
+ "note": "grid/feature definition is a timing stand-in, not the preregistered definition"
+}

@@ -1,0 +1,21 @@
+=== 2026-12-08T13:20:55+09:00 /data1/test/readyneuro/tools/ext1/readyneuro_venv/bin/python /home/test/CortexMAE-ReadyNeuro/scripts/ext2_pilot_build_v2.py build-stage --config /data1/test/readyneuro/ext2/pilot_v2/pilot_config.json --levels rigid_regress,affine
+[ext2-pilot-build] 18 builds, 8 in parallel, order: [('rigid_regress', 'ds008507__12'), ('affine', 'ds008507__12'), ('rigid_regress', 'ds008765__YA005'), ('affine', 'ds008765__YA005'), ('rigid_regress', 'ds008985__9059'), ('affine', 'ds008985__9059'), ('rigid_regress', 'ds009062__027'), ('affine', 'ds009062__027'), ('rigid_regress', 'ds008844__9045'), ('affine', 'ds008844__9045'), ('rigid_regress', 'ds008579__20461'), ('affine', 'ds008579__20461'), ('rigid_regress', 'ds008557__21'), ('affine', 'ds008557__21'), ('rigid_regress', 'ds008919__037'), ('affine', 'ds008919__037'), ('rigid_regress', 'ds004665__1031'), ('affine', 'ds004665__1031')]
+[ext2-pilot-build] rigid_regress:ds009062__027 ok 3192.0s (done 1, failed 0, running 7)
+[ext2-pilot-build] affine:ds009062__027 ok 3215.3s (done 2, failed 0, running 7)
+[ext2-pilot-build] rigid_regress:ds008985__9059 ok 4019.8s (done 3, failed 0, running 7)
+[ext2-pilot-build] affine:ds008985__9059 ok 4060.1s (done 4, failed 0, running 7)
+[ext2-pilot-build] rigid_regress:ds008844__9045 ok 2730.8s (done 5, failed 0, running 7)
+[ext2-pilot-build] affine:ds008844__9045 ok 2750.3s (done 6, failed 0, running 7)
+[ext2-pilot-build] rigid_regress:ds008765__YA005 ok 6060.8s (done 7, failed 0, running 7)
+[ext2-pilot-build] affine:ds008765__YA005 ok 6136.6s (done 8, failed 0, running 7)
+[ext2-pilot-build] rigid_regress:ds008507__12 ok 6182.2s (done 9, failed 0, running 7)
+[ext2-pilot-build] affine:ds008507__12 ok 6210.5s (done 10, failed 0, running 7)
+[ext2-pilot-build] rigid_regress:ds004665__1031 ok 298.4s (done 11, failed 0, running 7)
+[ext2-pilot-build] affine:ds004665__1031 ok 297.9s (done 12, failed 0, running 6)
+[ext2-pilot-build] rigid_regress:ds008579__20461 ok 2661.1s (done 13, failed 0, running 5)
+[ext2-pilot-build] affine:ds008579__20461 ok 2681.0s (done 14, failed 0, running 4)
+[ext2-pilot-build] rigid_regress:ds008919__037 ok 1065.0s (done 15, failed 0, running 3)
+[ext2-pilot-build] affine:ds008919__037 ok 1065.9s (done 16, failed 0, running 2)
+[ext2-pilot-build] rigid_regress:ds008557__21 ok 1501.4s (done 17, failed 0, running 1)
+[ext2-pilot-build] affine:ds008557__21 ok 1523.7s (done 18, failed 0, running 0)
+[ext2-pilot-build] DONE: 18 ok/complete, 0 failed

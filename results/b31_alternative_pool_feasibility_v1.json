@@ -1,0 +1,99 @@
+{
+ "summary": {
+  "P3": {
+   "studies": 439,
+   "studies_with_any_sex_metadata": 276,
+   "studies_without_sex_metadata": 163,
+   "eligible_subjects": 298,
+   "by_m": {
+    "5": {
+     "eligible_studies": 3,
+     "total_subjects": 30
+    },
+    "10": {
+     "eligible_studies": 2,
+     "total_subjects": 40
+    },
+    "20": {
+     "eligible_studies": 0,
+     "total_subjects": 0
+    },
+    "40": {
+     "eligible_studies": 0,
+     "total_subjects": 0
+    }
+   }
+  },
+  "P1": {
+   "studies": 21,
+   "studies_with_any_sex_metadata": 18,
+   "studies_without_sex_metadata": 3,
+   "eligible_subjects": 128,
+   "by_m": {
+    "5": {
+     "eligible_studies": 3,
+     "total_subjects": 30
+    },
+    "10": {
+     "eligible_studies": 1,
+     "total_subjects": 20
+    },
+    "20": {
+     "eligible_studies": 0,
+     "total_subjects": 0
+    },
+    "40": {
+     "eligible_studies": 0,
+     "total_subjects": 0
+    }
+   }
+  },
+  "P2": {
+   "studies": 123,
+   "studies_with_any_sex_metadata": 82,
+   "studies_without_sex_metadata": 41,
+   "eligible_subjects": 259,
+   "by_m": {
+    "5": {
+     "eligible_studies": 3,
+     "total_subjects": 30
+    },
+    "10": {
+     "eligible_studies": 1,
+     "total_subjects": 20
+    },
+    "20": {
+     "eligible_studies": 0,
+     "total_subjects": 0
+    },
+    "40": {
+     "eligible_studies": 0,
+     "total_subjects": 0
+    }
+   }
+  }
+ },
+ "b31_21_holdout_eligible_any_sex": {
+  "ds000030": 5,
+  "ds000201": 9,
+  "ds000221": 8,
+  "ds002785": 8,
+  "ds002790": 5,
+  "ds002843": 6,
+  "ds003346": 5,
+  "ds003592": 6,
+  "ds004169": 29,
+  "ds004718": 5,
+  "ds004856": 18,
+  "ds004884": 5,
+  "ds005237": 8,
+  "ds005270": 6,
+  "ds005613": 6,
+  "ds005713": 3,
+  "ds006148": 10,
+  "ds006303": 6,
+  "ds007286": 18,
+  "ds007522": 28,
+  "ds008162": 5
+ }
+}

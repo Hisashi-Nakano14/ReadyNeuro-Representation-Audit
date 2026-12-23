@@ -1,0 +1,109 @@
+{
+ "studies": 21,
+ "in_pretraining_747h": 21,
+ "in_pretraining_22373h": 21,
+ "first_seen_distribution": {
+  "747h": 21,
+  "1520h": 0,
+  "2984h": 0,
+  "5919h": 0,
+  "11837h": 0,
+  "22373h": 0,
+  "never": 0
+ },
+ "nested_checks_from_existing_audit": [
+  [
+   "nested shards 747h \u2282 1520h",
+   true
+  ],
+  [
+   "nested subjects 747h \u2282 1520h",
+   true
+  ],
+  [
+   "nested studies 747h \u2282 1520h",
+   true
+  ],
+  [
+   "nested shards 1520h \u2282 2984h",
+   true
+  ],
+  [
+   "nested subjects 1520h \u2282 2984h",
+   true
+  ],
+  [
+   "nested studies 1520h \u2282 2984h",
+   true
+  ],
+  [
+   "nested shards 2984h \u2282 5919h",
+   true
+  ],
+  [
+   "nested subjects 2984h \u2282 5919h",
+   true
+  ],
+  [
+   "nested studies 2984h \u2282 5919h",
+   true
+  ],
+  [
+   "nested shards 5919h \u2282 11837h",
+   true
+  ],
+  [
+   "nested subjects 5919h \u2282 11837h",
+   true
+  ],
+  [
+   "nested studies 5919h \u2282 11837h",
+   true
+  ],
+  [
+   "nested shards 11837h \u2282 22373h",
+   true
+  ],
+  [
+   "nested subjects 11837h \u2282 22373h",
+   true
+  ],
+  [
+   "nested studies 11837h \u2282 22373h",
+   true
+  ]
+ ],
+ "holdout_problems": [],
+ "mismatches_vs_existing_audit": [],
+ "known_person_counterparts": [
+  "sub-029fu->sub-029(b4):in pretraining;sub-080->sub-080fu(b29):in pretraining",
+  "sub-029fu->sub-029(b4):in pretraining;sub-080->sub-080fu(b29):not in pretraining",
+  "sub-029fu->sub-029(b4):not in pretraining;sub-080->sub-080fu(b29):not in pretraining"
+ ],
+ "corpus_totals": {
+  "747h": {
+   "subjects": 972,
+   "hours": 790.688
+  },
+  "1520h": {
+   "subjects": 2002,
+   "hours": 1605.1949
+  },
+  "2984h": {
+   "subjects": 3890,
+   "hours": 3147.6259
+  },
+  "5919h": {
+   "subjects": 7801,
+   "hours": 6241.8689
+  },
+  "11837h": {
+   "subjects": 15578,
+   "hours": 12476.9475
+  },
+  "22373h": {
+   "subjects": 29678,
+   "hours": 23616.4498
+  }
+ }
+}

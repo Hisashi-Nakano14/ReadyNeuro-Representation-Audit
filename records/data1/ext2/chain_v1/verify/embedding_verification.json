@@ -1,0 +1,252 @@
+{
+ "created": "2026-12-12T13:40:04+09:00",
+ "all_ok": true,
+ "canary": {
+  "ckpt_hcpya-mni_seed42.json": true,
+  "ckpt_hcpya-native_seed42.json": true,
+  "ckpt_readyneuro-22373h_seed42.json": true,
+  "random_101.json": true
+ },
+ "models": {
+  "A:ckpt:readyneuro-22373h/seed42": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-22373h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:random:101": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A_random_init/seed101/readyneuro-747h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:hcpya-native/seed42": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-native/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:hcpya-mni/seed42": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-mni/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-747h/seed42": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-747h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-747h/seed43": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-747h/seed43",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-1520h/seed42": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-1520h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-1520h/seed43": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-1520h/seed43",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-2984h/seed42": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-2984h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-2984h/seed43": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-2984h/seed43",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-5919h/seed42": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-5919h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-5919h/seed43": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-5919h/seed43",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-11837h/seed42": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-11837h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-11837h/seed43": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-11837h/seed43",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-22373h/seed43": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-22373h/seed43",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:readyneuro-22373h/seed44": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/readyneuro-22373h/seed44",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:random:202": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A_random_init/seed202/readyneuro-747h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:random:303": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A_random_init/seed303/readyneuro-747h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:random:404": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A_random_init/seed404/readyneuro-747h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:random:505": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A_random_init/seed505/readyneuro-747h/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:hcpya-native/seed43": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-native/seed43",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:hcpya-native/seed44": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-native/seed44",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:hcpya-mni/seed43": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-mni/seed43",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "A:ckpt:hcpya-mni/seed44": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/A/hcpya-mni/seed44",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "R_hcpya:ckpt:hcpya-native/seed42": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-native/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "R_hcpya:ckpt:hcpya-native/seed43": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-native/seed43",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "R_hcpya:ckpt:hcpya-native/seed44": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-native/seed44",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "R_hcpya:ckpt:hcpya-mni/seed42": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-mni/seed42",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "R_hcpya:ckpt:hcpya-mni/seed43": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-mni/seed43",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  },
+  "R_hcpya:ckpt:hcpya-mni/seed44": {
+   "dir": "/data1/test/readyneuro/ext2/chain_v1/embeddings/R_hcpya/hcpya-mni/seed44",
+   "complete": true,
+   "n_expected": 648,
+   "n_bad": 0,
+   "bad": {},
+   "ok": true
+  }
+ }
+}

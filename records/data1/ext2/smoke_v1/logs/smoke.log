@@ -1,0 +1,32 @@
+2026-12-09T11:28:26+09:00 start: run d441d603d2704afab5070117e4daeeda; root /data1/test/readyneuro/ext2/smoke_v1
+2026-12-09T11:28:26+09:00 A_prepare: start (scope ext2-smoke-a-prepare-20261209T112826, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/A_prepare.log
+2026-12-09T11:28:26+09:00 A_prepare: ok rc=0 inner=0 peak=32288768 oom_kill=0 0s
+2026-12-09T11:28:26+09:00 A_build_check: start (scope ext2-smoke-a-build-check-20261209T112826, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/A_build_check.log
+2026-12-09T11:28:27+09:00 A_build_check: ok rc=0 inner=0 peak=44175360 oom_kill=0 0s
+2026-12-09T11:28:27+09:00 A_select: start (scope ext2-smoke-a-select-20261209T112827, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/A_select.log
+2026-12-09T11:29:28+09:00 A_select: ok rc=0 inner=0 peak=5994975232 oom_kill=0 62s
+2026-12-09T11:29:28+09:00 A_extract_A: start (scope ext2-smoke-a-extract-a-20261209T112928, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/A_extract_A.log
+2026-12-09T11:34:58+09:00 A_extract_A: ok rc=0 inner=0 peak=6131982336 oom_kill=0 330s
+2026-12-09T11:34:58+09:00 A_extract_R_hcpya: start (scope ext2-smoke-a-extract-r-hcpya-20261209T113458, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/A_extract_R_hcpya.log
+2026-12-09T11:37:29+09:00 A_extract_R_hcpya: ok rc=0 inner=0 peak=4571942912 oom_kill=0 150s
+2026-12-09T11:37:29+09:00 A_verify: start (scope ext2-smoke-a-verify-20261209T113729, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/A_verify.log
+2026-12-09T11:37:29+09:00 A_verify: ok rc=0 inner=0 peak=64319488 oom_kill=0 0s
+2026-12-09T11:37:29+09:00 A_features: start (scope ext2-smoke-a-features-20261209T113729, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/A_features.log
+2026-12-09T11:38:29+09:00 A_features: ok rc=0 inner=0 peak=4182355968 oom_kill=0 60s
+2026-12-09T11:38:29+09:00 B_prepare: start (scope ext2-smoke-b-prepare-20261209T113829, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/B_prepare.log
+2026-12-09T11:38:30+09:00 B_prepare: ok rc=0 inner=0 peak=35319808 oom_kill=0 0s
+2026-12-09T11:38:30+09:00 B_build: start (scope ext2-smoke-b-build-20261209T113830, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/B_build.log
+2026-12-09T12:04:06+09:00 B_build: ok rc=0 inner=0 peak=26902175744 oom_kill=0 1536s
+2026-12-09T12:04:06+09:00 B_build_check: start (scope ext2-smoke-b-build-check-20261209T120406, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/B_build_check.log
+2026-12-09T12:04:06+09:00 B_build_check: ok rc=0 inner=0 peak=34394112 oom_kill=0 0s
+2026-12-09T12:04:06+09:00 B_select: start (scope ext2-smoke-b-select-20261209T120406, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/B_select.log
+2026-12-09T12:04:18+09:00 B_select: ok rc=0 inner=0 peak=1877028864 oom_kill=0 12s
+2026-12-09T12:04:18+09:00 B_extract: start (scope ext2-smoke-b-extract-20261209T120418, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/B_extract.log
+2026-12-09T12:05:48+09:00 B_extract: ok rc=0 inner=0 peak=9150816256 oom_kill=0 90s
+2026-12-09T12:05:48+09:00 B_verify: start (scope ext2-smoke-b-verify-20261209T120548, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/B_verify.log
+2026-12-09T12:05:48+09:00 B_verify: ok rc=0 inner=0 peak=40226816 oom_kill=0 0s
+2026-12-09T12:05:48+09:00 B_features: start (scope ext2-smoke-b-features-20261209T120548, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/B_features.log
+2026-12-09T12:06:10+09:00 B_features: ok rc=0 inner=0 peak=3344998400 oom_kill=0 22s
+2026-12-09T12:06:10+09:00 judge: start (scope ext2-smoke-judge-20261209T120610, MemoryMax 32 GiB, no swap); log /data1/test/readyneuro/ext2/smoke_v1/logs/judge.log
+2026-12-09T12:06:11+09:00 judge: ok rc=0 inner=0 peak=65196032 oom_kill=0 1s
+2026-12-09T12:06:11+09:00 COMPLETE -> /data1/test/readyneuro/ext2/smoke_v1/SMOKE_COMPLETE.json
